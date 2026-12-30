@@ -1,0 +1,61 @@
+Poem ID,Corpus,Ground Truth,Manual,Gemini analyzed,GPT analyzed,Gemini plain,GPT plain,Cz-d-s,Cz-d-d,Eng-LR-d-s,Eng-LR-d-d,Eng-SVC-d-s,Eng-SVC-d-d,S1,S2,S3,S4,S5,S6,S7,S8
+1,German,,free verse/tercet,+,+,+,+,-,-,-,-,-,-,,,,,,,,
+2,German,,epigram,+,-,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+3,German,,quatrain,+,+,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+4,German,,quatrain,+,+,+,+,-,-,+,+,-,-,-,-,,-,-,-,,-
+5,German,,epigram/madrigal,+,-,+,-,-,-,-,-,-,-,,,,,-,,,
+6,German,,elegy,+,-,+,+,-,-,-,-,-,-,,,,,,,,
+7,German,,quatrain,+,+,+,+,-,-,-,-,-,-,,-,-,-,-,,-,-
+8,German,,fragment,-,-,-,+,-,-,-,-,-,-,,,,,,,,
+9,German,,couplet,+,+,+,+,-,-,+,+,+,+,+,+,+,+,+,+,+,+
+10,German,,shakespearean sonnet/sonnet,+,+,+,+,-,-,+,+,+,+,+,,+,,+,,+,+
+11,German,,lyric poem/sestet,-,+,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+12,German,,epigram,+,-,+,-,-,-,-,-,-,-,-,,-,-,-,-,-,-
+13,German,,baroque ode/ode,+,+,+,+,-,-,-,-,-,-,,,-,-,-,,-,
+14,German,,quatrain,+,+,+,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+15,German,,irregular ode,+,-,-,-,-,-,-,-,-,-,,,,,,,,
+16,German,,lyric poem,-,+,-,-,-,-,-,-,-,-,,,,,,,,
+17,German,,lied/strophic poem,+,-,+,+,-,-,-,-,-,-,,,-,,-,,-,
+18,German,,hymn/sestain/sestet,+,-,+,+,-,-,-,-,-,-,,-,-,-,-,,-,-
+19,German,,quatrain,+,+,+,+,-,-,+,+,+,+,,-,-,-,-,,-,-
+20,German,,alexandrine couplet/couplet,+,+,+,+,-,-,+,+,+,+,+,+,+,+,+,+,+,+
+21,German,,quatrain/volksliedstrophe,+,+,+,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+22,German,,quatrain,-,+,+,+,-,-,-,-,-,-,,-,-,-,-,,-,-
+23,German,,ballad/quatrain,+,+,+,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+24,German,,epigram/quatrain,+,+,+,+,-,-,-,-,-,-,-,,-,-,-,-,-,-
+25,German,,sonet/sonnet,+,+,+,+,+,+,+,+,+,+,+,+,+,+,+,+,+,+
+26,German,,irregular ode,+,+,-,+,-,-,-,-,-,-,,,-,,-,,-,
+27,German,,heroic couplet,+,-,+,+,-,-,-,-,-,-,+,+,+,+,+,+,+,+
+28,German,,quatrain,+,+,+,+,-,-,-,-,-,-,,,,,,,,
+29,German,,couplet,+,+,+,+,-,-,+,+,+,+,+,+,+,+,+,+,+,+
+30,German,,couplet,+,+,+,+,-,-,+,+,+,+,+,+,+,+,+,+,+,+
+1,Hungarian,,hungarian stanzaic form/quatrain/fragment,-,+,-,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+2,Hungarian,,elegy/lyrical poem,+,-,-,+,-,-,-,-,-,-,,,,,,,,
+3,Hungarian,,quatrain,+,+,+,-,-,-,-,-,+,+,-,-,,-,,-,,-
+4,Hungarian,,free verse/lyrical poem,+,-,+,+,-,-,-,-,-,-,,,,,,,,
+5,Hungarian,,nonce form/tercet/satirical poem/parody,+,+,+,-,-,-,-,-,-,-,,,-,,-,,-,
+6,Hungarian,,free verse,+,+,-,+,-,-,-,-,-,-,,,,,,,,
+7,Hungarian,,quatrain/lyrical poem,+,+,+,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+8,Hungarian,,elegy/free verse,+,+,+,+,-,-,+,+,+,+,-,-,-,-,-,-,-,-
+9,Hungarian,,sonet/sonnet/szonett,+,+,+,+,+,+,+,-,+,+,+,+,+,+,+,+,,+
+10,Hungarian,,free-form elegy/lyrical poem,-,+,-,-,-,-,-,-,-,-,,,,,,,,
+11,Hungarian,,quatrain,+,+,+,+,-,-,-,-,-,-,-,,-,-,-,,-,-
+12,Hungarian,,irregular lyrical poem,-,-,-,-,-,-,-,-,-,-,,,-,,-,,-,
+13,Hungarian,,quatrain,+,+,+,+,-,-,-,-,+,+,-,-,,-,,-,,-
+14,Hungarian,,free verse/prose poem/maqama ,+,+,+,+,-,-,-,-,-,-,,,-,,,,-,
+15,Hungarian,,quatrain ,+,+,+,+,-,-,-,-,-,-,-,-,-,-,-,,-,-
+16,Hungarian,,quatrain ,+,+,+,+,-,-,-,-,+,+,,,-,,-,,-,
+17,Hungarian,,elegiac couplet/elegické distichon,+,+,+,+,+,+,-,-,+,-,+,+,+,+,+,+,+,+
+18,Hungarian,,couplet/narrative poem,+,-,+,-,-,-,+,+,+,+,,,,,,,,
+19,Hungarian,,elegy/septet/nonce form,+,-,+,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+20,Hungarian,,quatrain ,-,+,+,+,-,-,-,-,-,-,,-,,-,,,,-
+21,Hungarian,,blank verse,+,-,+,-,-,-,-,-,-,-,,,-,-,-,,-,
+22,Hungarian,,narrative ballad/quatrain/narrative poem,+,+,+,+,-,-,-,-,-,-,,,,,,,,
+23,Hungarian,,narrative ballad/narrative poem/nonce form,+,+,+,-,-,-,-,-,-,-,,,,,,,,
+24,Hungarian,,quatrain,+,-,+,+,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+25,Hungarian,,octave/nonce form,-,-,+,-,-,-,-,-,-,-,,,-,,-,,,
+26,Hungarian,,elegy/lyrical poem/strophic poem/octave ,+,-,-,+,-,-,-,-,-,-,-,-,,-,-,-,,-
+27,Hungarian,,fragment/lyric poem,-,-,+,+,-,-,-,-,-,-,,,,,,,,
+28,Hungarian,,satirical poem/lyric poem/2nd archilochian stanza ,-,+,-,-,-,-,-,-,-,-,,,,,,,,
+29,Hungarian,,quatrain/nonce form,+,+,-,+,-,-,-,-,-,-,-,-,,-,,,,-
+30,Hungarian,,narrative ballad/quatrain ,+,+,+,+,-,-,-,-,-,-,,,-,,-,,-,

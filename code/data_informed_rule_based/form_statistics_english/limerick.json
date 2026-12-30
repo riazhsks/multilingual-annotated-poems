@@ -1,0 +1,43 @@
+{
+    "limerick": {
+        "stanza_scheme": {
+            "4": 3,
+            "5": 1
+        },
+        "rhyme_scheme": {
+            "1 2 3 4": 2,
+            "1 1 2 1": 1,
+            "1 1 2 2 1": 1
+        },
+        "rhyme_scheme_per_stanza": {
+            "1_2_3_4": 2,
+            "1_1_2_1": 1,
+            "1_1_2_2_1": 1
+        },
+        "metrical_foot": {
+            "polymetric": 1,
+            "amphibrachic": 1,
+            "trochaic": 1
+        },
+        "metrical_foot_count": {
+            "mixed": 1,
+            "3": 1,
+            "2": 1
+        },
+        "line_count": {
+            "4": 3,
+            "5": 1
+        },
+        "total_syllables": {
+            "39": 1,
+            "41": 1,
+            "34": 2
+        },
+        "average_syllable_count": {
+            "9.75": 1,
+            "10.25": 1,
+            "8.5": 1,
+            "6.8": 1
+        }
+    }
+}

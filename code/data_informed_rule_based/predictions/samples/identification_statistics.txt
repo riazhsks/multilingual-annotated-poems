@@ -1,0 +1,497 @@
+Statistics for German | Weight set 1
+--- Performance & Confidence Statistics ---
+Language: German
+Total Poems: 30
+Identified Poems: 16
+Assigned to 'other': 14
+Weight set 1 Accuracy: 0.4667
+Weight set 1 Macro-F1: 0.1591
+Weight set 1 Identification Rate: 0.5333
+Weight set 1 Mean Confidence: 0.5735
+Median Confidence: 0.5935
+Max Confidence: 0.6659
+Min Confidence: 0.4610
+Standard Deviation: 0.0607
+
+--- Predicted Form Distribution ---
+other: 14
+couplet: 13
+sonnet: 2
+limerick: 1
+
+
+Statistics for German | Weight set 2
+--- Performance & Confidence Statistics ---
+Language: German
+Total Poems: 30
+Identified Poems: 17
+Assigned to 'other': 13
+Weight set 2 Accuracy: 0.4333
+Weight set 2 Macro-F1: 0.2016
+Weight set 2 Identification Rate: 0.5667
+Weight set 2 Mean Confidence: 0.5759
+Median Confidence: 0.5737
+Max Confidence: 0.7056
+Min Confidence: 0.4578
+Standard Deviation: 0.0702
+
+--- Predicted Form Distribution ---
+couplet: 16
+other: 13
+sonnet: 1
+
+
+Statistics for German | Weight set 3
+--- Performance & Confidence Statistics ---
+Language: German
+Total Poems: 30
+Identified Poems: 22
+Assigned to 'other': 8
+Weight set 3 Accuracy: 0.2667
+Weight set 3 Macro-F1: 0.1053
+Weight set 3 Identification Rate: 0.7333
+Weight set 3 Mean Confidence: 0.6243
+Median Confidence: 0.6243
+Max Confidence: 0.7437
+Min Confidence: 0.4805
+Standard Deviation: 0.0892
+
+--- Predicted Form Distribution ---
+couplet: 19
+other: 8
+sonnet: 2
+limerick: 1
+
+
+Statistics for German | Weight set 4
+--- Performance & Confidence Statistics ---
+Language: German
+Total Poems: 30
+Identified Poems: 20
+Assigned to 'other': 10
+Weight set 4 Accuracy: 0.3333
+Weight set 4 Macro-F1: 0.1250
+Weight set 4 Identification Rate: 0.6667
+Weight set 4 Mean Confidence: 0.5962
+Median Confidence: 0.5945
+Max Confidence: 0.7389
+Min Confidence: 0.4531
+Standard Deviation: 0.0781
+
+--- Predicted Form Distribution ---
+couplet: 18
+other: 10
+limerick: 1
+sonnet: 1
+
+
+Statistics for German | Weight set 5
+--- Performance & Confidence Statistics ---
+Language: German
+Total Poems: 30
+Identified Poems: 24
+Assigned to 'other': 6
+Weight set 5 Accuracy: 0.2000
+Weight set 5 Macro-F1: 0.0833
+Weight set 5 Identification Rate: 0.8000
+Weight set 5 Mean Confidence: 0.5927
+Median Confidence: 0.5741
+Max Confidence: 0.7625
+Min Confidence: 0.4559
+Standard Deviation: 0.0990
+
+--- Predicted Form Distribution ---
+couplet: 20
+other: 6
+sonnet: 3
+limerick: 1
+
+
+Statistics for German | Weight set 6
+--- Performance & Confidence Statistics ---
+Language: German
+Total Poems: 30
+Identified Poems: 15
+Assigned to 'other': 15
+Weight set 6 Accuracy: 0.5000
+Weight set 6 Macro-F1: 0.1667
+Weight set 6 Identification Rate: 0.5000
+Weight set 6 Mean Confidence: 0.5508
+Median Confidence: 0.5635
+Max Confidence: 0.6449
+Min Confidence: 0.4508
+Standard Deviation: 0.0586
+
+--- Predicted Form Distribution ---
+other: 15
+couplet: 13
+limerick: 1
+sonnet: 1
+
+
+Statistics for German | Weight set 7
+--- Performance & Confidence Statistics ---
+Language: German
+Total Poems: 30
+Identified Poems: 22
+Assigned to 'other': 8
+Weight set 7 Accuracy: 0.2667
+Weight set 7 Macro-F1: 0.1053
+Weight set 7 Identification Rate: 0.7333
+Weight set 7 Mean Confidence: 0.5664
+Median Confidence: 0.5737
+Max Confidence: 0.6503
+Min Confidence: 0.4589
+Standard Deviation: 0.0751
+
+--- Predicted Form Distribution ---
+couplet: 19
+other: 8
+sonnet: 2
+limerick: 1
+
+
+Statistics for German | Weight set 8
+--- Performance & Confidence Statistics ---
+Language: German
+Total Poems: 30
+Identified Poems: 20
+Assigned to 'other': 10
+Weight set 8 Accuracy: 0.3333
+Weight set 8 Macro-F1: 0.1250
+Weight set 8 Identification Rate: 0.6667
+Weight set 8 Mean Confidence: 0.6082
+Median Confidence: 0.6421
+Max Confidence: 0.6959
+Min Confidence: 0.4542
+Standard Deviation: 0.0883
+
+--- Predicted Form Distribution ---
+couplet: 17
+other: 10
+sonnet: 2
+limerick: 1
+
+
+Statistics for Spanish | Weight set 1
+--- Performance & Confidence Statistics ---
+Language: Spanish
+Total Poems: 30
+Identified Poems: 30
+Assigned to 'other': 0
+Weight set 1 Accuracy: 1.0000
+Weight set 1 Macro-F1: 1.0000
+Weight set 1 Identification Rate: 1.0000
+Weight set 1 Mean Confidence: 0.5562
+Median Confidence: 0.5530
+Max Confidence: 0.6097
+Min Confidence: 0.4669
+Standard Deviation: 0.0481
+
+--- Predicted Form Distribution ---
+sonnet: 30
+
+
+Statistics for Spanish | Weight set 2
+--- Performance & Confidence Statistics ---
+Language: Spanish
+Total Poems: 30
+Identified Poems: 30
+Assigned to 'other': 0
+Weight set 2 Accuracy: 1.0000
+Weight set 2 Macro-F1: 1.0000
+Weight set 2 Identification Rate: 1.0000
+Weight set 2 Mean Confidence: 0.6131
+Median Confidence: 0.6082
+Max Confidence: 0.6371
+Min Confidence: 0.5675
+Standard Deviation: 0.0154
+
+--- Predicted Form Distribution ---
+sonnet: 30
+
+
+Statistics for Spanish | Weight set 3
+--- Performance & Confidence Statistics ---
+Language: Spanish
+Total Poems: 30
+Identified Poems: 26
+Assigned to 'other': 4
+Weight set 3 Accuracy: 0.8667
+Weight set 3 Macro-F1: 0.4643
+Weight set 3 Identification Rate: 0.8667
+Weight set 3 Mean Confidence: 0.5031
+Median Confidence: 0.5040
+Max Confidence: 0.5306
+Min Confidence: 0.4611
+Standard Deviation: 0.0270
+
+--- Predicted Form Distribution ---
+sonnet: 26
+other: 4
+
+
+Statistics for Spanish | Weight set 4
+--- Performance & Confidence Statistics ---
+Language: Spanish
+Total Poems: 30
+Identified Poems: 30
+Assigned to 'other': 0
+Weight set 4 Accuracy: 1.0000
+Weight set 4 Macro-F1: 1.0000
+Weight set 4 Identification Rate: 1.0000
+Weight set 4 Mean Confidence: 0.5603
+Median Confidence: 0.5733
+Max Confidence: 0.5987
+Min Confidence: 0.5061
+Standard Deviation: 0.0329
+
+--- Predicted Form Distribution ---
+sonnet: 30
+
+
+Statistics for Spanish | Weight set 5
+--- Performance & Confidence Statistics ---
+Language: Spanish
+Total Poems: 30
+Identified Poems: 30
+Assigned to 'other': 0
+Weight set 5 Accuracy: 1.0000
+Weight set 5 Macro-F1: 1.0000
+Weight set 5 Identification Rate: 1.0000
+Weight set 5 Mean Confidence: 0.5230
+Median Confidence: 0.5215
+Max Confidence: 0.5508
+Min Confidence: 0.4621
+Standard Deviation: 0.0246
+
+--- Predicted Form Distribution ---
+sonnet: 30
+
+
+Statistics for Spanish | Weight set 6
+--- Performance & Confidence Statistics ---
+Language: Spanish
+Total Poems: 30
+Identified Poems: 30
+Assigned to 'other': 0
+Weight set 6 Accuracy: 1.0000
+Weight set 6 Macro-F1: 1.0000
+Weight set 6 Identification Rate: 1.0000
+Weight set 6 Mean Confidence: 0.5553
+Median Confidence: 0.5467
+Max Confidence: 0.6331
+Min Confidence: 0.4803
+Standard Deviation: 0.0390
+
+--- Predicted Form Distribution ---
+sonnet: 30
+
+
+Statistics for Spanish | Weight set 7
+--- Performance & Confidence Statistics ---
+Language: Spanish
+Total Poems: 30
+Identified Poems: 22
+Assigned to 'other': 8
+Weight set 7 Accuracy: 0.7333
+Weight set 7 Macro-F1: 0.4231
+Weight set 7 Identification Rate: 0.7333
+Weight set 7 Mean Confidence: 0.4990
+Median Confidence: 0.5255
+Max Confidence: 0.5308
+Min Confidence: 0.4631
+Standard Deviation: 0.0307
+
+--- Predicted Form Distribution ---
+sonnet: 22
+other: 8
+
+
+Statistics for Spanish | Weight set 8
+--- Performance & Confidence Statistics ---
+Language: Spanish
+Total Poems: 30
+Identified Poems: 30
+Assigned to 'other': 0
+Weight set 8 Accuracy: 1.0000
+Weight set 8 Macro-F1: 1.0000
+Weight set 8 Identification Rate: 1.0000
+Weight set 8 Mean Confidence: 0.6838
+Median Confidence: 0.7004
+Max Confidence: 0.7373
+Min Confidence: 0.5997
+Standard Deviation: 0.0440
+
+--- Predicted Form Distribution ---
+sonnet: 30
+
+
+Statistics for Hungarian | Weight set 1
+--- Performance & Confidence Statistics ---
+Language: Hungarian
+Total Poems: 30
+Identified Poems: 13
+Assigned to 'other': 17
+Weight set 1 Accuracy: 0.5667
+Weight set 1 Macro-F1: 0.2411
+Weight set 1 Identification Rate: 0.4333
+Weight set 1 Mean Confidence: 0.5171
+Median Confidence: 0.5207
+Max Confidence: 0.5795
+Min Confidence: 0.4541
+Standard Deviation: 0.0388
+
+--- Predicted Form Distribution ---
+other: 17
+couplet: 10
+sonnet: 3
+
+
+Statistics for Hungarian | Weight set 2
+--- Performance & Confidence Statistics ---
+Language: Hungarian
+Total Poems: 30
+Identified Poems: 13
+Assigned to 'other': 17
+Weight set 2 Accuracy: 0.5667
+Weight set 2 Macro-F1: 0.2411
+Weight set 2 Identification Rate: 0.4333
+Weight set 2 Mean Confidence: 0.5531
+Median Confidence: 0.5514
+Max Confidence: 0.6310
+Min Confidence: 0.4907
+Standard Deviation: 0.0413
+
+--- Predicted Form Distribution ---
+other: 17
+couplet: 10
+sonnet: 3
+
+
+Statistics for Hungarian | Weight set 3
+--- Performance & Confidence Statistics ---
+Language: Hungarian
+Total Poems: 30
+Identified Poems: 16
+Assigned to 'other': 14
+Weight set 3 Accuracy: 0.4667
+Weight set 3 Macro-F1: 0.2121
+Weight set 3 Identification Rate: 0.5333
+Weight set 3 Mean Confidence: 0.5962
+Median Confidence: 0.6229
+Max Confidence: 0.6896
+Min Confidence: 0.4611
+Standard Deviation: 0.0605
+
+--- Predicted Form Distribution ---
+couplet: 14
+other: 14
+sonnet: 2
+
+
+Statistics for Hungarian | Weight set 4
+--- Performance & Confidence Statistics ---
+Language: Hungarian
+Total Poems: 30
+Identified Poems: 15
+Assigned to 'other': 15
+Weight set 4 Accuracy: 0.5000
+Weight set 4 Macro-F1: 0.2222
+Weight set 4 Identification Rate: 0.5000
+Weight set 4 Mean Confidence: 0.5566
+Median Confidence: 0.5443
+Max Confidence: 0.6316
+Min Confidence: 0.4527
+Standard Deviation: 0.0561
+
+--- Predicted Form Distribution ---
+other: 15
+couplet: 12
+sonnet: 3
+
+
+Statistics for Hungarian | Weight set 5
+--- Performance & Confidence Statistics ---
+Language: Hungarian
+Total Poems: 30
+Identified Poems: 16
+Assigned to 'other': 14
+Weight set 5 Accuracy: 0.4667
+Weight set 5 Macro-F1: 0.2121
+Weight set 5 Identification Rate: 0.5333
+Weight set 5 Mean Confidence: 0.5876
+Median Confidence: 0.5919
+Max Confidence: 0.6679
+Min Confidence: 0.5006
+Standard Deviation: 0.0554
+
+--- Predicted Form Distribution ---
+other: 14
+couplet: 13
+sonnet: 3
+
+
+Statistics for Hungarian | Weight set 6
+--- Performance & Confidence Statistics ---
+Language: Hungarian
+Total Poems: 30
+Identified Poems: 10
+Assigned to 'other': 20
+Weight set 6 Accuracy: 0.6667
+Weight set 6 Macro-F1: 0.2667
+Weight set 6 Identification Rate: 0.3333
+Weight set 6 Mean Confidence: 0.4944
+Median Confidence: 0.4879
+Max Confidence: 0.5467
+Min Confidence: 0.4672
+Standard Deviation: 0.0226
+
+--- Predicted Form Distribution ---
+other: 20
+couplet: 7
+sonnet: 3
+
+
+Statistics for Hungarian | Weight set 7
+--- Performance & Confidence Statistics ---
+Language: Hungarian
+Total Poems: 30
+Identified Poems: 14
+Assigned to 'other': 16
+Weight set 7 Accuracy: 0.5333
+Weight set 7 Macro-F1: 0.2319
+Weight set 7 Identification Rate: 0.4667
+Weight set 7 Mean Confidence: 0.5465
+Median Confidence: 0.5605
+Max Confidence: 0.6306
+Min Confidence: 0.4750
+Standard Deviation: 0.0435
+
+--- Predicted Form Distribution ---
+other: 16
+couplet: 13
+sonnet: 1
+
+
+Statistics for Hungarian | Weight set 8
+--- Performance & Confidence Statistics ---
+Language: Hungarian
+Total Poems: 30
+Identified Poems: 14
+Assigned to 'other': 16
+Weight set 8 Accuracy: 0.5333
+Weight set 8 Macro-F1: 0.2319
+Weight set 8 Identification Rate: 0.4667
+Weight set 8 Mean Confidence: 0.6095
+Median Confidence: 0.6118
+Max Confidence: 0.7004
+Min Confidence: 0.5262
+Standard Deviation: 0.0489
+
+--- Predicted Form Distribution ---
+other: 16
+couplet: 11
+sonnet: 3
+
+

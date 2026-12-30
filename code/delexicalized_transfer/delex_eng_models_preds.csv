@@ -1,0 +1,121 @@
+Corpus,Poem ID,Ground Truth,Eng-LR-d-s,Eng-LR-d-s_prob,Eng-LR-d-d,Eng-LR-d-d_prob,Eng-SVC-d-s,Eng-SVC-d-s_prob,Eng-SVC-d-d,Eng-SVC-d-d_prob
+Czech,1,sonet,sonnet,0.3968,sonnet,0.4301,sonnet,0.1966,sonnet,0.2142
+Czech,2,sonet,ekphrasis,0.3192,ekphrasis,0.3899,sonnet,0.2523,sonnet,0.1867
+Czech,3,sonet,sonnet,0.3775,couplet,0.3491,sonnet,0.2096,sonnet,0.1853
+Czech,4,sonet,sonnet,0.5365,sonnet,0.445,sonnet,0.2635,sonnet,0.231
+Czech,5,gazel,couplet,0.4506,couplet,0.4302,couplet,0.1921,couplet,0.1789
+Czech,6,sonet,sonnet,0.539,sonnet,0.462,sonnet,0.233,sonnet,0.2278
+Czech,7,sonet,sonnet,0.3968,sonnet,0.3727,sonnet,0.1966,sonnet,0.1887
+Czech,8,sonet,sonnet,0.5258,sonnet,0.4364,sonnet,0.2611,sonnet,0.2289
+Czech,9,siciliána,couplet,0.4349,couplet,0.4347,couplet,0.1544,couplet,0.1473
+Czech,10,sonet,sonnet,0.3596,sonnet,0.3552,sonnet,0.1631,sonnet,0.16
+Czech,11,strofa venuše a adonise,pastoral,0.228,pastoral,0.217,prose poem,0.091,prose poem,0.0941
+Czech,12,sonet,sonnet,0.5255,sonnet,0.4301,sonnet,0.2458,sonnet,0.2142
+Czech,13,sonet,sonnet,0.3879,sonnet,0.3658,sonnet,0.195,sonnet,0.1872
+Czech,14,sonet,ekphrasis,0.3192,ekphrasis,0.3899,sonnet,0.2523,sonnet,0.1867
+Czech,15,sonet,sonnet,0.3614,sonnet,0.3566,sonnet,0.1635,sonnet,0.1603
+Czech,16,sonet,sonnet,0.5273,sonnet,0.4426,sonnet,0.2778,sonnet,0.2451
+Czech,17,sonet,sonnet,0.4738,sonnet,0.3948,sonnet,0.1853,sonnet,0.1631
+Czech,18,madrigal,sonnet,0.3798,sonnet,0.2901,sonnet,0.123,sonnet,0.1036
+Czech,19,sonet,sonnet,0.3614,sonnet,0.3566,sonnet,0.1635,sonnet,0.1603
+Czech,20,stance,couplet,0.3838,couplet,0.3816,couplet,0.1441,couplet,0.1377
+Czech,21,madrigal,ekphrasis,0.2887,ekphrasis,0.311,prose poem,0.0918,prose poem,0.0935
+Czech,22,ritornel,sonnet,0.2703,ekphrasis,0.3008,prose poem,0.0881,prose poem,0.0894
+Czech,23,ritornel,sonnet,0.2703,ekphrasis,0.3008,prose poem,0.0881,prose poem,0.0894
+Czech,24,hrdinský kuplet,sonnet,0.1855,sonnet,0.187,prose poem,0.1001,prose poem,0.1031
+Czech,25,sonet,sonnet,0.4955,sonnet,0.3992,sonnet,0.2262,sonnet,0.1959
+Czech,26,strofa venuše a adonise,couplet,0.329,couplet,0.3258,dramatic monologue,0.142,dramatic monologue,0.1272
+Czech,27,sonet,sonnet,0.3848,sonnet,0.3287,sonnet,0.2242,sonnet,0.189
+Czech,28,sonet,sonnet,0.5394,sonnet,0.3681,sonnet,0.2548,sonnet,0.1877
+Czech,29,strofa venuše a adonise,couplet,0.2498,couplet,0.2506,ode,0.1143,ode,0.1024
+Czech,30,sonet,sonnet,0.3614,sonnet,0.3566,sonnet,0.1635,sonnet,0.1603
+German,1,,haiku,0.7963,haiku,0.8233,haiku,0.2395,haiku,0.2457
+German,2,,couplet,0.6767,couplet,0.6787,couplet,0.2901,couplet,0.2733
+German,3,,prose poem,0.35,couplet,0.3182,prose poem,0.2775,prose poem,0.286
+German,4,,quatrain,0.2488,quatrain,0.235,prose poem,0.1877,prose poem,0.183
+German,5,,common measure,0.2524,common measure,0.2805,blank verse,0.0859,prose poem,0.0845
+German,6,,couplet,0.4729,couplet,0.4406,couplet,0.1592,couplet,0.1554
+German,7,,common measure,0.5438,common measure,0.5324,common measure,0.137,common measure,0.1264
+German,8,,blank verse,0.327,blank verse,0.3069,blank verse,0.163,blank verse,0.1441
+German,9,,couplet,0.5393,couplet,0.4902,couplet,0.3171,couplet,0.2981
+German,10,,sonnet,0.9404,sonnet,0.9234,sonnet,0.3813,sonnet,0.3541
+German,11,,couplet,0.2138,couplet,0.1979,couplet,0.1687,couplet,0.1577
+German,12,,prose poem,0.9063,prose poem,0.8586,prose poem,0.3547,prose poem,0.331
+German,13,,couplet,0.3914,couplet,0.3783,couplet,0.1305,couplet,0.1274
+German,14,,couplet,0.2128,couplet,0.1984,aubade,0.1022,aubade,0.0979
+German,15,,sonnet,0.3157,couplet,0.2243,prose poem,0.1469,prose poem,0.1429
+German,16,,prose poem,0.9135,prose poem,0.8651,prose poem,0.3363,prose poem,0.3237
+German,17,,ode,0.1874,ode,0.1771,prose poem,0.11,prose poem,0.1129
+German,18,,couplet,0.3023,couplet,0.2826,prose poem,0.1379,prose poem,0.1401
+German,19,,quatrain,0.2219,quatrain,0.2309,quatrain,0.126,quatrain,0.1165
+German,20,,couplet,0.642,couplet,0.6037,couplet,0.3094,couplet,0.2905
+German,21,,common measure,0.4256,common measure,0.3866,common measure,0.1309,common measure,0.1194
+German,22,,free verse,0.4018,free verse,0.3786,free verse,0.1661,free verse,0.1592
+German,23,,dramatic monologue,0.36,dramatic monologue,0.2917,dramatic monologue,0.1224,dramatic monologue,0.1118
+German,24,,couplet,0.4927,couplet,0.4875,couplet,0.2703,couplet,0.2524
+German,25,,sonnet,0.4966,sonnet,0.4481,sonnet,0.2181,sonnet,0.2297
+German,26,,couplet,0.4413,couplet,0.4182,couplet,0.1328,couplet,0.1286
+German,27,,ekphrasis,0.3944,ekphrasis,0.3969,ekphrasis,0.3368,ekphrasis,0.2986
+German,28,,limerick,0.1903,limerick,0.1842,limerick,0.175,limerick,0.1697
+German,29,,couplet,0.5616,couplet,0.5568,couplet,0.3251,couplet,0.3111
+German,30,,couplet,0.6419,couplet,0.6571,couplet,0.3153,couplet,0.3051
+Hungarian,1,,common measure,0.1889,common measure,0.1855,couplet,0.1062,couplet,0.0967
+Hungarian,2,,couplet,0.3464,couplet,0.3521,sonnet,0.1495,couplet,0.1304
+Hungarian,3,,couplet,0.3145,couplet,0.3084,quatrain,0.1243,quatrain,0.1143
+Hungarian,4,,couplet,0.353,couplet,0.3556,sonnet,0.1428,couplet,0.1246
+Hungarian,5,,couplet,0.3941,couplet,0.3996,sonnet,0.1433,sonnet,0.1195
+Hungarian,6,,couplet,0.526,couplet,0.5006,couplet,0.1621,couplet,0.1527
+Hungarian,7,,couplet,0.342,couplet,0.3532,sonnet,0.1313,sonnet,0.1192
+Hungarian,8,,elegy,0.285,elegy,0.2602,elegy,0.13,elegy,0.1193
+Hungarian,9,,sonnet,0.3789,couplet,0.3212,sonnet,0.3,sonnet,0.2667
+Hungarian,10,,couplet,0.3279,couplet,0.3496,sonnet,0.1464,couplet,0.1192
+Hungarian,11,,aubade,0.214,aubade,0.2099,aubade,0.1073,aubade,0.1032
+Hungarian,12,,sonnet,0.2283,couplet,0.2381,sonnet,0.1331,sonnet,0.1126
+Hungarian,13,,couplet,0.3361,couplet,0.3316,quatrain,0.1252,quatrain,0.1151
+Hungarian,14,,couplet,0.704,couplet,0.691,couplet,0.2063,couplet,0.1944
+Hungarian,15,,couplet,0.4934,couplet,0.4782,couplet,0.1441,couplet,0.1355
+Hungarian,16,,couplet,0.3473,couplet,0.3577,quatrain,0.1635,quatrain,0.1511
+Hungarian,17,,ghazal,0.3816,ghazal,0.3731,couplet,0.1153,free verse,0.1012
+Hungarian,18,,couplet,0.8547,couplet,0.8364,couplet,0.3294,couplet,0.2928
+Hungarian,19,,couplet,0.4345,couplet,0.4127,couplet,0.1195,couplet,0.1141
+Hungarian,20,,limerick,0.2962,limerick,0.322,couplet,0.1423,couplet,0.1376
+Hungarian,21,,couplet,0.283,couplet,0.2761,couplet,0.105,couplet,0.1011
+Hungarian,22,,couplet,0.8499,couplet,0.8307,couplet,0.3426,couplet,0.3048
+Hungarian,23,,couplet,0.4984,couplet,0.4897,sonnet,0.1401,couplet,0.1279
+Hungarian,24,,elegy,0.1949,couplet,0.1887,couplet,0.0989,elegy,0.0946
+Hungarian,25,,couplet,0.4843,couplet,0.4887,couplet,0.1247,couplet,0.1214
+Hungarian,26,,limerick,0.4656,limerick,0.4683,couplet,0.1073,couplet,0.1036
+Hungarian,27,,haiku,0.9829,haiku,0.979,haiku,0.3898,haiku,0.3731
+Hungarian,28,,elegy,0.2466,elegy,0.2349,elegy,0.1156,elegy,0.1111
+Hungarian,29,,couplet,0.3948,couplet,0.3982,sonnet,0.1157,couplet,0.1096
+Hungarian,30,,couplet,0.35,couplet,0.3465,couplet,0.11,couplet,0.1066
+Spanish,1,sonnet,sonnet,0.3699,sonnet,0.3163,sonnet,0.2683,sonnet,0.2477
+Spanish,2,sonnet,sonnet,0.3854,sonnet,0.2898,sonnet,0.2956,sonnet,0.2626
+Spanish,3,sonnet,sonnet,0.2542,sonnet,0.2328,sonnet,0.228,sonnet,0.1772
+Spanish,4,sonnet,sonnet,0.2542,sonnet,0.2328,sonnet,0.228,sonnet,0.1772
+Spanish,5,sonnet,sonnet,0.239,sonnet,0.2053,sonnet,0.1966,sonnet,0.1887
+Spanish,6,sonnet,sonnet,0.3871,sonnet,0.3244,sonnet,0.2527,sonnet,0.2318
+Spanish,7,sonnet,sonnet,0.4596,sonnet,0.3849,sonnet,0.2811,sonnet,0.2595
+Spanish,8,sonnet,sonnet,0.2616,sonnet,0.2213,sonnet,0.1994,sonnet,0.1754
+Spanish,9,sonnet,sonnet,0.5115,sonnet,0.4266,sonnet,0.2875,sonnet,0.2658
+Spanish,10,sonnet,sonnet,0.2542,sonnet,0.2328,sonnet,0.228,sonnet,0.1772
+Spanish,11,sonnet,sonnet,0.387,sonnet,0.2909,sonnet,0.2959,sonnet,0.2629
+Spanish,12,sonnet,sonnet,0.3528,sonnet,0.247,sonnet,0.2285,sonnet,0.198
+Spanish,13,sonnet,sonnet,0.246,sonnet,0.1862,sonnet,0.2523,sonnet,0.1867
+Spanish,14,sonnet,sonnet,0.2616,sonnet,0.2213,sonnet,0.1994,sonnet,0.1754
+Spanish,15,sonnet,sonnet,0.246,sonnet,0.1862,sonnet,0.2523,sonnet,0.1867
+Spanish,16,sonnet,sonnet,0.3897,sonnet,0.2888,sonnet,0.2797,sonnet,0.2468
+Spanish,17,sonnet,sonnet,0.246,sonnet,0.1862,sonnet,0.2523,sonnet,0.1867
+Spanish,18,sonnet,sonnet,0.387,sonnet,0.2909,sonnet,0.2959,sonnet,0.2629
+Spanish,19,sonnet,sonnet,0.246,sonnet,0.1862,sonnet,0.2523,sonnet,0.1867
+Spanish,20,sonnet,limerick,0.2909,limerick,0.2583,sonnet,0.2421,sonnet,0.2246
+Spanish,21,sonnet,sonnet,0.246,sonnet,0.1862,sonnet,0.2523,sonnet,0.1867
+Spanish,22,sonnet,sonnet,0.246,sonnet,0.1862,sonnet,0.2523,sonnet,0.1867
+Spanish,23,sonnet,sonnet,0.3528,sonnet,0.247,sonnet,0.2285,sonnet,0.198
+Spanish,24,sonnet,sonnet,0.3699,sonnet,0.3163,sonnet,0.2683,sonnet,0.2477
+Spanish,25,sonnet,sonnet,0.3854,sonnet,0.2898,sonnet,0.2956,sonnet,0.2626
+Spanish,26,sonnet,sonnet,0.246,sonnet,0.1862,sonnet,0.2523,sonnet,0.1867
+Spanish,27,sonnet,sonnet,0.2616,sonnet,0.2213,sonnet,0.1994,sonnet,0.1754
+Spanish,28,sonnet,sonnet,0.3699,sonnet,0.3163,sonnet,0.2683,sonnet,0.2477
+Spanish,29,sonnet,sonnet,0.387,sonnet,0.2909,sonnet,0.2959,sonnet,0.2629
+Spanish,30,sonnet,sonnet,0.387,sonnet,0.2909,sonnet,0.2959,sonnet,0.2629

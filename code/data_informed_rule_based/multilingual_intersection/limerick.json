@@ -1,0 +1,134 @@
+{
+    "stanza_scheme": {
+        "shared_values": [
+            "5"
+        ],
+        "count_shared": 1,
+        "eng_only": [
+            "4"
+        ],
+        "eng_only_length": 1,
+        "cz_only": [],
+        "cz_only_length": 0
+    },
+    "metrical_foot_count": {
+        "shared_values": [
+            "2",
+            "3",
+            "mixed"
+        ],
+        "count_shared": 3,
+        "eng_only": [],
+        "eng_only_length": 0,
+        "cz_only": [
+            "4",
+            "5",
+            "6"
+        ],
+        "cz_only_length": 3
+    },
+    "rhyme_scheme_per_stanza": {
+        "shared_values": [
+            "1_1_2_2_1"
+        ],
+        "count_shared": 1,
+        "eng_only": [
+            "1_2_3_4",
+            "1_1_2_1"
+        ],
+        "eng_only_length": 2,
+        "cz_only": [],
+        "cz_only_length": 0
+    },
+    "average_syllable_count": {
+        "shared_values": [],
+        "count_shared": 0,
+        "eng_only": [
+            "9.75",
+            "8.5",
+            "10.25",
+            "6.8"
+        ],
+        "eng_only_length": 4,
+        "cz_only": [
+            "7.4",
+            "8.0",
+            "6.2",
+            "10.0",
+            "4.8",
+            "8.6",
+            "5.4",
+            "9.4",
+            "8.2",
+            "8.8",
+            "9.6",
+            "7.0"
+        ],
+        "cz_only_length": 12
+    },
+    "metrical_foot": {
+        "shared_values": [
+            "polymetric",
+            "trochaic"
+        ],
+        "count_shared": 2,
+        "eng_only": [
+            "amphibrachic"
+        ],
+        "eng_only_length": 1,
+        "cz_only": [
+            "dactylic"
+        ],
+        "cz_only_length": 1
+    },
+    "rhyme_scheme": {
+        "shared_values": [
+            "1 1 2 2 1"
+        ],
+        "count_shared": 1,
+        "eng_only": [
+            "1 2 3 4",
+            "1 1 2 1"
+        ],
+        "eng_only_length": 2,
+        "cz_only": [],
+        "cz_only_length": 0
+    },
+    "line_count": {
+        "shared_values": [
+            "5"
+        ],
+        "count_shared": 1,
+        "eng_only": [
+            "4"
+        ],
+        "eng_only_length": 1,
+        "cz_only": [],
+        "cz_only_length": 0
+    },
+    "total_syllables": {
+        "shared_values": [
+            "41"
+        ],
+        "count_shared": 1,
+        "eng_only": [
+            "34",
+            "39"
+        ],
+        "eng_only_length": 2,
+        "cz_only": [
+            "37",
+            "40",
+            "31",
+            "24",
+            "48",
+            "35",
+            "44",
+            "50",
+            "43",
+            "47",
+            "27"
+        ],
+        "cz_only_length": 11
+    }
+}

@@ -1,0 +1,3945 @@
+Poem ID,Corpus,Ground Truth,Gemini analyzed,GPT analyzed,Gemini plain,GPT plain
+1,German,,tercet,tercet,tercet,free verse
+2,German,,epigram,couplet,epigram in alexandrine couplets,couplet
+3,German,,quatrain,quatrain,quatrain,ode
+4,German,,quatrain,quatrain,quatrain,quatrain
+5,German,,madrigal,free verse,epigram,lyric poem
+6,German,,elegy,ode,elegy,elegy
+7,German,,quatrain,quatrain,quatrain,quatrain
+8,German,,blank verse,blank verse,blank verse,fragment
+9,German,,alexandrine couplet,couplet,couplet,couplet
+10,German,,shakespearean sonnet,sonnet,sonnet,sonnet
+11,German,,rondel,lyric poem,sestet,rondel
+12,German,,epigram,quatrain,epigram,quatrain
+13,German,,ode,ode,ode,baroque ode
+14,German,,quatrain,quatrain,quatrain,quatrain
+15,German,,irregular ode,free verse,irregular verse,limerick-inspired
+16,German,,free verse,lyric poem,free verse,free verse
+17,German,,strophic poem,ode,lied,lied/ballad
+18,German,,sestet,ode,sestain,hymn
+19,German,,quatrain,quatrain,quatrain,quatrain
+20,German,,alexandrine couplet,couplet,alexandrine couplet,couplet
+21,German,,quatrain,quatrain,volksliedstrophe,quatrain
+22,German,,blank verse,quatrain,quatrain,quatrain
+23,German,,ballad,quatrain,ballad,quatrain
+24,German,,epigram,quatrain,epigram,quatrain
+25,German,,sonnet,sonnet,sonnet,sonnet
+26,German,,irregular ode,ode,narrative poem in rhyming couplets,ode
+27,German,,heroic couplet,blankvers (with rhymed couplets),heroic couplet,heroic couplet
+28,German,,quatrain,quatrain,quatrain,quatrain
+29,German,,couplet,couplet,couplet,couplet
+30,German,,alexandrine couplet,couplet,couplet,couplet
+1,Hungarian,,octave,hungarian stanzaic form,octave,quatrain
+2,Hungarian,,lyrical poem,free verse,ode,elegy
+3,Hungarian,,quatrain,quatrain,quatrain,free verse
+4,Hungarian,,free verse,ode,free verse,free verse
+5,Hungarian,,tercet,tercet,nonce form,modernist couplet
+6,Hungarian,,free verse,free verse,prose poem,free verse
+7,Hungarian,,quatrain,quatrain,quatrain,quatrain
+8,Hungarian,,free verse,free verse,free verse,free verse
+9,Hungarian,,szonett,sonnet,sonnet,sonnet
+10,Hungarian,,kyrielle,free-form elegy,rondel,villanelle
+11,Hungarian,,quatrain,quatrain,quatrain,quatrain
+12,Hungarian,,irregular ode,free verse,free verse,free verse
+13,Hungarian,,quatrain,quatrain,quatrain,quatrain
+14,Hungarian,,free verse,free verse,free verse,free verse
+15,Hungarian,,quatrain,quatrain,quatrain,quatrain
+16,Hungarian,,quatrain,quatrain,quatrain,quatrain
+17,Hungarian,,elegiac couplet,couplet,elegiac couplet,couplet
+18,Hungarian,,narrative poem,ballad,narrative poem,narrative ballad
+19,Hungarian,,septet,free verse,elegy,elegy
+20,Hungarian,,ode,quatrain,quatrain,quatrain
+21,Hungarian,,blank verse,ode,blank verse,free verse
+22,Hungarian,,ballad,ballad,ballad,ballad
+23,Hungarian,,ballad,narrative poem,ballad,alkaioszi strófa
+24,Hungarian,,quatrain,versszak,quatrain,quatrain
+25,Hungarian,,ode,ode,octave,ode
+26,Hungarian,,elegy,ode,strophic ode,hungarian lyrical poem
+27,Hungarian,,tercet,tercet,fragment,lyric
+28,Hungarian,,ode,hungarian lyric poem,ode,hungarian stanzaic form
+29,Hungarian,,quatrain,quatrain,elegy,quatrain
+30,Hungarian,,ballad,quatrain,ballad,quatrain
+1,Czech,sonet,unrhymed sonnet,free-form sonnet,sonet,sonet
+2,Czech,sonet,sonet,sonet,sonet,sonet
+3,Czech,ritornel,tercína,tercet,stornello,free verse
+4,Czech,sonet,sonet,sonet,sonet,sonet
+5,Czech,sonet,sonet,sonet,sonet,sonet
+6,Czech,sonet,sonet,sonet,sonet,sonet
+7,Czech,sonet,sonet,sonet,sonet,sonet
+8,Czech,sonet,sonet,sonet,sonet,sonet
+9,Czech,hrdinský kuplet,hrdinský kuplet,heroic couplet,couplet,narrative poem in rhyming couplets
+10,Czech,ritornel,ritornel,ritornel,ritornel,ritornello
+11,Czech,sonet,sonet,sonet,sonet,sonet
+12,Czech,sonet,sonet,sonet,sonet,sonet
+13,Czech,sonet,sonet,sonet,sonet,sonet
+14,Czech,strofa venuše a adonise,venus and adonis stanza,sapfická strofa,sestet,elegy
+15,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+16,Czech,strofa venuše a adonise,venus and adonis stanza,czech narrative poem with structured stanzaic form,balada,narrative poem
+17,Czech,sonet,sonet,sonet,sonet,sonet
+18,Czech,strofa venuše a adonise,heroic sestet,sapfická strofa,ode,ode
+19,Czech,tercína,terza rima,free verse with structured elements,tercína,terza rima
+20,Czech,sonet,sonet,sonet,sonet,sonet
+21,Czech,madrigal,tercet,free verse,tercet,free verse
+22,Czech,sonet,sonet,sonet,sonet,quatrain
+23,Czech,sonet,sonet,sonet,sonet,sonet
+24,Czech,sonet,sonet,sonet,sonet,sonet
+25,Czech,sonet,sonet,sonet,sonet,quatrain
+26,Czech,sonet,sonet,sonet,sonet,sonet
+27,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+28,Czech,sonet,sonet,sonet,sonet,sonet
+29,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+30,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+31,Czech,sonet,sonet,sonet,sonet,sonet
+32,Czech,sonet,sonet,sonet,sonet,sonet
+33,Czech,sonet,sonet,sonet,sonet,sonet
+34,Czech,sonet,sonet,sonet,sonet,sonet
+35,Czech,sonet,sonet,sonet,sonet,sonet
+36,Czech,sonet,sonet,sonet,sonet,sonet
+37,Czech,strofa venuše a adonise,sesta rima,sestina,elegie,ode
+38,Czech,sonet,sonet,sonet,sonet,sonet
+39,Czech,sonet,sonet,sonet,sonet,sonet
+40,Czech,sonet,sonet,sonet,sonet,quatrain
+41,Czech,sonet,sonet,sonet,sonet,sonet
+42,Czech,rondó,rondel,sonet,rondeau,sonet
+43,Czech,sonet,sonet,sonet,sonet,sonet
+44,Czech,sonet,sonet,sonet,sonet,sonet
+45,Czech,sonet,sonet,sonet,sonet,sonet
+46,Czech,strofa venuše a adonise,sestet,ode,elegie,elegy
+47,Czech,sonet,sonet,sonet,sonet,quatrain
+48,Czech,siciliána,siciliána,stance / ottava rima,siciliána,sicilian octave
+49,Czech,sonet,sonet,sonet,sonet,sonet
+50,Czech,sonet,sonet,sonet,sonet,sonet
+51,Czech,madrigal,tercet,terza rima,tercet,quatrain-like tercet
+52,Czech,sonet,sonet,sonet,sonet,sonet
+53,Czech,sonet,sonet,sonet,sonet,sonet
+54,Czech,sonet,sonet,sonet,sonet,sonet
+55,Czech,sonet,sonet,sonet,sonet,sonet
+56,Czech,sonet,blank verse sonnet,free verse sonnet,sonet,free verse
+57,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+58,Czech,sonet,sonet,sonet,sonet,sonet
+59,Czech,madrigal,tercína,free verse,villanella,quatrain-like free verse
+60,Czech,sonet,sonet,sonet,sonet,sonet
+61,Czech,sonet,sonet,sonet,sonet,quatrain
+62,Czech,sonet,sonet,sonet,sonnet,sonet variation
+63,Czech,sonet,sonet,sonet,sonet,quatrain
+64,Czech,strofa venuše a adonise,venus and adonis stanza,czech-specific form,sestet,tail-rhyme stanza
+65,Czech,ritornel,ritornel,ritornel,ritornel,ritornello
+66,Czech,sonet,sonet,sonet,sonet,sonet
+67,Czech,sonet,sonet,sonet,sonet,sonet
+68,Czech,sonet,sonet,sonet,sonet,sonet
+69,Czech,sonet,sonet,sonet,sonnet,quatrain
+70,Czech,sonet,sonet,sonet,sonet,sonet
+71,Czech,sonet,sonet,sonet,sonet,quatrain
+72,Czech,madrigal,free verse,free verse,volný verš,free verse
+73,Czech,elegické distichon,blank verse,free verse,elegické distichon,ode
+74,Czech,sonet,sonet,sonet,sonet,sonet
+75,Czech,stance,stance,ode,ottava rima,ottava rima
+76,Czech,sonet,sonet,sonet,sonet,quatrain-based form
+77,Czech,sonet,sonet,sonet,sonet,sonet
+78,Czech,sonet,sonet,sonet,sonet,sonet
+79,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+80,Czech,sonet,sonet,sonet,sonet,sonet
+81,Czech,strofa venuše a adonise,heroic sestet,heroic stanza,elegy,elegy
+82,Czech,sapfická strofa,sapphic stanza,ode,sapfická strofa,ode
+83,Czech,sapfická strofa,sapfická strofa,ode,sapfická strofa,quatrain
+84,Czech,sonet,sonet,sonet,sonet,sonet
+85,Czech,sonet,sonet,sonet,sonet,sonet
+86,Czech,sonet,sonet,sonet,sonet,sonet
+87,Czech,sonet,sonet,sonet,sonet,sonet
+88,Czech,madrigal,monorhyming tercets,tercína,tercet,tercet-based form
+89,Czech,gazel,ghazal,ghazal,gazel,ghazal
+90,Czech,madrigal,monorhyming tercets,tercet,tercet,tercet
+91,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+92,Czech,sapfická strofa,blank verse,ode,sapfická strofa,ode
+93,Czech,sonet,sonet,sonet,sonet,sonet
+94,Czech,sonet,sonet,sonet,sonet,sonet
+95,Czech,tercína,terza rima,czech lyrical poem,tercína,terza rima
+96,Czech,sonet,sonet,sonet,sonet,sonet
+97,Czech,chaucerova strofa,sonet,sonet,sonet,czech lyrical form
+98,Czech,madrigal,rondel,rondel,tercet,quatrain
+99,Czech,sonet,sonet,sonet,sonet,sonet
+100,Czech,sonet,sonet,sonet,sonet,sonet
+101,Czech,madrigal,song,czech folk poetry / children's rhyme,tercet,nursery rhyme
+102,Czech,sonet,sonet,sonet,sonet,sonet
+103,Czech,sonet,unrhymed sonnet,free verse,sonet,quatrain
+104,Czech,madrigal,villanelle,tercína,villanela,quatrain
+105,Czech,sonet,sonet,sonet,sonet,sonet
+106,Czech,rondel,rondel,rondel,rondel,rondel
+107,Czech,sonet,sonet,sonet,sonet,sonet
+108,Czech,sonet,sonet,sonet,sonet,sonet
+109,Czech,sonet,sonet,sonet,sonet,quatrain and couplet
+110,Czech,stance,ottava rima,ode,ottava rima,ottava rima
+111,Czech,madrigal,tercet,tercína,kuplet,couplet
+112,Czech,madrigal,free verse,free verse,tercet,free verse
+113,Czech,sonet,sonet,sonet,sonet,sonet
+114,Czech,sonet,sonet,sonet,sonet,sonet
+115,Czech,ritornel,tercína,tercet,ritornel,tercet
+116,Czech,sonet,sonet,sonet,sonet,sonet
+117,Czech,sonet,sonet,sonet,sonet,sonet
+118,Czech,sonet,sonet,sonet,sonnet,sonet
+119,Czech,sonet,sonet,sonet,sonet,sonet
+120,Czech,strofa venuše a adonise,venus and adonis stanza,heroic sestet,elegie,narrative poem
+121,Czech,sonet,sonet,sonet,sonet,sonet
+122,Czech,madrigal,tercet,tercína,ritornel,czech lyrical poem
+123,Czech,stance,ottava rima,ottava rima,ottava rima,ottava rima
+124,Czech,sonet,sonet,sonet,sonet,sonet
+125,Czech,sonet,sonet,sonet,sonet,sonet
+126,Czech,sonet,sonet,sonet,sonet,quatrain
+127,Czech,sonet,sonet,sonet,sonet,sonet
+128,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+129,Czech,sonet,sonet,sonet,sonet,quatrain
+130,Czech,sonet,sonet,sonet,sonet,quatrain
+131,Czech,sonet,sonet,sonet,sonet,sonet
+132,Czech,ritornel,ritornello,tercína,ritornel,tercína
+133,Czech,sonet,sonet,sonet,sonet,quatrain
+134,Czech,sonet,sonet,sonet,sonet,sonet
+135,Czech,sonet,blank verse sonnet,sonet,sonet,quatrain
+136,Czech,sonet,sonet,sonet,sonet,quatrain and tercet
+137,Czech,sonet,sonet,sonet,sonnet,sonet (variation)
+138,Czech,sonet,sonet,sonet,sonet,sonet
+139,Czech,hrdinský kuplet,couplet,heroic couplet,gazel,couplet
+140,Czech,sonet,sonet,sonet,sonet,sonet
+141,Czech,hrdinský kuplet,heroic couplet,heroic couplet,couplet,couplet
+142,Czech,sonet,sonet,sonet,sonet,sonet
+143,Czech,sonet,sonet,sonet,sonet,quatrain
+144,Czech,sonet,sonet,sonet,sonet,sonet
+145,Czech,sonet,sonet,sonet,sonet,sonet
+146,Czech,sonet,sonet,sonet,sonet,adapted sonet
+147,Czech,sonet,sonet,sonet,sonet,sonet
+148,Czech,sonet,sonet,sonet,sonet,quatrain and tercet
+149,Czech,madrigal,tercína,tercína,quatrain,quatrain
+150,Czech,sonet,sonet,sonet,sonet,sonet
+151,Czech,sonet,sonet,sonet,sonet,sonet
+152,Czech,rondó,rondeau,unique czech lyrical form,rondel,sonet
+153,Czech,sonet,sonet,sonet,sonet,sonet
+154,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+155,Czech,sonet,sonet,sonet,sonet,sonet
+156,Czech,sonet,sonet,sonet,sonet,sonet
+157,Czech,sonet,sonet,sonet,sonet,sonet
+158,Czech,madrigal,terza rima,rhymed tercets,tercína,quatrain
+159,Czech,strofa venuše a adonise,sestet,sestina,ode,quatrain (adapted)
+160,Czech,sonet,sonet,sonet,sonnet,sonet
+161,Czech,sonet,sonet,sonet,sonet,sonet
+162,Czech,sonet,sonet,sonet,sonet,sonet
+163,Czech,sonet,sonet,sonet,sonet,sonet
+164,Czech,sonet,sonet,sonet,sonet,sonet
+165,Czech,sonet,sonet,sonet,sonet,sonet
+166,Czech,sonet,sonet,sonet,sonet,sonet
+167,Czech,sonet,sonet,sonet,sonet,sonet
+168,Czech,siciliána,siciliána,stance / ottava rima,siciliána,siciliánská strofa
+169,Czech,sonet,sonet,sonet,sonet,sonet
+170,Czech,stance,ottava rima,stance / ottava rima,ottava rima,quatrain and couplet
+171,Czech,strofa venuše a adonise,poem in sestets,quatrain with couplets,sestet,quatrain with couplets
+172,Czech,sonet,sonet,sonet,sonet,sonet
+173,Czech,sonet,sonet,sonet,sonet,sonet
+174,Czech,sonet,sonet,sonet,sonet,quatrain
+175,Czech,hrdinský kuplet,heroic couplet,heroic couplet,couplet,couplet
+176,Czech,sonet,sonet,sonet,sonet,sonet
+177,Czech,strofa venuše a adonise,sestet,sestina,sestet,sextain
+178,Czech,limerik,limerick,limerick,epigram,limerick-like
+179,Czech,sonet,sonet,sonet,sonet,sonet
+180,Czech,gazel,ghazal,rondel,gazel,couplet
+181,Czech,sonet,sonet,sonet,sonet,sonet
+182,Czech,sonet,sonet,sonet,sonet,sonet
+183,Czech,sonet,sonet,sonet,sonet,quatrain
+184,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+185,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+186,Czech,sonet,sonet,sonet,sonet,sonet
+187,Czech,sonet,sonet,sonet,sonet,sonet
+188,Czech,sonet,sonet,sonet,sonet,sonet
+189,Czech,sonet,sonet,sonet,sonet,sonet
+190,Czech,sonet,sonet,sonet,sonet,sonet
+191,Czech,sonet,sonet,sonet,sonet,sonet
+192,Czech,sonet,sonet,sonet,sonet,sonet
+193,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+194,Czech,sonet,sonet,sonet,sonet,sonet
+195,Czech,sonet,sonet,sonet,sonet,sonet
+196,Czech,madrigal,sestet,tercet,sestet,sestet
+197,Czech,sestina,sestina,sestina,sestina,sestina
+198,Czech,gazel,ghazal,ode,gazel,lyric poem
+199,Czech,hrdinský kuplet,heroic couplet,heroic couplets,couplet,couplet
+200,Czech,sonet,sonet,sonet,sonet,quatrain
+201,Czech,rondel,rondel,rondel,rondel,rondel
+202,Czech,sonet,sonet,sonet,sonet,ode
+203,Czech,sonet,sonet,sonet,sonet,sonet
+204,Czech,sonet,sonet,sonet,sonet,sonet
+205,Czech,sonet,sonet,sonet,sonet,sonet
+206,Czech,sonet,sonet,sonet,sonet,sonet
+207,Czech,sonet,sonet,sonet,sonet,sonet
+208,Czech,sonet,sonet,sonet,sonet,sonet
+209,Czech,sonet,sonet,sonet,sonnet,sonet
+210,Czech,sonet,sonet,sonet,sonet,sonet
+211,Czech,sonet,sonet,sonet,sonet,sonet
+212,Czech,sonet,sonet,sonet,sonet,sonet
+213,Czech,sonet,sonet,sonet,sonet,sonet
+214,Czech,ritornel,ritornel,tercína,ritornel,tercína
+215,Czech,sonet,sonet,sonet,sonet,quatrain with a tercet
+216,Czech,sonet,sonet,sonet,sonet,sonet
+217,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+218,Czech,sonet,sonet,sonet,sonet,sonet
+219,Czech,sonet,sonet,sonet,sonet,sonet
+220,Czech,sonet,sonet,sonet,sonet,sonet
+221,Czech,elegické distichon,elegické distichon,quatrain,epigram,quatrain
+222,Czech,sonet,sonet,sonet,sonet,sonet
+223,Czech,sonet,sonet,sonet,sonet,sonet
+224,Czech,sonet,sonet,sonet,sonet,quatrain
+225,Czech,arte mayor,ode,ode,stance,ode
+226,Czech,ritornel,tercet,tercína,tercína,tercet
+227,Czech,sonet,sonet,sonet,sonet,sonet
+228,Czech,sonet,sonet,sonet,sonet,sonet
+229,Czech,sonet,sonet,sonet,sonet,sonet
+230,Czech,madrigal,tercet,free verse,tercet,free verse
+231,Czech,sonet,sonet,sonet,sonet,sonet
+232,Czech,strofa venuše a adonise,píseň,sapfická strofa,anakreontika,quatrain with couplets
+233,Czech,sonet,sonet,sonet,sonet,sonet
+234,Czech,madrigal,villanelle,rondel,vilanela,villanelle
+235,Czech,sonet,sonet,sonet,sonet,sonet
+236,Czech,sonet,sonnet,sonet,sonet,sonet
+237,Czech,sonet,sonet,sonet,sonet,sonet
+238,Czech,sonet,sonet,sonet,sonet,sonet
+239,Czech,sonet,sonnet,sonet,sonet,sonet
+240,Czech,sonet,sonet,sonet,sonet,sonet
+241,Czech,madrigal,tercet,tercet,tercet,tercína
+242,Czech,rondó,rondeau,rondel,rondeau,rondel
+243,Czech,strofa venuše a adonise,balada,sextain,balada,narrative poem
+244,Czech,sonet,sonnet,sonet,sonet,sonet
+245,Czech,sonet,sonet,sonet,sonet,sonet
+246,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+247,Czech,sonet,sonet,sonet,sonet,sonet
+248,Czech,rondó,rondel,unique/experimental form,rondeau,sonet
+249,Czech,sonet,sonet,sonet,sonet,sonet
+250,Czech,madrigal,tercet,terza rima,tercet,terza rima
+251,Czech,sonet,sonet,sonet,sonet,sonet
+252,Czech,sonet,sonet,sonet,sonet,sonet
+253,Czech,sonet,sonnet,sonet,sonet,sonet
+254,Czech,sonet,sonet,sonet,sonet,sonet
+255,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+256,Czech,strofa venuše a adonise,kuplet,sapphic stanza,kuplet,sestet series
+257,Czech,sonet,sonet,free verse,sonet,quatrain
+258,Czech,sonet,sonet,sonet,sonet,sonet
+259,Czech,sonet,sonnet,sonet,sonet,quatrain
+260,Czech,strofa venuše a adonise,epigram,modified couplet,epigram,quatrain with couplet
+261,Czech,stance,ottava rima,stance (ottava rima),ottava rima,ottava rima
+262,Czech,sonet,sonet,sonet,sonet,sonet
+263,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+264,Czech,madrigal,ritornel,tercína,ritornel,quatrain
+265,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+266,Czech,sonet,sonet,sonet,sonet,sonet
+267,Czech,sonet,sonet,sonet,sonet,sonet
+268,Czech,sonet,sonet,sonet,sonet,sonet
+269,Czech,madrigal,tercet,terza rima,tercet,tercet
+270,Czech,strofa venuše a adonise,balada,ballad,balada,ballad
+271,Czech,sonet,sonet,sonet,sonet,sonet
+272,Czech,sonet,sonet,sonet,sonet,sonet
+273,Czech,madrigal,tercet,tercína,tercet,terza rima
+274,Czech,sonet,sonet,sonet,sonet,quatrain
+275,Czech,strofa venuše a adonise,sestet,ode,sestina,quatrain with couplets
+276,Czech,siciliána,siciliána,ottava rima,siciliána,quatrain
+277,Czech,sonet,sonet,sonet,sonet,sonet
+278,Czech,sonet,sonet,sonet,sonet,sonet
+279,Czech,sonet,sonet,sonet,sonet,sonet
+280,Czech,sonet,sonet,sonet,sonet,sonet
+281,Czech,sonet,sonet,free verse sonnet,sonet,free verse
+282,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+283,Czech,rondó,rondó,rondel,rondó,rondel
+284,Czech,sonet,sonet,sonet,sonet,free verse
+285,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+286,Czech,sonet,sonet,sonet,sonet,sonet
+287,Czech,strofa venuše a adonise,ode,ode,ode,ode
+288,Czech,ritornel,ritornel,tercet,ritornel,tercet
+289,Czech,strofa venuše a adonise,óda,sestina,ode,sapfická strofa
+290,Czech,sonet,sonet,sonet,sonet,sonet
+291,Czech,sonet,sonet,sonet,sonet,sonet
+292,Czech,rondó,rondeau,unique/adapted form,rondeau,free verse with structured rhyme
+293,Czech,sonet,sonet,sonet,sonnet,sonet
+294,Czech,sonet,sonet,sonet,sonet,quatrain
+295,Czech,sonet anglický,sonet,sonet,sonet,sonet
+296,Czech,sonet,sonet,sonet,sonet,sonet
+297,Czech,sonet,sonet,sonet,sonet,sonet
+298,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+299,Czech,sonet,sonet,sonet,sonet,sonet
+300,Czech,sonet,sonet,sonet,sonet,sonet
+301,Czech,sonet,sonet,sonet,sonet,sonet
+302,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+303,Czech,sonet,sonet,sonet,sonet,quatrain
+304,Czech,sonet,sonet,sonet,sonet,sonet
+305,Czech,sonet,sonet,sonet,sonnet,sonet
+306,Czech,sonet,sonet,sonet,sonet,quatrain
+307,Czech,sonet,sonet,sonet,sonet,sonet
+308,Czech,sonet,sonet,sonet,sonet,quatrain
+309,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+310,Czech,sonet,sonet,sonet,sonet,sonet
+311,Czech,sonet,sonet,sonet,sonet,sonet
+312,Czech,sonet,sonet,sonet,sonet,incomplete sonnet
+313,Czech,sonet,sonet,sonet,sonet,sonet
+314,Czech,sonet,sonet,sonet,sonet,sonet
+315,Czech,sonet,sonet,sonet,sonet,sonet
+316,Czech,sonet,sonnet,sonet,sonet,sonet
+317,Czech,madrigal,tercet,free-form,tercet,tercet
+318,Czech,siciliána,siciliána,stance / ottava rima,siciliána,quatrain
+319,Czech,sonet,sonet,sonet,sonet,sonet
+320,Czech,sonet,sonet,sonet,sonnet,elegy
+321,Czech,stance,ottava rima,ode,ottava rima,lyrical poem
+322,Czech,sonet,sonet,sonet,sonet,sonet
+323,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+324,Czech,stance,ottava rima,ottava rima,stance,ottava rima
+325,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+326,Czech,ritornel,ritornel,tercet,tercet,tercet
+327,Czech,sonet,sonet,sonet,sonet,sonet
+328,Czech,sonet,sonet,sonet,sonet,sonet
+329,Czech,sonet,sonet,sonet,sonet,sonet
+330,Czech,sonet,sonet,sonet,sonet,sonet
+331,Czech,sonet,sonet,sonet,sonet,sonet
+332,Czech,sonet,sonet,sonet,sonet,sonet
+333,Czech,sonet,sonet,sonet,sonnet,sonet
+334,Czech,sonet,sonnet,sonet,sonet,sonet
+335,Czech,sonet,sonet,sonet,sonet,sonet
+336,Czech,ritornel,ritornel,tercína,ritornel,tercína
+337,Czech,sonet,sonet,sonet,sonet,quatrain
+338,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+339,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+340,Czech,sonet,sonet,sonet,sonet,sonet
+341,Czech,sonet,sonnet,sonet,sonet,sonet
+342,Czech,strofa venuše a adonise,epigram,lyric poem,epigram,quatrain with couplet
+343,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+344,Czech,sonet,sonet,sonet,sonet,sonet
+345,Czech,sonet,sonnet,sonet,sonet,sonet
+346,Czech,madrigal,tercína,terza rima,tercína,tercína
+347,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+348,Czech,sonet,sonet,sonet,sonet,sonet
+349,Czech,ritornel,ritornel,ritornel,ritornel,ritornello
+350,Czech,madrigal,tercet,tercína (variation),tercet,tercet
+351,Czech,sonet,sonet,sonet,sonet,sonet
+352,Czech,sonet,sonet,sonet,sonet,sonet
+353,Czech,sonet,sonet,sonet,sonet,sonet
+354,Czech,sonet,sonet,sonet,sonet,sonet
+355,Czech,tercína,tercína,ode,tercína,terza rima
+356,Czech,madrigal,ritornel,tercína,tercet,tercet
+357,Czech,sonet,sonet,sonet,sonet,quatrain
+358,Czech,sonet,sonet,sonet,sonet,sonet
+359,Czech,sonet,sonet,sonet,sonet,sonet
+360,Czech,sonet,sonet,sonet,sonet,sonet
+361,Czech,sonet,sonet,sonet,sonet,sonet
+362,Czech,sonet,sonet,sonet,sonet,sonet
+363,Czech,sonet,sonet,sonet,sonet,sonet (variation)
+364,Czech,sonet,sonet,sonet,sonet,sonet
+365,Czech,sonet,sonet,sonet,sonet,quatrain
+366,Czech,madrigal,tercet,free verse,tercet,couplet
+367,Czech,sonet,sonet,sonet,sonet,sonet
+368,Czech,madrigal,tercet,tercet-based form,tercet,quatrain
+369,Czech,sonet,sonet,sonet,sonet,sonet
+370,Czech,sonet,sonet,sonet,sonet,sonet
+371,Czech,sonet,sonet,sonet,sonet,sonet
+372,Czech,sonet,sonet,sonet,sonet,sonet
+373,Czech,ritornel,ritornel,tercet,ritornel,tercína
+374,Czech,sonet,sonet,sonet,sonet,quatrain
+375,Czech,sonet,sonet,sonet,sonet,sonet
+376,Czech,sonet,sonet,sonet,sonet,sonet
+377,Czech,sonet,sonet,sonet,sonet,sonet
+378,Czech,sonet,sonnet,sonet,sonet,sonet
+379,Czech,kasída,kuplet,couplet,couplet,couplet
+380,Czech,sonet,sonet,sonet,sonet,sonet
+381,Czech,sonet,sonet,sonet,sonet,sonet
+382,Czech,sonet,sonet,sonet,sonet,sonet
+383,Czech,sonet,sonet,sonet,sonet,sonet
+384,Czech,hrdinský kuplet,couplet,heroic couplets,couplet,couplet
+385,Czech,sonet,sonnet,sonet,sonet,sonet
+386,Czech,sonet,sonet,sonet,sonet,sonet
+387,Czech,sonet,sonet,sonet,sonet,sonet
+388,Czech,strofa venuše a adonise,sesta rima,heroic sestet,sestiště,ballad
+389,Czech,sonet,sonet,sonet,sonet,sonet
+390,Czech,sonet,sonet,sonet,sonet,quatrain
+391,Czech,sonet,sonet,sonet,sonet,sonet
+392,Czech,sonet,sonet,sonet,sonet,quatrain
+393,Czech,sonet,sonnet,sonet,sonnet,quatrain with tercet
+394,Czech,madrigal,tercet,czech tercet or structured free verse,vilanela,terza rima
+395,Czech,tercína,tercína,terza rima,tercina,terza rima
+396,Czech,sonet,sonet,sonet,sonet,sonet
+397,Czech,elegické distichon,epigram,quatrain,elegické distichon,quatrain
+398,Czech,strofa venuše a adonise,sekstina,ode,sestina,sextina
+399,Czech,sonet,sonet,sonet,sonet,quatrain
+400,Czech,siciliána,siciliána,ottava rima,sicilská oktáva,ballad
+401,Czech,sonet,sonet,sonet,sonet,sonet
+402,Czech,sonet,sonet,sonet,sonet,sonet
+403,Czech,sonet,sonet,sonet,sonet,sonet
+404,Czech,stance,stance,hrdinský kuplet,stance,quatrain with couplets
+405,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+406,Czech,sonet,sonet,sonet,sonnet,free-form
+407,Czech,sonet,sonet,sonet,sonet,sonet
+408,Czech,sonet,sonnet,sonet,sonet,sonet
+409,Czech,sonet,sonet,sonet,sonet,sonet
+410,Czech,sonet,sonet,sonet,sonet,sonet
+411,Czech,sonet,sonet,sonet,sonet,sonet
+412,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+413,Czech,sonet,sonet,sonet,sonet,sonet
+414,Czech,sonet,sonet,sonet,sonet,sonet
+415,Czech,sonet,sonet,sonet,sonet,sonet
+416,Czech,sonet,sonet,sonet,sonet,sonet
+417,Czech,sonet,sonet,sonet,sonet,sonet
+418,Czech,sonet,sonet,sonet,sonet,sonet
+419,Czech,sonet,sonet,sonet,sonet,sonet
+420,Czech,sonet,sonet,sonet,sonet,sonet
+421,Czech,sonet,sonet,sonet,sonet,sonet
+422,Czech,ritornel,ritornel,tercína,ritornel,tercína
+423,Czech,ritornel,ritornel,tercet,ritornel,tercet
+424,Czech,sonet,sonet,sonet,sonet,sonet
+425,Czech,stance,ottava rima,stance (ottava rima),ottava rima,octave
+426,Czech,sonet,sonet,free verse,sonet,free verse
+427,Czech,hrdinský kuplet,couplet,sonet,couplet,sonet
+428,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+429,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+430,Czech,sonet,sonnet,sonet,sonet,sonet
+431,Czech,sonet,sonet,sonet,sonet,sonet
+432,Czech,sonet,sonet,sonet,sonet,sonet
+433,Czech,sonet,sonet,sonet,sonet,sonet
+434,Czech,siciliána,siciliána,rondel,siciliána,rondel
+435,Czech,sonet,sonet,sonet,sonet,sonet
+436,Czech,sonet,sonet,sonet,sonet,sonet
+437,Czech,strofa venuše a adonise,sextina,sestina,sestina,sonet
+438,Czech,sonet,sonet,sonet,sonet,sonet
+439,Czech,sonet,sonet,sonet,sonet,sonet
+440,Czech,madrigal,tercet,tercína,tercet,tercína
+441,Czech,sonet,sonet,sonet,sonet,sonet
+442,Czech,sonet,sonet,sonet,sonet,sonet
+443,Czech,sonet,sonnet,sonet,sonet,sonet
+444,Czech,madrigal,tercina,free verse,tercet,free verse
+445,Czech,madrigal,ritornel,terza rima,ritornel,tercet
+446,Czech,sonet,sonet,sonet,sonet,sonet
+447,Czech,strofa venuše a adonise,epigram,šestiverší,epigram,extended couplet
+448,Czech,ritornel,ritornel,tercet,ritornel,tercet
+449,Czech,gazel,gazel,rondel,gazel,rondel
+450,Czech,strofa venuše a adonise,balada,sestina,balada,sestina
+451,Czech,sonet,sonet,sonet,sonet,sonet
+452,Czech,sonet,sonet,sonet,sonet,sonet
+453,Czech,sonet,sonet,sonet,sonet,sonet
+454,Czech,sonet,sonet,sonet,sonet,sonet
+455,Czech,sonet,sonet,sonet,sonet,sonet
+456,Czech,sonet,sonet,sonet,sonet,sonet
+457,Czech,sonet,sonet,sonet,sonet,sonet
+458,Czech,sonet,sonet,sonet,sonet,sonet
+459,Czech,stance,ottava rima,ottava rima,ottava rima,ottava rima
+460,Czech,sonet,sonet,sonet,sonet,sonet
+461,Czech,madrigal,tercet,tercína,tercet,tercet
+462,Czech,sonet,sonet,sonet,sonet,sonet
+463,Czech,sonet,sonet,sonet,sonet,sonet
+464,Czech,sonet,sonet,sonet,sonet,sonet
+465,Czech,sonet,sonet,sonet,sonet,sonet
+466,Czech,sonet,sonet,sonet,sonet,sonet
+467,Czech,sonet,sonet,sonet,sonet,sonet
+468,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+469,Czech,siciliána,siciliána,ottava rima,siciliána,quatrain
+470,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+471,Czech,sonet,sonet,sonet,sonet,sonet
+472,Czech,sonet,sonet,sonet,sonet,sonet
+473,Czech,sonet,sonet,sonet,sonet,sonet
+474,Czech,ritornel,ritornel,ritornel,ritornel,ritornello
+475,Czech,sonet,sonet,sonet,sonet,sonet
+476,Czech,tercína,tercína,volná forma,terza rima,terza rima
+477,Czech,sonet,sonet,sonet,sonet,sonet
+478,Czech,sonet,sonnet,sonet,sonet,sonet (variation)
+479,Czech,ritornel,ritornel,tercína,ritornel,tercet
+480,Czech,sonet,sonet,sonet,sonet,sonet
+481,Czech,sonet,sonnet,sonet,sonet,sonet
+482,Czech,sonet,sonet,sonet,sonet,sonet
+483,Czech,sonet,sonet,sonet,sonet,sonet
+484,Czech,sonet,sonet,sonet,sonet,free verse with quatrain elements
+485,Czech,sonet,sonet,sonet,sonet,sonet
+486,Czech,strofa venuše a adonise,epigram,sestet,epigram,quatrain with couplet
+487,Czech,sonet,sonet,sonet,sonet,sonet
+488,Czech,sonet,sonet,sonet,sonet,sonet
+489,Czech,madrigal,tercet,terza rima,tercet,quatrain
+490,Czech,sonet,sonet,sonet,sonet,sonet
+491,Czech,madrigal,tercet,tercet with monorhyme,tercet,elegy
+492,Czech,siciliána,siciliána,stance / ottava rima,siciliána,sapphic stanza
+493,Czech,sonet,sonet,sonet,sonet,sonet
+494,Czech,strofa venuše a adonise,sexta,ode,sestet,narrative poem
+495,Czech,siciliána,siciliána,octave,sicilská oktáva,octave
+496,Czech,sonet,sonnet,sonet,sonet,sonet
+497,Czech,sonet,sonet,sonet,sonet,sonet
+498,Czech,sonet,sonet,sonet,sonet,sonet
+499,Czech,sonet,sonet,sonet,sonet,sonet
+500,Czech,sonet,sonet,sonet,sonet,quatrain
+501,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+502,Czech,sonet,sonet,sonet,sonet,sonet
+503,Czech,sonet,sonet,sonet,sonet,sonet
+504,Czech,rondel,rondel,rondel,rondel,rondel
+505,Czech,gazel,gazel,ghazal,gazel,rubaiyat
+506,Czech,sonet,sonnet,sonet,sonet,sonet
+507,Czech,sonet,sonet,sonet,sonet,sonet
+508,Czech,strofa venuše a adonise,sesta rima,heroic couplet,sestina,quatrain with couplets
+509,Czech,sonet,sonet,sonet,sonet,sonet
+510,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+511,Czech,sonet,sonet,sonet,sonet,variant sonet
+512,Czech,sonet,sonet,sonet,sonet,sonet
+513,Czech,sonet,sonet,sonet,sonet,sonet
+514,Czech,strofa venuše a adonise,epigram,sestet,epigram,sextain
+515,Czech,madrigal,tercet,free verse,tercet,modern quatrain
+516,Czech,sonet,sonet,sonet,sonet,sonet
+517,Czech,sonet,sonet,sonet,sonet,sonet
+518,Czech,strofa venuše a adonise,píseň,lyric poem,píseň,lyric poem
+519,Czech,sonet,sonet,sonet,sonet,quatrain
+520,Czech,sonet,sonet,sonet,sonet,sonet
+521,Czech,sonet,sonet,sonet,sonet,sonet
+522,Czech,sonet,sonet,sonet,sonnet,sonet
+523,Czech,sonet,sonet,sonet,sonet,quatrain
+524,Czech,sonet,sonnet,sonet,sonet,sonet
+525,Czech,strofa venuše a adonise,rispet,modified sestet,rispetto,sestet
+526,Czech,sonet,sonet,sonet,sonet,sonet
+527,Czech,sonet,sonet,sonet,sonet,sonet
+528,Czech,sonet,sonet,sonet,sonnet,sonet
+529,Czech,strofa venuše a adonise,sestet,sestet,epigram,quatrain with couplet
+530,Czech,sonet,sonet,sonet,sonnet,quatrain
+531,Czech,sonet,sonet,sonet,sonet,sonet
+532,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+533,Czech,sonet,sonet,sonet,sonet,sonet
+534,Czech,sonet,sonet,sonet,sonet,sonet
+535,Czech,siciliána,siciliána,stance (ottava rima),siciliána,sicilián
+536,Czech,strofa venuše a adonise,sestet,regular stanzas,sestet,narrative poem
+537,Czech,sonet,sonet,sonet,sonet,sonet
+538,Czech,sonet,sonet,sonet,sonet,sonet
+539,Czech,sonet,sonet,sonet,sonet,sonet
+540,Czech,sonet,sonet,sonet,sonet,sonet
+541,Czech,alkajská strofa,alcejská strofa,free verse,alkajská strofa,elegy
+542,Czech,stance,ottava rima,ode,ottava rima,ottava rima
+543,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,sonet
+544,Czech,sonet,sonet,sonet,sonet,quatrain
+545,Czech,madrigal,ritornel,czech lyrical form,tercet,lyric
+546,Czech,strofa venuše a adonise,sestet,ballad,balada,narrative ballad
+547,Czech,sonet,sonet,sonet,sonet,sonet
+548,Czech,sonet,sonet,sonet,sonet,sonet
+549,Czech,strofa venuše a adonise,sestet,narrative poem with regular stanzas,balada,narrative poem
+550,Czech,sonet,sonnet,sonet,sonet,quatrain-based variation
+551,Czech,sonet,sonet,sonet,sonet,sonet
+552,Czech,sonet,sonet,sonet,sonet,sonet
+553,Czech,strofa venuše a adonise,sestina,heroic sestet,sestet,quatrain-like (czech six-line stanza)
+554,Czech,strofa venuše a adonise,óda,ode,sestet,rhymed couplets
+555,Czech,sonet,sonet,sonet,sonet,sonet
+556,Czech,sonet,sonet,sonet,sonet,sonet
+557,Czech,sonet,sonet,sonet,sonet,quatrain
+558,Czech,madrigal,tercet,tercína,tercet,tercet form with consistent rhyme
+559,Czech,strofa venuše a adonise,elegie,sestina,elegie,quatrain with couplets
+560,Czech,strofa venuše a adonise,sestet,sestina,sestet,ballad
+561,Czech,sonet,sonet,sonet,sonet,sonet
+562,Czech,sonet,sonet,sonet,sonet,sonet
+563,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+564,Czech,stance,ottava rima,stance (ottava rima),ottava rima,rhyme royal
+565,Czech,alkajská strofa,alkajská strofa,quatrain,alkajská strofa,quatrain
+566,Czech,rondel,rondel,rondel,rondo,rondel
+567,Czech,sonet,sonet,sonet,sonnet,sonet
+568,Czech,sapfická strofa,sapfická strofa,ode,sapfická strofa,ode
+569,Czech,sonet,sonet,sonet,sonet,sonet
+570,Czech,sonet,sonet,sonet,sonet,adapted sonet
+571,Czech,sonet,sonet,sonet,sonet,sonet
+572,Czech,sonet,sonet,sonet,sonet,sonet
+573,Czech,madrigal,tercet,tristich,tercet,quatrain
+574,Czech,sonet,sonet,sonet,sonet,sonet
+575,Czech,sonet,sonet,sonet,sonet,sonet
+576,Czech,elegické distichon,elegické distichon,ode,elegické distichon,quatrain
+577,Czech,sonet,sonet,sonet,sonet,sonet
+578,Czech,sonet,sonet,sonet,sonet,sonet
+579,Czech,strofa venuše a adonise,sestet,sapfická strofa,sestet,quatrain with couplets
+580,Czech,sonet,sonet,sonet,sonet,sonet
+581,Czech,sonet,sonnet,sonet,sonet,sonet
+582,Czech,sonet,sonet,sonet,sonet,quatrain
+583,Czech,sonet,sonet,sonet,sonet,sonet
+584,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,quatrain
+585,Czech,stance,ottava rima,ode,stance,czech narrative poem
+586,Czech,sonet,sonet,sonet,sonet,sonet
+587,Czech,sonet,sonet,sonet,sonet,quatrain
+588,Czech,sonet,sonet,sonet,sonet,sonet
+589,Czech,strofa venuše a adonise,sekstína,sestina,sestina,sonet
+590,Czech,sonet,sonet,sonet,sonet,sonet
+591,Czech,sonet,sonet,sonet,sonet,quatrain
+592,Czech,strofa venuše a adonise,sesta rima,sestina-like structure,sestet,sestina
+593,Czech,rondel,rondel,quatrain-based free verse,rondel,rondel
+594,Czech,madrigal,volný verš,elegy,elegie,elegy
+595,Czech,sonet,sonet,sonet,sonet,sonet
+596,Czech,sonet,sonet,free verse,sonet,free verse
+597,Czech,strofa venuše a adonise,elegy,sestina,sestina,elegy
+598,Czech,sonet,sonet,sonet,sonet,sonet
+599,Czech,sonet,sonet,sonet,sonet,sonet
+600,Czech,ritornel,ritornel,tercet,stornelo,tercet
+601,Czech,gazel,gazel,píseň,gazel,czech lyrical poem
+602,Czech,sonet,sonet,sonet,sonet,sonet
+603,Czech,strofa venuše a adonise,sestet,quatrain with couplets,píseň,quatrain
+604,Czech,sonet,sonet,sonet,sonet,sonet
+605,Czech,sonet,sonet,sonet,sonet,sonet
+606,Czech,sonet,sonet,sonet,sonet,quatrain
+607,Czech,sonet,sonet,sonet,sonet,sonet
+608,Czech,siciliána,siciliána,stance / ottava rima,siciliána,sicilian octave
+609,Czech,sonet,sonet,sonet,sonet,sonet
+610,Czech,madrigal,tercet,tercína,tercet,free verse
+611,Czech,strofa venuše a adonise,sesta rima,ode,óda,sextain
+612,Czech,sonet,sonet,sonet,sonet,sonet
+613,Czech,sonet,sonet,sonet,sonet,sonet
+614,Czech,sonet,sonet,sonet,sonet,sonet
+615,Czech,sonet,sonet,sonet,sonet,sonet
+616,Czech,sonet,sonnet,sonet,sonet,sonet
+617,Czech,sonet,sonet,sonet,sonet,sonet
+618,Czech,sonet,sonet,sonet,sonet,sonet
+619,Czech,sonet,sonnet,sonet,sonet,sonet
+620,Czech,stance,ottava rima,ottava rima,ottava rima,ottava rima
+621,Czech,sonet,sonet,sonet,sonet,sonet
+622,Czech,strofa venuše a adonise,sesta rima,sestina,sestet,narrative poem
+623,Czech,sonet,sonet,sonet,sonnet,sonet
+624,Czech,sonet,sonet,sonet,sonet,sonet
+625,Czech,sonet,sonet,sonet,sonet,sonet
+626,Czech,madrigal,tercína,terza rima,tercína,tercína
+627,Czech,sonet,sonet,sonet,sonet,sonet
+628,Czech,madrigal,tercet,tercína,tercet,tercet
+629,Czech,sonet,sonet,sonet,sonet,sonet
+630,Czech,stance,ottava rima,ottava rima,ottava rima,quatrain and couplet
+631,Czech,madrigal,tercína,terza rima,tercína,czech lyrical form
+632,Czech,sonet,sonet,sonet,sonet,sonet
+633,Czech,sonet,sonet,sonet,sonet,quatrain
+634,Czech,sonet,sonet,sonet,sonet,sonet
+635,Czech,madrigal,tercet,terza rima,tercet,tercína
+636,Czech,sonet,sonet,sonet,sonet,sonet
+637,Czech,sonet,sonet,sonet,sonet,sonet
+638,Czech,sonet,sonet,sonet,sonet,sonet
+639,Czech,stance,ottava rima,stance / ottava rima,ottava rima,rhyme royal
+640,Czech,sonet,sonet,sonet,sonnet,sonet
+641,Czech,sonet,sonet,sonet,sonet,sonet
+642,Czech,sonet,sonet,sonet,sonet,sonet
+643,Czech,sonet,sonet,sonet,sonet,sonet
+644,Czech,sonet,sonet,sonet,sonet,sonet
+645,Czech,sonet,sonet,sonet,sonet,sonet
+646,Czech,sonet,sonet,sonet,sonet,sonet
+647,Czech,sonet,sonet,sonet,sonet,quatrain
+648,Czech,sonet,sonet,sonet,sonet,sonet
+649,Czech,sonet,sonet,sonet,sonet,modified sonnet
+650,Czech,ritornel,ritornel,ritornel,ritornel,terza rima
+651,Czech,strofa venuše a adonise,sestet,unique or less common form,sixain,quatrain
+652,Czech,sonet,sonet,sonet,sonet,sonet
+653,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+654,Czech,sonet,sonet,sonet,sonet,sonet
+655,Czech,sonet,sonet,sonet,sonet,quatrain
+656,Czech,limerik,limerick,quintain,limerick,quintain
+657,Czech,sonet,sonet,sonet,sonet,sonet
+658,Czech,sonet,sonet,sonet,sonet,sonet
+659,Czech,sonet,sonet,sonet,sonet,sonet
+660,Czech,stance,ottava rima,stance (ottava rima),stance,rhyme royal
+661,Czech,sonet,sonnet,sonet,sonet,sonet
+662,Czech,sonet,sonet,sonet,sonet,sonet
+663,Czech,sonet anglický,sonet,sonet,sonet,sonet
+664,Czech,sestina,sestina,sestina,sestina,sestina
+665,Czech,sonet,sonet,sonet,sonet,sonet
+666,Czech,sonet,sonet,sonet,sonet,sonet (petrarchan)
+667,Czech,sonet,sonet,sonet,sonet,sonet
+668,Czech,strofa venuše a adonise,ode,ode,ode,ode
+669,Czech,rondó,sestet,free verse,volný verš,free verse
+670,Czech,strofa venuše a adonise,sestet,sestina,elegie,quatrain with couplets
+671,Czech,ritornel,ritornel,tercína,ritornel,tercína
+672,Czech,sonet,sonet,sonet,sonet,sonet
+673,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+674,Czech,sonet,sonet,sonet,sonet,sonet
+675,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,rhymed couplets
+676,Czech,madrigal,tercina,terza rima,ritornel,tercína
+677,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+678,Czech,sapfická strofa,sapfická strofa,quatrain,sapfická strofa,quatrain
+679,Czech,sonet,sonet,sonet,sonet,sonet
+680,Czech,sonet,sonnet,sonet,sonet,sonet
+681,Czech,sonet,sonet,sonet,sonet,sonet
+682,Czech,sonet,sonet,sonet,sonet,sonet
+683,Czech,madrigal,tercet,tercína,tercet,structured free verse
+684,Czech,sonet,sonet,sonet,sonet,sonet
+685,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+686,Czech,sonet,sonet,sonet,sonet,sonet
+687,Czech,sonet,sonet,sonet,sonet,sonet
+688,Czech,sonet,sonet,sonet,sonet,sonet
+689,Czech,sonet,sonet,sonet,sonet,sonet
+690,Czech,sonet,sonnet,sonet,sonet,sonet
+691,Czech,strofa venuše a adonise,sextain,ode,sestina,ode
+692,Czech,sonet,sonet,sonet,sonet,sonet
+693,Czech,sonet,sonet,sonet,sonet,sonet
+694,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+695,Czech,madrigal,tercet,tercína,tercet,tercet
+696,Czech,rondel,rondel,rondeau,rondel,rondeau
+697,Czech,sonet,sonet,sonet,sonet,sonet
+698,Czech,strofa venuše a adonise,ode,ode,ode,ode
+699,Czech,sonet,sonet,sonet,sonet,sonet
+700,Czech,sonet,sonet,sonet,sonet,sonet
+701,Czech,sonet,sonet,sonet,sonet,sonet
+702,Czech,sonet,sonet,sonet,sonet,sonet
+703,Czech,sonet,sonet,sonet,sonet,sonet
+704,Czech,strofa venuše a adonise,sestet,ode,sestet,rondel
+705,Czech,tercína,tercína,terza rima,tercína,terza rima
+706,Czech,strofa venuše a adonise,sestet,sestet,sestet,stance
+707,Czech,sonet,sonet,sonet,sonet,sonet
+708,Czech,elegické distichon,elegické distichon,quatrain,epigram,quatrain
+709,Czech,sonet,sonet,sonet,sonet,sonet
+710,Czech,madrigal,gazel,czech tercet form,tercet,quatrain
+711,Czech,sonet,sonet,sonet,sonet,sonet
+712,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+713,Czech,sonet,sonet,sonet,sonet,sonet
+714,Czech,sonet,sonet,sonet,sonet,adapted sonet
+715,Czech,sonet,sonet,sonet,sonet,elegy
+716,Czech,sonet,sonet,sonet,sonet,sonet
+717,Czech,sonet,sonet,sonet,sonet,sonet
+718,Czech,sonet,sonet,sonet,sonet,sonet
+719,Czech,sonet,sonet,sonet,sonet,quatrain
+720,Czech,madrigal,sestet,lyrical tercet,sestet,lyrical tercet
+721,Czech,sonet,sonet,sonet,sonet,sonet
+722,Czech,stance,ottava rima,ottava rima,ottava rima,hrdinský kuplet
+723,Czech,elegické distichon,elegické distichon,quatrain,elegické distichon,quatrain
+724,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+725,Czech,sonet,sonet,sonet,sonet,sonet
+726,Czech,sonet,sonet,sonet,sonet,quatrain
+727,Czech,stance,ottava rima,ottava rima,ottava rima,ottava rima
+728,Czech,sonet,sonet,sonet,sonet,sonet
+729,Czech,sonet,sonet,sonet,sonet,petrarchan sonnet (variation)
+730,Czech,sonet,sonet,sonet,sonet,sonet
+731,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+732,Czech,sonet,sonet,sonet,sonet,sonet
+733,Czech,sapfická strofa,sapfická strofa,quatrain,sapfická strofa,ode
+734,Czech,strofa venuše a adonise,ode,ode,óda,extended quatrain
+735,Czech,sonet,sonet,sonet,sonet,sonet
+736,Czech,ritornel,ritornel,tercet,ritornel,tercína
+737,Czech,hrdinský kuplet,couplet,sonet,couplet,couplet
+738,Czech,sonet,sonet,sonet,sonet,quatrain
+739,Czech,chaucerova strofa,rhyme royal,free-form,královská sloka,free verse
+740,Czech,sonet,sonnet,sonet,sonet,quatrain
+741,Czech,sonet,sonet,sonet,sonet,sonet
+742,Czech,sonet,sonet,sonet,sonet,sonet
+743,Czech,sonet,sonet,sonet,sonet,sonet
+744,Czech,sonet,sonet,sonet,sonet,sonet
+745,Czech,sonet,sonet,sonet,sonet,sonet
+746,Czech,sonet,sonet,sonet,sonet,quatrain
+747,Czech,sonet,sonet,sonet,sonet,sonet
+748,Czech,sonet,sonet,sonet,sonet,sonet
+749,Czech,sonet,sonet,sonet,sonet,sonet
+750,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+751,Czech,sonet,sonet,sonet,sonet,sonet
+752,Czech,sonet,sonet,sonet,sonet,sonet
+753,Czech,sonet,sonet,sonet,sonet,sonet
+754,Czech,sonet,sonet,sonet,sonet,sonet
+755,Czech,sonet,sonet,sonet,sonet,sonet
+756,Czech,strofa venuše a adonise,ode,ode,óda,ode
+757,Czech,sonet,sonet,sonet,sonet,quatrain
+758,Czech,stance,stance,ode,stance,ottava rima
+759,Czech,sonet,sonet,sonet,sonet,sonet
+760,Czech,sonet,sonet,sonet,sonet,sonet
+761,Czech,sonet,sonet,sonet,sonet,sonet
+762,Czech,ritornel,ritornel,tercet,ritornel,tercet
+763,Czech,gazel,gazel,lyric poem,gazel,free verse with monorhyme
+764,Czech,sonet,sonet,sonet,sonet,sonet
+765,Czech,sonet,sonet,sonet,sonet,sonet
+766,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+767,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+768,Czech,sonet,sonet,sonet,sonet,sonet
+769,Czech,sonet,sonet,sonet,sonet,sonet
+770,Czech,sonet,sonet,sonet,sonet,sonet
+771,Czech,sonet,sonnet,sonet,sonet,sonet
+772,Czech,stance,ottava rima,ottava rima,ottava rima,ottava rima
+773,Czech,sonet,sonet,sonet,sonet,sonet
+774,Czech,sapfická strofa,sapfická strofa,ode,sapfická strofa,quatrain
+775,Czech,sonet,sonet,sonet,sonet,sonet
+776,Czech,stance,ottava rima,ottava rima,stance,ottava rima
+777,Czech,sonet,sonet,sonet,sonet,sonet
+778,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+779,Czech,sonet,sonet,sonet,sonet,sonet
+780,Czech,sonet,sonet,sonet,sonet,sonet
+781,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,sonet
+782,Czech,sonet,sonet,sonet,sonet,quatrain with tercet
+783,Czech,sonet,sonnet,sonet,sonet,sonet
+784,Czech,sonet,sonet,sonet,sonet,sonet
+785,Czech,sonet,sonet,sonet,sonet,sonet
+786,Czech,sonet,sonnet,sonet,sonet,sonet
+787,Czech,sonet,sonet,sonet,sonet,quatrain
+788,Czech,sonet,sonet,sonet,sonet,sonet
+789,Czech,sonet,sonet,sonet,sonet,sonet
+790,Czech,strofa venuše a adonise,ode,sestina,sestet,czech lyrical poem
+791,Czech,sonet,sonet,sonet,sonet,sonet
+792,Czech,strofa venuše a adonise,epigram,czech lyrical poetry,epigram,sestet
+793,Czech,sonet,sonet,sonet,sonet,sonet
+794,Czech,sonet,sonet,sonet,sonet,sonet
+795,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+796,Czech,strofa venuše a adonise,elegy,ode,elegie,elegy
+797,Czech,madrigal,tercet,tercína,tercet,terza rima
+798,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,quatrain
+799,Czech,strofa venuše a adonise,ode,ode,sextina,hrdinský kuplet
+800,Czech,sonet,sonet,sonet,sonet,sonet
+801,Czech,sonet,sonet,sonet,sonet,quatrain
+802,Czech,rondó,rondeau,lyrical poem,rondó,czech lyrical poem
+803,Czech,sonet,sonet,sonet,sonet,quatrain
+804,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+805,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+806,Czech,gazel,gazel,sonet,gazel,refrain-based free verse
+807,Czech,sonet,sonet,sonet,sonet,sonet
+808,Czech,sonet,sonet,sonet,sonet,sonet
+809,Czech,sonet,sonet,sonet,sonet,sonet
+810,Czech,sonet,sonet,sonet,sonet,quatrain
+811,Czech,sonet,sonet,sonet,sonet,sonet
+812,Czech,sonet,sonet,sonet,sonet,sonet
+813,Czech,sonet,sonet,sonet,sonet,sonet
+814,Czech,strofa venuše a adonise,sextina,ode,elegie,elegy
+815,Czech,madrigal,tercet,tercína,tercet,rondel
+816,Czech,sonet,sonet,sonet,sonet,sonet
+817,Czech,strofa venuše a adonise,sestet,stanzaic poem,sestet,ballad
+818,Czech,sonet,sonet,sonet,sonet,sonet
+819,Czech,strofa venuše a adonise,elegie,sapfická strofa,sestet,quatrain with couplets
+820,Czech,madrigal,ritornel,czech tercet with monorhyme,villanella,quatrain
+821,Czech,sonet,sonet,sonet,sonet,sonet
+822,Czech,sonet,sonet,sonet,sonet,sonet
+823,Czech,sonet,sonet,sonet,sonet,sonet
+824,Czech,sonet,sonet,sonet,sonnet,sonet
+825,Czech,strofa venuše a adonise,sestina,ode,sestina,quatrain
+826,Czech,ritornel,ritornel,tercet,ritornel,tercet
+827,Czech,stance,ottava rima,stance / ottava rima,stance,ottava rima
+828,Czech,sonet,sonet,sonet,sonet,quatrain
+829,Czech,sonet,sonet,sonet,sonet,quatrain
+830,Czech,siciliána,siciliána,ottava rima,siciliána,sicilián
+831,Czech,sonet,sonet,sonet,sonet,sonet
+832,Czech,sonet,sonet,sonet,sonet,sonet
+833,Czech,sonet,sonet,sonet,sonet,sonet
+834,Czech,sonet,sonnet,sonet,sonet,sonet
+835,Czech,sestina,sestina,free verse with structured stanzas,sestina,sestina
+836,Czech,sonet,sonet,sonet,sonet,sonet
+837,Czech,sonet,sonet,sonet,sonnet,sonet
+838,Czech,sonet,sonet,sonet,sonet,sonet
+839,Czech,ritornel,ritornel,ritornel,ritornel,ritornello
+840,Czech,stance,ottava rima,ottava rima,ottava rima,ottava rima
+841,Czech,sonet,sonet,sonet,sonet,sonet
+842,Czech,sonet,sonet,sonet,sonet,sonet
+843,Czech,gazel,gazel,modified villanelle,gazel,ghazal
+844,Czech,sonet,sonet,sonet,sonnet,sonet
+845,Czech,sonet,sonet,sonet,sonnet,sonet
+846,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+847,Czech,sonet,sonnet,sonet,sonet,sonet
+848,Czech,sonet,sonet,sonet,sonet,quatrain
+849,Czech,sonet,sonet,sonet,sonet,sonet
+850,Czech,sonet,sonet,sonet,sonet,sonet
+851,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+852,Czech,sonet,sonet,sonet,sonet,sonet
+853,Czech,strofa venuše a adonise,rispet,sestet,epigram,sestet
+854,Czech,sonet,sonet,sonet,sonet,sonet
+855,Czech,sonet,sonet,sonet,sonet,sonet
+856,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+857,Czech,sonet,sonet,sonet,sonet,sonet
+858,Czech,sonet,sonet,sonet,sonet,quatrain
+859,Czech,madrigal,tercet,rondel-like,tercet,quatrain
+860,Czech,sonet,sonet,sonet,sonet,lyrical poem
+861,Czech,sonet,sonnet,sonet,sonet,sonet
+862,Czech,sonet,sonet,sonet,sonet,sonet
+863,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+864,Czech,madrigal,tercet,czech lyrical form,tercet,quatrain variant
+865,Czech,sonet,sonet,sonet,sonnet,sonet
+866,Czech,strofa venuše a adonise,romance,rondel,romance,quatrain with couplet
+867,Czech,sonet,sonet,sonet,sonet,sonet
+868,Czech,strofa venuše a adonise,balada,sapphic stanza,balada,ballad
+869,Czech,madrigal,tercet,tercína,tercet,tercet-based form
+870,Czech,sonet,sonet,sonet,sonet,sonet
+871,Czech,ritornel,tercet,tercet,tercína,tercet
+872,Czech,sonet,sonet,sonet,sonet,sonet
+873,Czech,madrigal,tercet,tercína,tercet,tercet
+874,Czech,sonet,sonet,sonet,sonet,sonet
+875,Czech,sonet,sonet,sonet,sonet,sonet
+876,Czech,sonet,sonet,sonet,sonet,sonet
+877,Czech,sonet,sonet,sonet,sonet,sonet
+878,Czech,spenserova strofa,spenserská strofa,ode,spenserská strofa,ode
+879,Czech,ritornel,ritornel,tercet,ritornel,sapphic stanza
+880,Czech,sonet,sonet,sonet,sonet,sonet
+881,Czech,strofa venuše a adonise,ode,ode,sekstina,ode
+882,Czech,sonet,sonet,sonet,sonet,modified quatrain and tercet
+883,Czech,sonet,sonet,sonet,sonet,sonet
+884,Czech,sonet,sonet,sonet,sonet,sonet
+885,Czech,sonet,sonet,sonet,sonet,quatrain and tercet combination
+886,Czech,tercína,terza rima,ode,tercína,terza rima
+887,Czech,ritornel,ritornel,tercína,ritornel,tercína
+888,Czech,madrigal,tercet,tercína,tercet,tercína
+889,Czech,sonet,sonet,sonet,sonet,sonet
+890,Czech,stance,stance,ottava rima,ottava rima,ottava rima
+891,Czech,siciliána,siciliána,ottava rima,siciliána,ottava rima
+892,Czech,tercína,tercína,terza rima,tercína,terza rima
+893,Czech,sonet,sonet,sonet,sonet,sonet
+894,Czech,sonet,sonet,sonet,sonet,sonet
+895,Czech,strofa venuše a adonise,sestet,czech lyrical poem,píseň,lyric poem
+896,Czech,stance,ottava rima,stance (ottava rima),ottava rima,hrdinský kuplet
+897,Czech,sonet,sonet,sonet,sonet,sonet
+898,Czech,sonet,sonet,sonet,sonet,quatrain
+899,Czech,sonet,sonet,sonet,sonet,sonet
+900,Czech,sonet,sonet,sonet,sonet,sonet
+901,Czech,sonet,sonet,sonet,sonet,sonet
+902,Czech,sonet,sonnet,sonet,sonet,sonet
+903,Czech,sonet,sonet,sonet,sonet,sonet
+904,Czech,sonet,sonet,sonet,sonet,sonet
+905,Czech,gazel,gazel,ode,gazel,rondel
+906,Czech,sonet,sonet,sonet,sonet,sonet
+907,Czech,sonet,sonet,sonet,sonet,sonet
+908,Czech,sonet,sonet,sonet,sonet,sonet
+909,Czech,elegické distichon,elegické distichon,free-form sonnet,elegie,free verse
+910,Czech,sonet,sonet,sonet,sonet,sonet
+911,Czech,sonet,sonet,sonet,sonet,sonet
+912,Czech,sonet,sonet,sonet,sonet,quatrain
+913,Czech,rondó,rondeau,czech-specific form (possibly a variation of rondel),rondó,rondel
+914,Czech,ritornel,ritornel,tercet,ritornel,tercet
+915,Czech,stance,stance,ottava rima,stance,ottava rima
+916,Czech,sonet,sonet,sonet,sonet,quatrain
+917,Czech,sonet,sonet,sonet,sonet,sonet
+918,Czech,gazel,ghazal,ghazal,ghazel,ghazal
+919,Czech,sonet,sonet,sonet,sonet,sonet
+920,Czech,sonet,sonet,sonet,sonet,sonet
+921,Czech,sonet,sonet,sonet,sonet,sonet
+922,Czech,strofa venuše a adonise,píseň,ode,hymnus,hymn
+923,Czech,madrigal,tercet,experimental tercet,ritornel,tercína
+924,Czech,strofa venuše a adonise,elegy,elegy,elegie,elegy
+925,Czech,limerik,limerick,limerick,limerik,occasional verse
+926,Czech,sonet,sonet,sonet,sonet,sonet
+927,Czech,sonet,sonet,sonet,sonet,sonet
+928,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+929,Czech,strofa venuše a adonise,sestet,rondel,sixain,czech lyrical form
+930,Czech,sapfická strofa,sapfická strofa,free verse,sapfická strofa,free verse
+931,Czech,madrigal,tercína,terza rima,terza rima,tercína
+932,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+933,Czech,sonet,sonet,sonet,sonet,sonet
+934,Czech,stance,stance,ottava rima,stance,sonet
+935,Czech,sonet,sonet,sonet,sonet,sonet
+936,Czech,madrigal,tercet,czech tercet form,tercet,quatrain with tercets
+937,Czech,sonet,sonet,sonet,sonet,sonet
+938,Czech,sonet,sonet,sonet,sonet,sonet
+939,Czech,strofa venuše a adonise,elegie,elegy,elegie,elegy
+940,Czech,sonet,sonnet,sonet,sonet,sonet
+941,Czech,strofa venuše a adonise,elegie,rondel,sestet,lyrical poem
+942,Czech,sonet,sonet,sonet,sonet,sonet
+943,Czech,sonet,sonnet,sonet,sonet,sonet
+944,Czech,madrigal,tercet,czech tercet or custom form,tercet,terza rima
+945,Czech,sonet,sonet,sonet,sonet,sonet
+946,Czech,sonet,sonet,sonet,sonet,sonet
+947,Czech,ritornel,ritornel,tercína,ritornel,tercet
+948,Czech,sonet,sonnet,sonet,sonet,sonet variant
+949,Czech,sonet,sonet,sonet,sonet,sonet
+950,Czech,stance,ottava rima,ottava rima,ottava rima,rhyme royal
+951,Czech,sonet,sonet,sonet,sonet,quatrain
+952,Czech,sonet,sonet,sonet,sonet,sonet
+953,Czech,sonet,sonet,sonet,sonet,sonet
+954,Czech,sonet,sonet,sonet,sonet,sonet
+955,Czech,tercína,tercína,free verse,tercína,terza rima
+956,Czech,sonet,sonet,sonet,sonet,sonet
+957,Czech,sonet,sonet,sonet,sonet,sonet
+958,Czech,sonet,sonet,sonet,sonet,sonet
+959,Czech,madrigal,tercet,czech tercet with monorhyme,tercet,tercet
+960,Czech,sonet,sonet,sonet,sonet,sonet
+961,Czech,sonet,sonet,sonet,sonet,sonet
+962,Czech,strofa venuše a adonise,sestet,rondel,sestina,quatrain with couplets
+963,Czech,sonet,sonet,sonet,sonet,sonet
+964,Czech,strofa venuše a adonise,ode,sestina,sestet,rondel
+965,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+966,Czech,madrigal,tercet,tercína,tercet,tercet
+967,Czech,sonet,sonet,sonet,sonet,sonet
+968,Czech,sonet,sonet,sonet,sonet,rondel
+969,Czech,siciliána,siciliána,stance / ottava rima,siciliána,sicilian octave
+970,Czech,sonet,sonet,sonet,sonet,sonet
+971,Czech,sonet,sonet,sonet,sonet,sonet
+972,Czech,sonet,sonet,sonet,sonet,sonet
+973,Czech,sonet,sonet,sonet,sonet,sonet
+974,Czech,siciliána,siciliána,stance,siciliána,sicilian octave
+975,Czech,sonet,sonet,sonet,sonet,sonet
+976,Czech,rondel,rondel,czech poetic form,rondel,rondel
+977,Czech,sonet,sonet,sonet,sonet,sonet
+978,Czech,sonet,sonet,sonet,sonet,sonet
+979,Czech,sonet,sonet,sonet,sonet,sonet
+980,Czech,sonet,sonet,sonet,sonet,sonet
+981,Czech,sonet,sonet,sonet,sonet,sonet
+982,Czech,sonet,sonet,sonet,sonet,sonet
+983,Czech,sonet,sonet,sonet,sonet,sonet
+984,Czech,madrigal,tercet,terza rima (adapted),tercet,quatrain
+985,Czech,sonet,sonet,sonet,sonet,sonet
+986,Czech,sonet,sonet,sonet,sonet,sonet
+987,Czech,strofa venuše a adonise,sesta rima,quatrain with couplet,sestet,sestet
+988,Czech,sonet,sonet,sonet,sonet,sonet
+989,Czech,sonet,sonet,sonet,sonet,sonet
+990,Czech,sonet,sonet,sonet,sonet,sonet
+991,Czech,sonet,sonet,sonet,sonet,sonet
+992,Czech,sonet,sonet,sonet,sonet,quatrain
+993,Czech,strofa venuše a adonise,elegy,heroic couplets,elegie,elegy
+994,Czech,ritornel,epigram,tercet,tercet,tercet
+995,Czech,strofa venuše a adonise,elegy,ode,sekstína,ode
+996,Czech,strofa venuše a adonise,sestet,sestina,sestina,quatrain with couplet
+997,Czech,ritornel,ritornel,ritornel,ritornel,ritornello
+998,Czech,sonet,sonet,sonet,sonet,sonet
+999,Czech,sonet,sonet,sonet,sonet,sonet
+1000,Czech,sonet,sonnet,sonet,sonet,sonet
+1001,Czech,sonet,sonet,sonet,sonet,sonet
+1002,Czech,sonet,sonet,sonet,sonet,sonet
+1003,Czech,madrigal,tercet,tercína,tercína,quatrain
+1004,Czech,sonet,sonet,sonet,sonet,sonet
+1005,Czech,sonet,sonet,sonet,sonet,sonet
+1006,Czech,sonet,sonet,sonet,sonet,sonet
+1007,Czech,stance,ottava rima,ottava rima,ottava rima,octave
+1008,Czech,strofa venuše a adonise,rispet,sestet,rispet,couplet
+1009,Czech,sonet,sonet,sonet,sonet,sonet
+1010,Czech,sonet,sonet,sonet,sonet,sonet variant
+1011,Czech,sonet,sonnet,sonet,sonet,sonet
+1012,Czech,madrigal,ritornel,terza rima,quatrain,quatrain-like stanzaic form
+1013,Czech,ritornel,ritornel,tercína,ritornel,tercet
+1014,Czech,limerik,limerik,free-form,limerik,pětiverší
+1015,Czech,sonet,sonet,sonet,sonet,sonet
+1016,Czech,sonet,sonet,sonet,sonet,sonet
+1017,Czech,elegické distichon,elegické distichon,elegy,elegické distichon,elegy
+1018,Czech,sonet,sonet,sonet,sonet,sonet
+1019,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+1020,Czech,sonet,sonet,sonet,sonet,sonet
+1021,Czech,sonet,sonet,sonet,sonet,sonet
+1022,Czech,madrigal,ritornel,tercína,tercet,quatrain (variant)
+1023,Czech,sonet,sonnet,sonet,sonet,sonet
+1024,Czech,strofa venuše a adonise,epigram,hrdinský kuplet,epigram,sextain
+1025,Czech,sonet,sonet,sonet,sonet,sonet
+1026,Czech,sonet,sonet,sonet,sonet,sonet
+1027,Czech,madrigal,ritornel,terza rima (adapted),tercet,tercet
+1028,Czech,sonet,sonet,sonet,sonet,sonet
+1029,Czech,sonet,sonet,sonet,sonet,sonet
+1030,Czech,strofa venuše a adonise,epigram,lyric poem,epigram,quatrain with couplet
+1031,Czech,sonet,sonet,sonet,sonnet,sonet
+1032,Czech,sonet,sonet,sonet,sonet,sonet
+1033,Czech,stance,ottava rima,ode,ottava rima,ottava rima
+1034,Czech,madrigal,balada,czech narrative poem,tercet,ballad
+1035,Czech,sonet,sonet,sonet,sonet,quatrain
+1036,Czech,sonet,sonnet,sonet,sonet,sonet
+1037,Czech,sonet,sonnet,sonet,sonet,sonet
+1038,Czech,sonet,sonet,sonet,sonet,sonet
+1039,Czech,ritornel,ritornel,tercína,ritornel,tercet
+1040,Czech,sestina,sestina,free verse,sestina,sestina
+1041,Czech,sonet,sonet,sonet,sonet,ode
+1042,Czech,madrigal,tercet,free verse,tercet,lyric poem
+1043,Czech,sonet,sonet,sonet,sonet,quatrain and tercet
+1044,Czech,gazel,ghazal,unique czech form,gazel,quatrain with unique rhyme scheme
+1045,Czech,sonet,sonet,sonet,sonet,sonet
+1046,Czech,strofa venuše a adonise,sextain,czech lyrical form,ode,ode
+1047,Czech,sonet,sonnet,sonet,sonet,sonet
+1048,Czech,sapfická strofa,sapfická strofa,free verse,sapfická strofa,free verse
+1049,Czech,madrigal,tercína,free verse with structured meter,tercína,sonet
+1050,Czech,sonet,sonet,sonet,sonet,sonet
+1051,Czech,sonet,sonet,sonet,sonet,quatrain
+1052,Czech,sonet,sonet,sonet,sonet,sonet
+1053,Czech,strofa venuše a adonise,sesta rima,czech structured form,sestet,stanzaic form
+1054,Czech,sonet,sonet,sonet,sonet,sonet
+1055,Czech,sonet,sonet,sonet,sonet,sonet
+1056,Czech,strofa venuše a adonise,sestina,ode,sesta rima,narrative poem
+1057,Czech,rondó,rondel,unique/experimental,rondeau,rondel
+1058,Czech,sonet,sonet,sonet,sonet,sonet
+1059,Czech,sonet,sonet,sonet,sonet,sonet
+1060,Czech,sonet anglický,sonet,sonet,sonet,quatrain
+1061,Czech,sonet,sonet,sonet,sonet,sonet
+1062,Czech,sonet,sonet,sonet,sonet,sonet
+1063,Czech,sonet,sonet,sonet,sonet,quatrain
+1064,Czech,asklepiadská strofa 4,óda,quatrain,asklepiadská strofa,quatrain
+1065,Czech,madrigal,balada,ballad,balada,ballad
+1066,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+1067,Czech,sonet,sonet,sonet,sonet,sonet
+1068,Czech,sonet,sonet,sonet,sonet,sonet
+1069,Czech,sonet,sonnet,sonet,sonet,sonet
+1070,Czech,sonet,sonet,sonet,sonet,sonet
+1071,Czech,sonet,sonnet,sonet,sonet,sonet
+1072,Czech,ritornel,ritornel,tercína,ritornel,ritornello
+1073,Czech,sonet,sonet,sonet,sonet,sonet
+1074,Czech,strofa venuše a adonise,sestet,rondel,sesta rima,ode
+1075,Czech,sonet,sonet,sonet,sonet,sonet
+1076,Czech,sonet,sonnet,sonet,sonet,sonet
+1077,Czech,sonet,sonet,sonet,sonet,sonet
+1078,Czech,madrigal,tercet,czech narrative poem,triplet,tercína
+1079,Czech,sonet,sonet,sonet,sonet,sonet
+1080,Czech,strofa venuše a adonise,sestet,rondel,sestet,quatrain with couplets
+1081,Czech,sestina,sestina,sestina-like,sestina,sestina
+1082,Czech,madrigal,tercet,rondel,ritornel,tercet-based form
+1083,Czech,sonet,sonet,sonet,sonet,sonet
+1084,Czech,sonet,sonet,free verse,sonet,quatrain
+1085,Czech,sonet anglický,sonet,sonet,sonet,quatrain
+1086,Czech,sonet,sonet,sonet,sonet,sonet
+1087,Czech,madrigal,tercína,tercína,tercína,czech tercet
+1088,Czech,sonet,sonet,sonet,sonet,sonet
+1089,Czech,siciliána,siciliána,sapfická strofa,siciliána,sicilián
+1090,Czech,madrigal,ode,terza rima,tercet,tercína
+1091,Czech,sonet,sonet,sonet,sonet,sonet
+1092,Czech,sonet,sonet,sonet,sonet,sonet
+1093,Czech,sonet,sonet,sonet,sonet,sonet
+1094,Czech,sonet,sonet,sonet,sonet,sonet
+1095,Czech,ritornel,ritornel,tercet,ritornel,tercína
+1096,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+1097,Czech,sonet,sonet,sonet,sonet,sonet
+1098,Czech,sonet,sonet,sonet,sonet,sonet
+1099,Czech,sonet,sonet,sonet,sonet,sonet
+1100,Czech,sapfická strofa,sapfická strofa,ode,sapfická strofa,ode
+1101,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,ballad
+1102,Czech,sonet,sonet,sonet,sonet,sonet
+1103,Czech,madrigal,blank verse,blank verse,tercet,free verse
+1104,Czech,strofa venuše a adonise,sestet,ode,sestet,quatrain with couplet
+1105,Czech,sonet,sonet,free verse,sonet,quatrain
+1106,Czech,sonet,sonet,sonet,sonet,sonet
+1107,Czech,sonet,sonet,sonet,sonet,sonet
+1108,Czech,madrigal,sestet,tercína,sestet,lyric
+1109,Czech,sonet,sonet,sonet,sonet,quatrain
+1110,Czech,sonet,sonet,sonet,sonet,quatrain
+1111,Czech,sonet,sonet,sonet,sonet,sonet
+1112,Czech,sonet,sonet,sonet,sonet,sonet
+1113,Czech,sonet,sonnet,sonet,sonet,sonet
+1114,Czech,sonet,sonet,sonet,sonet,quatrain
+1115,Czech,sonet,sonet,sonet,sonet,sonet
+1116,Czech,sonet,sonet,sonet,sonet,quatrain and tercet
+1117,Czech,sonet,sonet,sonet,sonet,quatrain
+1118,Czech,sonet,sonet,sonet,sonet,quatrain
+1119,Czech,sonet,sonet,sonet,sonet,sonet
+1120,Czech,sonet,sonnet,sonet,sonet,sonet
+1121,Czech,sonet,sonet,sonet,sonet,quatrain
+1122,Czech,strofa venuše a adonise,sestet,lyrical poem,sestet,quatrain
+1123,Czech,sonet,sonet,sonet,sonet,sonet
+1124,Czech,gazel,gazel,ghazal,gazel,rubaiyat
+1125,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1126,Czech,sonet,sonet,sonet,sonet,sonet
+1127,Czech,sonet,sonet,sonet,sonet,sonet
+1128,Czech,sonet,sonet,free verse sonet,sonet,free verse
+1129,Czech,sonet,sonet,sonet,sonet,sonet
+1130,Czech,sonet,sonet,sonet,sonnet,sonet
+1131,Czech,sestina,sestina,sestina,sestina,sestina
+1132,Czech,sonet,sonet,sonet,sonet,sonet
+1133,Czech,strofa venuše a adonise,sexta,ode,elegie,elegy
+1134,Czech,sonet,sonet,sonet,sonet,quatrain with couplet
+1135,Czech,hrdinský kuplet,couplet,couplet,couplet,quatrain
+1136,Czech,sonet,sonet,sonet,sonet,sonet
+1137,Czech,sonet,sonet,sonet,sonet,quatrain
+1138,Czech,ritornel,epigram,tercet,epigram,epigram
+1139,Czech,sonet,sonet,sonet,sonet,sonet
+1140,Czech,stance,ottava rima,stance / ottava rima,stance,ottava rima
+1141,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+1142,Czech,sonet,sonet,sonet,sonet,sonet
+1143,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1144,Czech,sonet,sonet,sonet,sonet,sonet
+1145,Czech,sonet,sonet,sonet,sonet,sonet
+1146,Czech,sonet,sonet,sonet,sonet,sonet
+1147,Czech,sonet,sonet,sonet,sonet,sonet
+1148,Czech,sonet,sonet,sonet,sonet,quatrain
+1149,Czech,strofa venuše a adonise,sestina,stancová strofa,sestet,couplet
+1150,Czech,sonet,sonet,sonet,sonet,sonet
+1151,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+1152,Czech,sonet,sonet,sonet,sonet,free verse
+1153,Czech,sonet,sonet,sonet,sonet,sonet
+1154,Czech,madrigal,tercet,czech tercet form,tercet,quatrain
+1155,Czech,strofa venuše a adonise,sestet,czech lyrical form,sestet,ode
+1156,Czech,sonet,sonet,sonet,sonet,quatrain
+1157,Czech,sonet,sonet,sonet,sonet,sonet
+1158,Czech,sonet,sonet,sonet,sonet,sonet
+1159,Czech,sonet,sonet,sonet,sonet,sonet
+1160,Czech,sonet,sonet,sonet,sonet,sonet
+1161,Czech,sonet,sonet,sonet,sonet,sonet
+1162,Czech,strofa venuše a adonise,sestet,sestet,sestet,sestet
+1163,Czech,sonet anglický,sonet,sonet,sonet,quatrain
+1164,Czech,madrigal,tercet,rondel,tercet,rondel
+1165,Czech,sonet,sonet,sonet,sonet,sonet
+1166,Czech,sonet,sonet,sonet,sonet,quatrain
+1167,Czech,stance,ottava rima,stance / ottava rima,ottava rima,ottava rima
+1168,Czech,sonet,sonet,sonet,sonet,sonet
+1169,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+1170,Czech,strofa venuše a adonise,sestet,czech stanzaic form,sestet,quatrain with couplet
+1171,Czech,sonet,sonet,sonet,sonet,sonet
+1172,Czech,sonet,sonet,sonet,sonet,sonet
+1173,Czech,madrigal,blank verse,free verse,tercet,tercet
+1174,Czech,strofa venuše a adonise,epigram,lyric,epigram,quatrain with couplet
+1175,Czech,sonet,sonnet,sonet,sonet,sonet
+1176,Czech,sonet,sonet,sonet,sonet,sonet
+1177,Czech,sonet,sonet,sonet,sonet,sonet
+1178,Czech,sestina,sestina,sestina,sestina,sestina
+1179,Czech,sonet,sonet,sonet,sonet,sonet
+1180,Czech,sonet,sonet,sonet,sonet,sonet
+1181,Czech,sonet,sonet,sonet,sonet,sonet
+1182,Czech,sonet,sonet,sonet,sonet,sonet
+1183,Czech,hrdinský kuplet,couplet,sonet,couplet,couplet
+1184,Czech,sonet,sonet,sonet,sonnet,sonet
+1185,Czech,madrigal,epigram,tercína,epigram,quatrain with additional couplet
+1186,Czech,sonet,sonet,sonet,sonnet,sonet
+1187,Czech,sonet,sonet,sonet,sonet,sonet
+1188,Czech,spenserova strofa,spenserská strofa,ode,spenserská strofa,ottava rima
+1189,Czech,sonet,sonet,sonet,sonet,sonet
+1190,Czech,sonet,sonet,sonet,sonet,sonet
+1191,Czech,sonet,sonet,sonet,sonet,sonet
+1192,Czech,sonet,sonet,sonet,sonet,sonet
+1193,Czech,sonet,sonet,sonet,sonet,sonet
+1194,Czech,sonet,sonet,sonet,sonet,sonet
+1195,Czech,ritornel,ritornel,terza rima,ritornel,tercína
+1196,Czech,sonet,sonet,sonet,sonet,sonet
+1197,Czech,sonet,sonet,sonet,sonet,quatrain
+1198,Czech,sapfická strofa,sapfická strofa,ode,sapfická strofa,quatrain
+1199,Czech,sonet,sonet,sonet,sonet,sonet
+1200,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1201,Czech,sonet,sonet,sonet,sonet,sonet
+1202,Czech,sonet,sonet,sonet,sonet,sonet
+1203,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+1204,Czech,sonet,sonet,sonet,sonet,sonet
+1205,Czech,sonet,sonet,sonet,sonet,quatrain-based poem with sonnet influences
+1206,Czech,rondó,quatrain,quatrain,quatrain,quatrain
+1207,Czech,rondó,rondel,sonet,rondel,unique composition
+1208,Czech,sonet,sonet,sonet,sonet,sonet
+1209,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+1210,Czech,strofa venuše a adonise,sestet,quatrain,sestet,quatrain
+1211,Czech,sonet,sonet,sonet,sonet,sonet
+1212,Czech,sonet,sonet,sonet,sonet,sonet
+1213,Czech,sonet,sonet,sonet,sonet,sonet
+1214,Czech,sonet,sonet,sonet,sonet,sonet
+1215,Czech,ritornel,ritornel,tercet,stornel,tercet
+1216,Czech,sonet,sonet,sonet,sonet,sonet
+1217,Czech,sonet,sonet,sonet,sonet,sonet
+1218,Czech,sonet,sonet,sonet,sonet,sonet
+1219,Czech,ritornel,epigram,tercet,epigram,tercet
+1220,Czech,sonet,sonet,sonet,sonet,quatrain
+1221,Czech,sonet,sonet,sonet,sonet,sonet
+1222,Czech,sonet,sonet,sonet,sonet,quatrain
+1223,Czech,sonet,sonet,sonet,sonet,sonet
+1224,Czech,gazel,gazel,píseň,gazel,rondel
+1225,Czech,madrigal,tercet,chorál,tercet,choral/hymn
+1226,Czech,sonet,sonet,sonet,sonet,sonet
+1227,Czech,sonet,sonet,sonet,sonet,quatrain
+1228,Czech,sonet,sonet,sonet,sonet,sonet
+1229,Czech,sonet,sonet,sonet,sonet,quatrain
+1230,Czech,siciliána,siciliánská oktáva,rondel,rondel,czech lyrical form
+1231,Czech,strofa venuše a adonise,elegie,lyric poem,elegie,sestet
+1232,Czech,sonet,sonet,sonet,sonet,quatrain with tercet
+1233,Czech,sonet,sonet,sonet,sonet,sonet
+1234,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+1235,Czech,sonet,sonet,sonet,sonet,sonet
+1236,Czech,sonet,sonet,sonet,sonet,sonet
+1237,Czech,sonet,sonet,sonet,sonet,sonet
+1238,Czech,strofa venuše a adonise,ode,ode,ode,quatrain with couplets
+1239,Czech,hrdinský kuplet,couplet,hrdinský kuplet,couplet,narrative poem
+1240,Czech,sonet,sonet,sonet,sonet,sonet
+1241,Czech,madrigal,ritornel,czech lyrical poem,tercet,lyric
+1242,Czech,sonet,sonet,sonet,sonet,sonet
+1243,Czech,madrigal,tercet,terza rima,tercet,quatrain
+1244,Czech,sonet,sonet,sonet,sonet,sonet
+1245,Czech,strofa venuše a adonise,sestet,sestina,sestet,sextain
+1246,Czech,strofa venuše a adonise,epigram,sextain,epigram,quatrain with concluding couplet
+1247,Czech,sonet,sonet,sonet,sonet,sonet
+1248,Czech,strofa venuše a adonise,sesta rima,narrative poem in rhymed stanzas,sestina,ode
+1249,Czech,sonet,sonet,sonet,sonet,sonet
+1250,Czech,madrigal,stabat mater,tercína,tercet,czech lyrical poem
+1251,Czech,madrigal,tercet,tercet,tercet,tercína
+1252,Czech,siciliána,siciliána,ottava rima,oktáva,ottava rima
+1253,Czech,sonet,sonet,sonet,sonet,sonet
+1254,Czech,sonet,sonet,sonet,sonet,quatrain
+1255,Czech,sonet,sonet,sonet,sonet,sonet
+1256,Czech,sonet,sonet,sonet,sonet,sonet
+1257,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+1258,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1259,Czech,sonet,sonet,sonet,sonet,sonet
+1260,Czech,hrdinský kuplet,couplet,couplet,couplet,couplet
+1261,Czech,tercína,tercína,narrative poem,tercína,terza rima
+1262,Czech,sonet,sonet,sonet,sonet,sonet
+1263,Czech,sonet,sonet,sonet,sonet,sonet
+1264,Czech,sonet,sonet,sonet,sonet,sonet
+1265,Czech,sonet,sonet,sonet,sonnet,sonet
+1266,Czech,sonet,sonet,sonet,sonet,sonet
+1267,Czech,sonet,sonet,sonet,sonet,sonet
+1268,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1269,Czech,sonet,sonet,sonet,sonet,sonet
+1270,Czech,sonet,sonet,sonet,sonet,sonet
+1271,Czech,sonet,sonet,sonet,sonet,quatrain
+1272,Czech,strofa venuše a adonise,sestet,lyric poem,sestet,rondel
+1273,Czech,sonet,sonet,sonet,sonet,sonet
+1274,Czech,madrigal,monorým,triolet variation,tercet,quatrain
+1275,Czech,sonet,sonet,sonet,sonet,sonet
+1276,Czech,sonet,sonet,sonet,sonet,sonet
+1277,Czech,sonet,sonet,sonet,sonet,sonet
+1278,Czech,sonet,sonet,sonet,sonet,sonet
+1279,Czech,hrdinský kuplet,couplet,sonet,couplet,sonet
+1280,Czech,sonet,sonet,sonet,sonet,sonet
+1281,Czech,sonet,sonet,sonet,sonet,sonet
+1282,Czech,sonet,sonet,sonet,sonet,sonet
+1283,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1284,Czech,sonet,sonet,sonet,sonet,sonet
+1285,Czech,ritornel,ritornel,tercína,ritornel,tercet
+1286,Czech,sonet,sonet,sonet,sonet,sonet
+1287,Czech,sonet,sonet,sonet,sonet,sonet
+1288,Czech,sonet,sonet,sonet,sonet,sonet
+1289,Czech,sonet,sonet,sonet,sonet,sonet
+1290,Czech,sonet,sonet,sonet,sonet,elegy
+1291,Czech,sonet,sonnet,sonet,sonet,sonet
+1292,Czech,sonet,sonet,sonet,sonet,sonet
+1293,Czech,sonet,sonet,sonet,sonet,sonet
+1294,Czech,sonet,sonet,sonet,sonnet,sonet
+1295,Czech,sonet,sonet,sonet,sonet,sonet
+1296,Czech,ritornel,ritornel,tercet,ritornel,tercet
+1297,Czech,sonet,sonet,sonet,sonet,sonet
+1298,Czech,strofa venuše a adonise,óda,ode,ode,ode
+1299,Czech,siciliána,siciliána,quatrain,strambotto,octave
+1300,Czech,sonet,sonet,sonet,sonet,sonet
+1301,Czech,sonet,sonet,sonet,sonet,sonet
+1302,Czech,strofa venuše a adonise,sestet,ode,sestet,quatrain with couplets
+1303,Czech,ritornel,ritornel,tercet,ritornel,tercet
+1304,Czech,sonet,sonet,sonet,sonet,quatrain
+1305,Czech,sonet,sonet,sonet,sonet,sonet
+1306,Czech,sonet,sonet,sonet,sonet,sonet
+1307,Czech,sonet,sonet,sonet,sonet,sonet
+1308,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1309,Czech,strofa venuše a adonise,epigram,sextain,sestet,sestet
+1310,Czech,sonet,sonet,sonet,sonet,sonet
+1311,Czech,sonet,sonet,sonet,sonet,sonet
+1312,Czech,sonet,sonet,sonet,sonet,sonet
+1313,Czech,sonet,sonet,sonet,sonet,sonet
+1314,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1315,Czech,sonet,sonnet,sonet,sonet,sonet
+1316,Czech,stance,ottava rima,ode,stance,quatrain
+1317,Czech,sonet,sonet,sonet,sonet,sonet
+1318,Czech,sonet,sonet,sonet,sonet,sonet
+1319,Czech,sonet,sonet,sonet,sonet,sonet
+1320,Czech,madrigal,tercet,free verse with dactylic meter,tercet,tercet
+1321,Czech,rondó,rondeau,unique/experimental,rondeau,free verse
+1322,Czech,strofa venuše a adonise,sextain,šestina,šestiverší,czech quatrain with couplets
+1323,Czech,strofa venuše a adonise,elegy,structured lyrical form,elegie,quintain
+1324,Czech,sonet,sonet,sonet,sonet,quatrain with tercet
+1325,Czech,sonet,sonet,sonet,sonet,sonet
+1326,Czech,madrigal,tercína,free-form with elements of blank verse,tercet,terza rima
+1327,Czech,sonet,sonet,sonet,sonnet,sonet
+1328,Czech,sonet,sonet,sonet,sonet,quatrain
+1329,Czech,strofa venuše a adonise,sestet,sapfická strofa,elegie,elegy
+1330,Czech,sonet,sonnet,sonet,sonet,sonet
+1331,Czech,sonet,sonet,sonet,sonet,sonet
+1332,Czech,sonet,sonet,sonet,sonet,sonet
+1333,Czech,sapfická strofa,sapfická strofa,quatrain,sapfická strofa,quatrain
+1334,Czech,sonet,sonet,sonet,sonet,sonet
+1335,Czech,sonet,sonet,sonet,sonet,sonet
+1336,Czech,madrigal,tercína,tercína,tercína,tercet
+1337,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1338,Czech,sonet,sonet,sonet,sonet,sonet
+1339,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1340,Czech,strofa venuše a adonise,píseň,sapfická strofa,píseň,quatrain with couplet
+1341,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+1342,Czech,strofa venuše a adonise,sestet,czech free verse or unique stanzaic form,sestet,sonet
+1343,Czech,sonet,sonet,sonet,sonet,sonet
+1344,Czech,sonet,sonet,sonet,sonet,sonet
+1345,Czech,sonet,sonnet,sonet,sonet,rondel
+1346,Czech,sonet,sonet,sonet,sonet,quatrain-based form
+1347,Czech,sonet,sonnet,sonet,sonet,sonet
+1348,Czech,sonet,sonet,sonet,sonet,sonet
+1349,Czech,sonet,sonet,sonet,sonet,sonet
+1350,Czech,sonet,sonet,sonet,sonet,sonet
+1351,Czech,sonet,sonet,sonet,sonet,quatrain
+1352,Czech,strofa venuše a adonise,sesta rima,ode,sesta rima,ode
+1353,Czech,strofa venuše a adonise,sesta rima,ode,balada,ode
+1354,Czech,ritornel,ritornel,tercet,ritornel,tercet
+1355,Czech,sonet,sonet,sonet,sonet,sonet
+1356,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+1357,Czech,sonet,sonet,sonet,sonet,sonet
+1358,Czech,sonet,sonet,sonet,sonet,sonet
+1359,Czech,madrigal,tercet,czech tercet form,tercet,quatrain
+1360,Czech,sonet,sonet,sonet,sonet,quatrain
+1361,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1362,Czech,sonet,sonet,sonet,sonet,sonet
+1363,Czech,sonet,sonet,sonet,sonet,sonet
+1364,Czech,sonet,sonet,sonet,sonet,sonet
+1365,Czech,sonet,sonet,sonet,sonet,sonet
+1366,Czech,sonet,sonet,sonet,sonet,sonet
+1367,Czech,sonet,sonet,sonet,sonet,sonet
+1368,Czech,sonet,sonet,sonet,sonnet,sonet
+1369,Czech,sonet,sonet,sonet,sonet,sonet
+1370,Czech,sonet,sonet,sonet,sonet,sonet
+1371,Czech,sonet,sonet,sonet,sonet,sonet
+1372,Czech,sonet,sonet,sonet,sonet,sonet
+1373,Czech,sonet,sonnet,sonet,sonet,sonet
+1374,Czech,sonet,sonet,sonet,sonet,sonet
+1375,Czech,strofa venuše a adonise,sextina,rondel,sestet,sonet
+1376,Czech,sonet,sonet,sonet,sonet,sonet
+1377,Czech,sonet,sonet,sonet,sonet,sonet
+1378,Czech,strofa venuše a adonise,elegy,structured lyrical poem,sestina,elegy
+1379,Czech,sonet,sonet,sonet,sonet,sonet
+1380,Czech,strofa venuše a adonise,sestina,villanelle,sestet,rondel
+1381,Czech,sonet,sonet,sonet,sonet,sonet
+1382,Czech,sonet,sonet,sonet,sonet,sonet
+1383,Czech,ritornel,epigram,tercet,epigram,tercet
+1384,Czech,sonet,sonet,sonet,sonet,sonet
+1385,Czech,sonet,sonet,sonet,sonet,sonet
+1386,Czech,sonet,sonet,sonet,sonet,sonet
+1387,Czech,sonet,sonet,sonet,sonet,sonet
+1388,Czech,strofa venuše a adonise,elegie,ode,elegy,ode
+1389,Czech,sonet,sonet,sonet,sonet,sonet
+1390,Czech,sonet,sonet,sonet,sonet,sonet
+1391,Czech,sonet,sonet,sonet,sonet,sonet
+1392,Czech,sonet,sonet,sonet,sonet,sonet
+1393,Czech,strofa venuše a adonise,elegie,sapphic stanza or unique form,elegie,ode
+1394,Czech,sonet,sonnet,sonet,sonet,sonet
+1395,Czech,sonet,sonet,sonet,sonet,sonet
+1396,Czech,sonet,sonet,sonet,sonet,sonet
+1397,Czech,sonet,sonet,sonet,sonet,sonet
+1398,Czech,sonet,sonet,sonet,sonet,sonet
+1399,Czech,sonet,sonet,sonet,sonet,sonet
+1400,Czech,sonet,sonet,sonet,sonet,sonet
+1401,Czech,sonet,sonet,sonet,sonet,sonet
+1402,Czech,sonet,sonet,sonet,sonet,sonet
+1403,Czech,sonet,sonet,sonet,sonet,sonet
+1404,Czech,strofa venuše a adonise,sestet,lyric poem,sestet,quatrain with couplets
+1405,Czech,sonet,sonet,sonet,sonet,sonet
+1406,Czech,sonet,sonet,sonet,sonet,quatrain
+1407,Czech,sonet,sonet,sonet,sonet,sonet
+1408,Czech,sonet,sonet,sonet,sonet,sonet
+1409,Czech,sonet,sonet,sonet,sonet,sonet
+1410,Czech,sapfická strofa,sapfická strofa,ode,sapfická strofa,quatrain
+1411,Czech,sonet,sonet,sonet,sonet,free verse
+1412,Czech,madrigal,ritornel,tercína,ritornel,lyric poem
+1413,Czech,sapfická strofa,sapfická strofa,ode,sapfická strofa,ode
+1414,Czech,rondel,rondel,rondel,rondel,rondel
+1415,Czech,sonet,sonet,sonet,sonet,sonet
+1416,Czech,sonet,sonet,sonet,sonet,sonet
+1417,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,quatrain
+1418,Czech,rondel,rondel,rondeau,rondel,rondeau
+1419,Czech,elegické distichon,elegické distichon,quatrain,elegické distichon,quatrain
+1420,Czech,strofa venuše a adonise,sestina,ode,sesta rima,ode
+1421,Czech,sonet,sonet,sonet,sonet,sonet
+1422,Czech,sonet,sonet,sonet,sonet,sonet
+1423,Czech,sonet,sonet,sonet,sonet,sonet
+1424,Czech,sonet,sonet,sonet,sonet,sonet
+1425,Czech,sonet,sonet,sonet,sonet,sonet
+1426,Czech,sonet,sonet,sonet,sonet,sonet
+1427,Czech,sonet,sonet,sonet,sonet,quatrain
+1428,Czech,madrigal,tercet,tercet,tercet,free verse
+1429,Czech,ritornel,ritornel,tercet,ritornel,tercet
+1430,Czech,sonet,sonet,sonet,sonet,sonet
+1431,Czech,madrigal,epigram,tercína,epigram,quatrain with a couplet
+1432,Czech,madrigal,ritornel,terza rima,ritornel,quatrain (modified)
+1433,Czech,ritornel,ritornel,tercet,ritornel,tercína
+1434,Czech,sonet,sonet,sonet,sonet,adapted sonnet
+1435,Czech,strofa venuše a adonise,sesta rima,ode,sesta rima,ode
+1436,Czech,madrigal,tercet,free verse,tercet,lyric poem
+1437,Czech,sonet,sonet,sonet,sonet,sonet
+1438,Czech,stance,stance,ottava rima,stance,quatrain
+1439,Czech,sonet,sonet,sonet,sonet,sonet
+1440,Czech,sonet,sonet,sonet,sonet,sonet (variation)
+1441,Czech,strofa venuše a adonise,sextina,sestina,sestina,heroic sestet
+1442,Czech,sonet,sonet,sonet,sonet,quatrain
+1443,Czech,strofa venuše a adonise,sestet,sestet,epigram,couplet
+1444,Czech,sonet,sonet,sonet,sonet,sonet
+1445,Czech,sonet,sonet,sonet,sonet,sonet
+1446,Czech,sonet,sonet,sonet,sonnet,sonet
+1447,Czech,sonet,sonet,sonet,sonet,quatrain
+1448,Czech,ritornel,ritornel,tercína,ritornel,ritornello
+1449,Czech,sonet,sonet,sonet,sonet,sonet
+1450,Czech,sonet,sonet,sonet,sonet,sonet
+1451,Czech,strofa venuše a adonise,balada,lyrical narrative,balada,ballad
+1452,Czech,rondó,rondeau,lyrical poem,rondeau,unique form influenced by czech traditions
+1453,Czech,sonet,sonet,sonet,sonet,sonet
+1454,Czech,sonet,sonet,sonet,sonet,sonet
+1455,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+1456,Czech,strofa venuše a adonise,píseň,czech lyrical form,píseň,czech lyrical poem
+1457,Czech,sonet,sonet,sonet,sonet,sonet
+1458,Czech,sonet,sonet,sonet,sonet,quatrain
+1459,Czech,sonet,sonet,sonet,sonnet,sonet
+1460,Czech,hrdinský kuplet,couplet,couplet,couplet,couplet
+1461,Czech,strofa venuše a adonise,sesta rima,modified sestina,sexta,elegy
+1462,Czech,ritornel,ritornel,tercína,ritornel,tercína
+1463,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+1464,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+1465,Czech,sonet,sonet,sonet,sonet,sonet
+1466,Czech,sonet,sonet,sonet,sonet,sonet
+1467,Czech,madrigal,tercet,terza rima,tercet,tercet
+1468,Czech,sonet,sonet,sonet,sonet,sonet
+1469,Czech,sonet,sonet,sonet,sonet,sonet
+1470,Czech,sonet,sonet,sonet,sonet,sonet
+1471,Czech,sonet,sonet,sonet,sonet,sonet
+1472,Czech,strofa venuše a adonise,sestet,czech lyrical poem,sestina,ode
+1473,Czech,strofa venuše a adonise,sestet,sestina,sestet,hrdinský kuplet
+1474,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,quatrain
+1475,Czech,madrigal,tercet,free verse,tercet,czech lyrical form
+1476,Czech,sonet,sonet,sonet,sonet,sonet
+1477,Czech,strofa venuše a adonise,sestina,ode,sestet,sextain
+1478,Czech,gazel,gazel,free verse,gazel,sonet
+1479,Czech,stance,stance,stance / ottava rima,stance,quatrain with couplet
+1480,Czech,sonet,sonet,sonet,sonet,sonet
+1481,Czech,sonet,sonet,sonet,sonet,sonet
+1482,Czech,sonet,sonet,sonet,sonet,sonet
+1483,Czech,sonet,sonet,sonet,sonet,sonet
+1484,Czech,stance,stance,ottava rima,ottava rima,ottava rima
+1485,Czech,sapfická strofa,sapfická strofa,elegy,sapfická strofa,elegy
+1486,Czech,sonet,sonet,sonet,sonet,sonet
+1487,Czech,sonet,sonet,sonet,sonet,sonet
+1488,Czech,sonet,sonet,sonet,sonet,sonet
+1489,Czech,stance,ottava rima,ottava rima,ottava rima,ottava rima
+1490,Czech,sonet,sonet,sonet,sonet,sonet
+1491,Czech,sonet,sonet,sonet,sonet,sonet
+1492,Czech,madrigal,balada,ballad,balada,ballad
+1493,Czech,sonet,sonet,sonet,sonet,sonet
+1494,Czech,strofa venuše a adonise,óda,ode,ode,ode
+1495,Czech,sestina,sestina,ode,sestina,rondel
+1496,Czech,siciliána,siciliána,stance,siciliána,sapphic stanza
+1497,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+1498,Czech,sonet,sonet,sonet,sonet,sonet
+1499,Czech,sonet,sonet,sonet,sonet,sonet
+1500,Czech,sonet,sonet,sonet,sonnet,sonet
+1501,Czech,sonet,sonet,sonet,sonet,sonet
+1502,Czech,limerik,limerick,czech stanzaic form,limerik,epigram
+1503,Czech,sonet,sonet,sonet,sonet,sonet
+1504,Czech,siciliána,siciliána,sapfická strofa,siciliána,sapfická strofa
+1505,Czech,sonet,sonet,sonet,sonet,sonet
+1506,Czech,sonet,sonet,sonet,sonet,sonet
+1507,Czech,sonet,sonet,sonet,sonnet,sonet
+1508,Czech,gazel,gazel,sonet,ghazal,couplet
+1509,Czech,sonet,sonet,sonet,sonet,sonet
+1510,Czech,siciliána,siciliána,quatrain,sicilská oktáva,octave
+1511,Czech,sonet,sonet,sonet,sonet,sonet
+1512,Czech,sonet,sonet,sonet,sonet,quatrain and tercet
+1513,Czech,sonet,sonet,sonet,sonet,sonet
+1514,Czech,madrigal,tercína,terza rima,tercína,sonet
+1515,Czech,strofa venuše a adonise,óda,ode,ode,sonet
+1516,Czech,strofa venuše a adonise,óda,ode,ode,hrdinský kuplet
+1517,Czech,strofa venuše a adonise,sestet,czech lyrical ode,píseň,czech lyrical poem
+1518,Czech,hrdinský kuplet,couplet,couplet,couplet,couplet
+1519,Czech,sonet,sonet,sonet,sonet,sonet
+1520,Czech,sonet,sonet,sonet,sonet,sonet
+1521,Czech,sonet,sonet,sonet,sonet,sonet
+1522,Czech,siciliána,siciliána,heroic stanza,siciliána,quatrain
+1523,Czech,siciliána,siciliána,ottava rima,siciliána,sicilian octave
+1524,Czech,sapfická strofa,sapfická strofa,quatrain,sapfická strofa,quatrain
+1525,Czech,strofa venuše a adonise,ode,sapphic stanza (adapted),ode,sextain
+1526,Czech,sonet,sonet,sonet,sonet,sonet
+1527,Czech,sonet,sonet,sonet,sonet,sonet
+1528,Czech,sonet,sonnet,sonet,sonet,sonet
+1529,Czech,sonet,sonet,sonet,sonet,sonet
+1530,Czech,sonet,sonet,sonet,sonet,quatrain
+1531,Czech,sonet,sonet,sonet,sonet,sonet
+1532,Czech,sonet,sonet,sonet,sonet,sonet
+1533,Czech,sonet,sonet,sonet,sonet,sonet
+1534,Czech,sonet,sonet,sonet,sonnet,sonet
+1535,Czech,ritornel,ritornel,ritornel,ritornel,ritornello
+1536,Czech,ritornel,ritornel,tercet,ritornel,tercet
+1537,Czech,strofa venuše a adonise,sestet,sextet,epigram,quatrain with couplet
+1538,Czech,sapfická strofa,sapfická strofa,quatrain,sapfická strofa,quatrain
+1539,Czech,madrigal,tercet,terza rima,tercet,free verse
+1540,Czech,sonet,sonet,sonet,sonet,sonet
+1541,Czech,sonet,sonet,sonet,sonet,sonet
+1542,Czech,madrigal,volný verš,free verse,volný verš,elegy
+1543,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+1544,Czech,sonet,sonet,sonet,sonet,sonet
+1545,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+1546,Czech,sonet,sonet,sonet,sonet,sonet
+1547,Czech,gazel,gazel,volná forma,gazel,couplet
+1548,Czech,sonet,sonet,sonet,sonet,sonet
+1549,Czech,sonet,sonet,sonet,sonnet,sonet
+1550,Czech,sonet,sonnet,sonet,sonet,sonet
+1551,Czech,sonet,sonet,sonet,sonet,sonet
+1552,Czech,sonet,sonet,sonet,sonet,sonet
+1553,Czech,sonet,sonet,sonet,sonet,quatrain-based form
+1554,Czech,madrigal,ritornel,tercína,tercet,tercet
+1555,Czech,sonet,sonnet,sonet,sonet,sonet
+1556,Czech,sonet,sonnet,sonet,sonet,sonet
+1557,Czech,sonet,sonet,sonet,sonnet,sonet (variation)
+1558,Czech,sonet,sonet,sonet,sonet,sonet
+1559,Czech,ritornel,ritornel,tercet,ritornel,tercet
+1560,Czech,sonet,sonnet,sonet,sonet,sonet
+1561,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+1562,Czech,sonet,sonet,sonet,sonet,quatrain
+1563,Czech,sonet,sonet,sonet,sonet,sonet
+1564,Czech,sonet,sonet,sonet,sonet,quatrain
+1565,Czech,sonet,sonet,sonet,sonet,quatrain
+1566,Czech,sonet,sonet,sonet,sonet,sonet
+1567,Czech,sonet,sonet,sonet,sonet,quatrain
+1568,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,narrative poem
+1569,Czech,rondel,rondel,rondel,rondel,rondel
+1570,Czech,sonet,sonnet,sonet,sonet,sonet
+1571,Czech,sonet,sonnet,sonet,sonet,sonet
+1572,Czech,strofa venuše a adonise,elegie,sestina-like,sestet,quatrain with couplets
+1573,Czech,strofa venuše a adonise,gazel,ode,ode,ode
+1574,Czech,sonet,sonet,sonet,sonet,sonet
+1575,Czech,sonet anglický,sonet,free verse sonnet,sonet,quatrain
+1576,Czech,rondó,rondeau,lyrical ode,rondeau,rondel
+1577,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+1578,Czech,sonet,sonet,sonet,sonet,sonet
+1579,Czech,sonet,sonet,sonet,sonet,sonet
+1580,Czech,sonet,sonet,sonet,sonnet,quatrain-based form
+1581,Czech,sonet,sonet,sonet,sonet,sonet
+1582,Czech,sonet,sonet,sonet,sonet,sonet
+1583,Czech,sonet,sonet,sonet,sonet,sonet
+1584,Czech,gazel,ghazal,ghazal,ghazal,ghazal
+1585,Czech,sonet,sonet,sonet,sonet,sonet
+1586,Czech,sonet,sonet,sonet,sonet,sonet
+1587,Czech,madrigal,gazel,tercína,tercet,quatrain
+1588,Czech,sonet,sonet,sonet,sonet,sonet
+1589,Czech,sonet,sonet,sonet,sonet,sonet
+1590,Czech,sonet,sonet,sonet,sonet,sonet
+1591,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+1592,Czech,sonet,sonet,sonet,sonet,quatrain
+1593,Czech,sonet,sonet,sonet,sonet,sonet
+1594,Czech,sonet,sonnet,sonet,sonet,sonet
+1595,Czech,strofa venuše a adonise,sestet,sapphic stanza,sextet,quatrain
+1596,Czech,sonet,sonet,sonet,sonet,sonet
+1597,Czech,gazel,gazel,unique form,gazel,rondel
+1598,Czech,sonet,sonet,sonet,sonet,sonet
+1599,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1600,Czech,sonet,sonet,sonet,sonet,sonet
+1601,Czech,sonet,sonet,sonet,sonet,sonet
+1602,Czech,sonet,sonet,sonet,sonet,sonet
+1603,Czech,sonet,sonet,sonet,sonet,sonet
+1604,Czech,ritornel,ritornel,terza rima,ritornel,tercet
+1605,Czech,madrigal,tercet,tercet-based lyrical poem,tercet,quatrain
+1606,Czech,sonet,sonet,sonet,sonet,sonet
+1607,Czech,sonet,sonet,sonet,sonet,modified petrarchan sonnet
+1608,Czech,rondel,rondel,sonet,rondel,rondel
+1609,Czech,hrdinský kuplet,couplet,heroic couplet,couplet,couplet
+1610,Czech,sonet,sonnet,sonet,sonet,sonet
+1611,Czech,sonet,sonet,sonet,sonet,sonet
+1612,Czech,madrigal,balada,rondel,balada,quatrain
+1613,Czech,gazel,ghazal,ghazal,gazel,ghazal
+1614,Czech,sonet,sonet,sonet,sonet,quatrain
+1615,Czech,sonet,sonet,sonet,sonet,sonet
+1616,Czech,sonet,sonet,sonet,sonet,sonet
+1617,Czech,sonet,sonet,sonet,sonet,sonet
+1618,Czech,sonet,sonet,sonet,sonet,sonet
+1619,Czech,ritornel,ritornel,ritornel,ritornel,tercet
+1620,Czech,stance,ottava rima,ottava rima,ottava rima,ode
+1621,Czech,sonet,sonet,sonet,sonet,sonet
+1622,Czech,siciliána,siciliána,stance (ottava rima),strambotto,hrdinský kuplet
+1623,Czech,sonet,sonet,sonet,sonet,sonet
+1624,Czech,sonet,sonet,sonet,sonet,sonet
+1625,Czech,rondó,rondeau,rondel,rondeau,rondel
+1626,Czech,sonet,sonet,sonet,sonet,sonet
+1627,Czech,sonet,sonet,sonet,sonet,sonet
+1628,Czech,sonet,sonet,sonet,sonet,sonet
+1629,Czech,sonet,sonet,sonet,sonet,sonet
+1630,Czech,madrigal,tercet,free verse,tercet,tercet
+1631,Czech,madrigal,tercet,czech fixed form (variation),tercet,quatrain
+1632,Czech,sonet,sonet,sonet,sonet,sonet
+1633,Czech,sonet,sonet,sonet,sonet,sonet
+1634,Czech,sonet,sonnet,sonet,sonet,sonet
+1635,Czech,strofa venuše a adonise,balada,narrative poem,balada,ballad
+1636,Czech,sonet,sonet,sonet,sonet,sonet
+1637,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1638,Czech,strofa venuše a adonise,balada,ode,elegie,lyrical poem
+1639,Czech,sonet,sonnet,sonet,sonet,sonet
+1640,Czech,sonet,sonet,sonet,sonet,sonet
+1641,Czech,hrdinský kuplet,epigram,epigram,couplet,epigram
+1642,Czech,sonet,sonet,sonet,sonet,sonet
+1643,Czech,elegické distichon,elegické distichon,free verse,elegické distichon,sextain
+1644,Czech,sonet,sonet,sonet,sonet,sonet
+1645,Czech,sonet,sonet,sonet,sonnet,sonet
+1646,Czech,sonet,sonet,sonet,sonet,sonet
+1647,Czech,strofa venuše a adonise,epigram,sestet,epigram,sestet
+1648,Czech,sonet,sonet,sonet,sonet,sonet
+1649,Czech,sonet,sonet,sonet,sonnet,sonet
+1650,Czech,sonet,sonet,sonet,sonet,sonet
+1651,Czech,sonet,sonet,sonet,sonet,sonet
+1652,Czech,sonet,sonet,sonet,sonet,sonet
+1653,Czech,sonet,sonet,sonet,sonet,sonet
+1654,Czech,sonet,sonet,sonet,sonet,sonet
+1655,Czech,stance,ottava rima,stance / ottava rima,ottava rima,rhyme royal
+1656,Czech,sonet,sonet,sonet,sonet,sonet
+1657,Czech,sonet,sonet,sonet,sonet,sonet
+1658,Czech,sonet anglický,sonet,sonet,sonet,sonet
+1659,Czech,sonet,sonet,sonet,sonet,sonet
+1660,Czech,siciliána,siciliána,ottava rima,siciliána,sicilian octave
+1661,Czech,sonet,sonet,sonet,sonet,sonet
+1662,Czech,sonet,sonet,sonet,sonet,quatrain
+1663,Czech,sonet,sonet,sonet,sonet,sonet
+1664,Czech,sonet,sonet,sonet,sonet,sonet
+1665,Czech,sonet,sonet,sonet,sonet,sonet
+1666,Czech,madrigal,epigram,czech tercet variation,epigram,unique structure
+1667,Czech,gazel,gazel,ghazal,gazel,ghazal
+1668,Czech,sonet,sonet,sonet,sonnet,sonet
+1669,Czech,sonet,sonet,sonet,sonet,sonet
+1670,Czech,sonet,sonet,sonet,sonet,sonet
+1671,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1672,Czech,sonet,sonnet,sonet,sonet,sonet
+1673,Czech,madrigal,tercet,terza rima,tercet,terza rima
+1674,Czech,siciliána,siciliána,stance / ottava rima,siciliána,sapfická strofa
+1675,Czech,ritornel,ritornel,ritornel,ritornel,ritornello
+1676,Czech,tercína,terza rima,terza rima,tercína,terza rima
+1677,Czech,sonet,sonet,sonet,sonet,sonet
+1678,Czech,sonet,sonet,sonet,sonet,sonet
+1679,Czech,sapfická strofa,sapfická strofa,free verse,sapfická strofa,quatrain
+1680,Czech,sonet,sonet,sonet,sonet,lyric poem
+1681,Czech,sonet,sonet,sonet,sonet,sonet
+1682,Czech,sonet,sonet,sonet,sonet,sonet
+1683,Czech,sonet,sonet,sonet,sonet,sonet
+1684,Czech,sonet,sonet,sonet,sonet,sonet
+1685,Czech,sonet,sonet,sonet,sonet,elegy
+1686,Czech,strofa venuše a adonise,sestet,lyric poem,sestet,quatrain with couplets
+1687,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1688,Czech,sonet,sonet,sonet,sonet,sonet
+1689,Czech,sonet,sonnet,sonet,sonet,sonet
+1690,Czech,sonet,sonnet,sonet,sonet,sonet
+1691,Czech,stance,ottava rima,stance / ottava rima,stance,rhyme royal
+1692,Czech,sonet,sonet,sonet,sonet,sonet
+1693,Czech,madrigal,tercína,tercína,tercína,quatrain
+1694,Czech,sonet,sonet,sonet,sonet,sonet
+1695,Czech,sonet,sonet,sonet,sonet,sonet
+1696,Czech,sonet,sonet,sonet,sonet,sonet
+1697,Czech,ritornel,ritornel,tercet,ritornel,tercet
+1698,Czech,sonet,sonet,sonet,sonet,sonet
+1699,Czech,sonet,sonet,sonet,sonet,sonet
+1700,Czech,sonet,sonet,sonet,sonet,sonet
+1701,Czech,sonet,sonet,sonet,sonet,sonet
+1702,Czech,sonet,sonet,sonet,sonet,sonet
+1703,Czech,sonet,sonet,sonet,sonet,sonet
+1704,Czech,strofa venuše a adonise,sestet,sestet,sextina,sestina
+1705,Czech,sonet,sonet,sonet,sonet,sonet
+1706,Czech,ritornel,ritornel,ritornel,ritornel,ritornel
+1707,Czech,strofa venuše a adonise,sestet,lyrical ode,sestet,czech lyrical form
+1708,Czech,sonet,sonet,sonet,sonet,sonet
+1709,Czech,madrigal,tercet,free-form tercet sequence,tercet,quatrain
+1710,Czech,sonet,sonet,sonet,sonet,sonet
+1711,Czech,sonet,sonet,sonet,sonet,sonet
+1712,Czech,stance,stance,stance / ottava rima,ottava rima,ode
+1713,Czech,ritornel,epigram,tercet,epigram,free verse
+1714,Czech,sonet,sonet,sonet,sonet,sonet
+1715,Czech,sonet,sonet,sonet,sonet,quatrain
+1716,Czech,sonet,sonet,sonet,sonet,sonet
+1717,Czech,madrigal,kuplet,kuplet,kuplet,free verse
+1718,Czech,stance,stance,ottava rima,ottava rima,ottava rima
+1719,Czech,sonet,sonet,sonet,sonet,quatrain
+1720,Czech,madrigal,tercet,tercína,tercet,rhymed tercets
+1721,Czech,sonet,sonet,sonet,sonet,sonet
+1722,Czech,sonet,sonet,sonet,sonnet,sonet
+1723,Czech,sonet,sonet,sonet,sonet,sonet
+1724,Czech,sonet,sonet,sonet,sonet,sonet
+1725,Czech,sonet,sonet,sonet,sonet,sonet
+1726,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1727,Czech,sonet,sonet,sonet,sonet,quatrain
+1728,Czech,ritornel,ritornel,tercet,ritornel,tercína
+1729,Czech,sonet,sonet,sonet,sonet,sonet
+1730,Czech,sonet,sonet,sonet,sonet,sonet
+1731,Czech,sonet,sonet,sonet,sonet,sonet
+1732,Czech,hrdinský kuplet,couplet,couplet,couplet,couplet
+1733,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1734,Czech,madrigal,tercet,terza rima,tercet,couplet
+1735,Czech,elegické distichon,elegické distichon,couplet,elegické distichon,couplet
+1736,Czech,ritornel,ritornel,tercet,ritornel,tercet
+1737,Czech,sonet,sonet,sonet,sonet,quatrain
+1738,Czech,sonet,sonet,sonet,sonet,sonet
+1739,Czech,sonet,sonet,sonet,sonet,sonet
+1740,Czech,sonet,sonet,sonet,sonet,sonet
+1741,Czech,sonet,sonnet,sonet,sonet,sonet
+1742,Czech,sonet,sonet,sonet,sonet,sonet
+1743,Czech,madrigal,sestet,czech tercet,sestet,tercet
+1744,Czech,strofa venuše a adonise,elegy,ode,elegy,elegy
+1745,Czech,sonet,sonet,sonet,sonet,sonet
+1746,Czech,sonet,sonnet,sonet,sonet,quatrain
+1747,Czech,sonet,sonet,sonet,sonet,sonet
+1748,Czech,rondó,rondel,ode,rondeau,rondel
+1749,Czech,sonet,sonet,sonet,sonet,sonet
+1750,Czech,strofa venuše a adonise,óda,ode,óda,ode
+1751,Czech,ritornel,ritornel,ritornel,ritornel,tercína
+1752,Czech,sonet,sonet,sonet,sonet,sonet
+1753,Czech,sonet,sonet,sonet,sonet,sonet
+1754,Czech,sonet,sonet,sonet,sonet,sonet
+1,English,elegy,elegy,elegy,elegy,elegy
+2,English,pastoral,sonnet,sonnet,petrarchan sonnet,petrarchan sonnet
+3,English,couplet,heroic couplet,heroic couplet,elegy,elegy
+4,English,common measure,common measure,ode,common measure,ode
+5,English,sonnet,sonnet,sonnet,sonnet,sonnet
+6,English,sonnet,sonnet,sonnet,sonnet,sonnet
+7,English,sonnet,sonnet,sonnet,italian sonnet,sonnet
+8,English,sonnet,meredithian sonnet,sonnet,meredithian sonnet,meredithian sonnet
+9,English,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+10,English,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+11,English,couplet,rhyming couplets,couplet,anapestic tetrameter couplets,rhymed couplet
+12,English,couplet,heroic couplet,heroic couplet,heroic couplet,mock-heroic poem
+13,English,sonnet,shakespearean sonnet,sonnet,shakespearean sonnet,sonnet
+14,English,sonnet,meredithian sonnet,sonnet,meredithian sonnet,meredithian sonnet
+15,English,sonnet,sonnet,sonnet,sonnet,sonnet
+16,English,ballad,elegy,elegy,elegy,elegy
+17,English,pastoral,ode,ode,ode,ode
+18,English,common measure,ballad stanza,quatrain,quatrain,lyrical poem
+19,English,sonnet,shakespearean sonnet,sonnet,sonnet,sonnet
+20,English,prose poem,prose poem,prose poem,prose poem,prose poem
+21,English,sonnet,sonnet,sonnet,sonnet,sonnet
+22,English,sonnet,sonnet,sonnet,sonnet,sonnet
+23,English,sonnet,sonnet,sonnet,sonnet,sonnet
+24,English,couplet,irregular ode,blank verse,irregular ode,ode
+25,English,couplet,elegy,heroic couplet,couplet,elegy
+26,English,couplet,stanzaic lyric,metaphysical poem,ode,metaphysical poem
+27,English,couplet,ballad,rhymed quatrains,quatrain,narrative poem
+28,English,couplet,ode,ode,ode,carpe diem poem
+29,English,free verse,prose poetry,ode,prose poetry,free verse
+30,English,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+31,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+32,English,couplet,heroic couplet,elegy,elegy,elegy
+33,English,ballad,ballad,ballad,literary ballad,ballad
+34,English,blank verse,blank verse,blank verse,blank verse,blank verse
+35,English,elegy,ode,ode,ode,ode
+36,English,haiku,haiku,haiku,haiku,haiku
+37,English,couplet,epigram,epigram,epigram,epigram
+38,English,sestina,sestina,sestina,sestina,sestina
+39,English,couplet,heroic couplet,blank verse,heroic couplet,blank verse
+40,English,couplet,elegy,elegy,heroic couplet,elegy
+41,English,sonnet,sonnet,sonnet,petrarchan sonnet,sonnet
+42,English,couplet,ode,ode,ode,ode
+43,English,sonnet,sonnet,sonnet,sonnet,sonnet
+44,English,sonnet,sonnet,sonnet,sonnet,sonnet
+45,English,sonnet,shakespearean sonnet,sonnet,sonnet,sonnet
+46,English,couplet,couplet,free verse,rhyming couplet,couplet
+47,English,common measure,rhyming couplet,narrative poem in rhymed couplets,ballad,heroic couplet
+48,English,sonnet,petrarchan sonnet,petrarchan sonnet,sonnet,petrarchan sonnet
+49,English,couplet,quatrain,quatrain,couplet,quatrain and couplet
+50,English,ekphrasis,ode,ode,ode,ode
+51,English,ars poetica,sonnet,sonnet,sonnet,free verse with sonnet influence
+52,English,sonnet,sonnet,sonnet,sonnet,heroic couplet
+53,English,couplet,heroic couplet,heroic couplet,heroic couplet,sonnet
+54,English,limerick,limerick,limerick,limerick,limerick
+55,English,sonnet,sonnet,sonnet,sonnet,sonnet
+56,English,sonnet,sonnet,sonnet,sonnet,sonnet
+57,English,couplet,heroic couplet,couplet,heroic couplet,couplet
+58,English,ballad,ode,ode,ode,elegy
+59,English,common measure,quatrain,quatrain,quatrain,quatrain
+60,English,sonnet,meredithian sonnet,meredithian sonnet,meredithian sonnet,meredithian sonnet
+61,English,sonnet,sonnet,sonnet,sonnet,lyric poem
+62,English,blank verse,blank verse,blank verse,blank verse,blank verse
+63,English,free verse,free verse,cinquain,accentual verse,cinquain
+64,English,couplet,ode,metaphysical poem,strophic lyric,metaphysical poem
+65,English,ode,ode in terza rima,ode,ode,ode
+66,English,dramatic monologue,blank verse,blank verse,blank verse,blank verse
+67,English,blank verse,blank verse,blank verse,blank verse,blank verse
+68,English,sonnet,sonnet,sonnet,sonnet,sonnet
+69,English,common measure,common measure,quatrain,ballad stanza,quatrain
+70,English,common measure,common measure,lyric poem,common measure,lyric
+71,English,sonnet,sonnet,sonnet,sonnet,sonnet
+72,English,couplet,quatrain,quatrain,quatrain,quatrain
+73,English,couplet,couplet,couplet,couplet,couplet
+74,English,free verse,free verse,free verse,free verse,free verse
+75,English,sonnet,sonnet,sonnet,sonnet,sonnet
+76,English,sonnet,meredithian sonnet,meredithian sonnet,meredithian sonnet,meredithian sonnet
+77,English,couplet,sonnet,sonnet,heroic couplet,rhymed couplet
+78,English,couplet,octosyllabic couplet,mock-heroic,iambic tetrameter couplets,heroic couplet
+79,English,ballad,octave,ballad,ballad stanza,ballad
+80,English,ballad,song,ballad,ballad stanza,quatrain
+81,English,sonnet,couplet,sonnet,sonnet,heroic couplet
+82,English,sonnet,sonnet,sonnet,sonnet,sonnet
+83,English,prose poem,prose poem,free verse,prose poem,free verse
+84,English,sonnet,shakespearean sonnet,sonnet,sonnet,sonnet
+85,English,ballad,nonsense verse,ballad,ballad,nonsense poem
+86,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+87,English,free verse,free verse,free verse,free verse,free verse
+88,English,sonnet,petrarchan sonnet,sonnet,sonnet,sonnet
+89,English,sonnet,sonnet,sonnet,sonnet,sonnet
+90,English,ode,sonnet,sonnet,sonnet,sonnet
+91,English,common measure,ballad stanza,ode,ballad,ode
+92,English,sonnet,sonnet,sonnet,sonnet,sonnet
+93,English,sonnet,sonnet,sonnet,sonnet,unconventional sonnet
+94,English,sonnet,sonnet,sonnet,sonnet,sonnet
+95,English,couplet,octave,ode,horatian ode,ode
+96,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+97,English,quatrain,long measure,quatrain,quatrain,common measure
+98,English,sonnet,sonnet,sonnet,sonnet,sonnet
+99,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+100,English,sonnet,sonnet,sonnet,curtal sonnet,quatrain
+101,English,free verse,free verse,free verse,free verse,free verse
+102,English,couplet,rhyming couplets,couplet,couplet,nursery rhyme
+103,English,sonnet,shakespearean sonnet,sonnet,shakespearean sonnet,sonnet
+104,English,concrete or pattern poetry,irregular ode,lyric poem,elegy,elegy
+105,English,couplet,heroic couplet,lyric poem,heroic couplet,renaissance lyric
+106,English,prose poem,prose poem,ode,prose poem,free verse
+107,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+108,English,couplet,heroic couplet,sonnet,heroic couplet,sonnet
+109,English,sonnet,sonnet,sonnet,sonnet,sonnet
+110,English,couplet,octosyllabic couplet,ode,iambic tetrameter couplets,lyrical narrative
+111,English,quatrain,ballad stanza,quatrain,ballad stanza,quatrain
+112,English,elegy,heroic couplet,ode,heroic couplet,ode
+113,English,couplet,couplet,lyrical poem,couplet,quatrain
+114,English,dramatic monologue,blank verse,blank verse,blank verse,blank verse
+115,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+116,English,sonnet,sonnet,petrarchan sonnet,sonnet,petrarchan sonnet
+117,English,couplet,couplet,rhymed couplets,couplet,elegy
+118,English,dramatic monologue,blank verse,blank verse,blank verse,blank verse
+119,English,couplet,couplet,couplet,couplet,couplet
+120,English,sonnet,sonnet,sonnet,petrarchan sonnet,sonnet
+121,English,sonnet,sonnet,sonnet,sonnet,sonnet
+122,English,elegy,venus and adonis stanza,ballad,venus and adonis stanza,elegy
+123,English,couplet,ballad,quatrain,quatrain,narrative poem with ballad-like structure
+124,English,common measure,horatian ode,heroic stanza,octave,lyric poem
+125,English,sonnet,sonnet,sonnet,spenserian sonnet,sonnet
+126,English,couplet,quatrains,quatrain,quatrain,quatrain
+127,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+128,English,common measure,common measure,quatrain,common measure,common measure
+129,English,ode,horatian ode,ode,horatian ode,ode
+130,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+131,English,couplet,doggerel,free-form,doggerel,couplet
+132,English,couplet,eclogue,pastoral dialogue,pastoral dialogue,pastoral dialogue
+133,English,sonnet,sonnet,sonnet,sonnet,sonnet
+134,English,prose poem,prose poem,free verse,prose poem,free verse
+135,English,sonnet,sonnet,sonnet,sonnet,sonnet
+136,English,couplet,irregular ode,free verse,irregular ode,blank verse
+137,English,sonnet,meredithian sonnet,sonnet,sonnet,modern love sonnet
+138,English,blank verse,blank verse,blank verse,blank verse,blank verse
+139,English,ode,ode,ode,ode,ode
+140,English,couplet,heroic couplet,blank verse,heroic couplet,blank verse
+141,English,ballad,ballad,quatrain,common measure,quatrain
+142,English,common measure,octave,common measure,ballad,quatrain
+143,English,couplet,quatrain,quatrain,quatrain,quatrain
+144,English,prose poem,prose poem,ode,prose poem,ode
+145,English,common measure,common measure,quatrain,common measure,narrative poem
+146,English,blank verse,blank verse,blank verse,blank verse,blank verse
+147,English,free verse,free verse,free verse,free verse,free verse
+148,English,pastoral,eclogue,pastoral eclogue,eclogue,eclogue
+149,English,pastoral,hymn,ode,hymn,ode
+150,English,elegy,in memoriam stanza,in memoriam stanza,in memoriam stanza,in memoriam stanza
+151,English,sonnet,sonnet,sonnet,sonnet,sonnet
+152,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+153,English,couplet,pastoral dialogue,pastoral dialogue,couplet,pastoral dialogue
+154,English,couplet,couplet,lyric poem,septet,rhymed poem
+155,English,couplet,tetrameter couplet octave,pastoral poem,octave,pastoral elegy
+156,English,sonnet,blank verse,blank verse sonnet,blank verse,lyric
+157,English,couplet,heroic couplet,heroic couplet,heroic couplet,heroic couplet
+158,English,blank verse,blank verse,blank verse,blank verse,blank verse
+159,English,sonnet,shakespearean sonnet,sonnet,sonnet,sonnet
+160,English,elegy,elegy,quatrain,elegy,quatrain
+161,English,ballad,ballad,narrative poem,ballad,narrative poem
+162,English,sonnet,shakespearean sonnet,sonnet,sonnet,sonnet
+163,English,couplet,epigram,epigram,epigram,epigram
+164,English,couplet,tercet,tercet,epigram,epigram
+165,English,couplet,heroic couplet,heroic couplet,heroic couplet,heroic couplet
+166,English,sonnet,sonnet,sonnet,sonnet,sonnet
+167,English,sonnet,sonnet,sonnet,sonnet,sonnet
+168,English,free verse,free verse,free verse,prose poem,free verse
+169,English,sonnet,sonnet,sonnet,sonnet,sonnet
+170,English,dramatic monologue,quatrain,quatrain,quatrain,dramatic monologue
+171,English,sonnet,sonnet,sonnet,sonnet,sonnet
+172,English,couplet,couplet,elegy,elegy,elegy
+173,English,pastoral,ode,ode,ode,ode
+174,English,sonnet,sonnet,sonnet,sonnet,sonnet
+175,English,sonnet,sonnet,sonnet,sonnet,sonnet
+176,English,sonnet,sonnet,sonnet,sonnet,sonnet
+177,English,sonnet,sonnet,sonnet,sonnet,sonnet
+178,English,couplet,couplet,lyric poem,couplet,couplet
+179,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+180,English,couplet,irregular ode,free verse,free verse,elegy
+181,English,sonnet,english sonnet,sonnet,english sonnet,sonnet
+182,English,free verse,blank verse,cinquain,free verse,free verse
+183,English,sonnet,sonnet,sonnet,sonnet,sonnet
+184,English,ballad,quatrain,quatrain,common measure,dramatic monologue
+185,English,sonnet,sonnet,sonnet,petrarchan sonnet,sonnet
+186,English,free verse,free verse,free verse,free verse,free verse
+187,English,couplet,irregular ode,ode,lyric poem,free verse
+188,English,ode,free verse,free verse,free verse,free verse
+189,English,sonnet,sonnet,sonnet,sonnet,sonnet
+190,English,dramatic monologue,prose,blank verse,prose,prose
+191,English,sonnet,sonnet,sonnet,sonnet,sonnet
+192,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+193,English,elegy,quintain,quintain,quintain,quatrain
+194,English,blank verse,blank verse,blank verse,blank verse,blank verse
+195,English,dramatic monologue,quatrain,quatrain,quatrain,quatrain with couplet
+196,English,dramatic monologue,prose poem,prose poetry,prose,prose
+197,English,sonnet,sonnet,sonnet,sonnet,sonnet
+198,English,blank verse,blank verse,blank verse,blank verse,blank verse
+199,English,pastoral,blank verse,blank verse,blank verse,blank verse
+200,English,blank verse,blank verse,blank verse,blank verse,blank verse
+201,English,blank verse,blank verse,blank verse,dramatic monologue,blank verse
+202,English,elegy,sonnet sequence,sonnet sequence,sonnet sequence,sonnet
+203,English,sonnet,sonnet,sonnet,sonnet,sonnet
+204,English,aubade,couplet,heroic couplet,couplet,couplet
+205,English,sonnet,sonnet,sonnet,sonnet,sonnet
+206,English,couplet,couplet,couplet,couplet,quatrain
+207,English,sonnet,meredithian sonnet,meredithian sonnet,sonnet,meredithian sonnet
+208,English,prose poem,free verse,free verse,prose poem,free verse
+209,English,sonnet,shakespearean sonnet,sonnet,shakespearean sonnet,sonnet
+210,English,sonnet,sonnet,curtal sonnet,sonnet,petrarchan sonnet
+211,English,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+212,English,common measure,quatrain,quatrain,quatrain,quatrain
+213,English,couplet,quatrain,quatrain,quatrain,quatrain
+214,English,sonnet,sonnet,sonnet,sonnet,sonnet
+215,English,sonnet,sonnet,sonnet,sonnet,sonnet
+216,English,couplet,couplet,heroic couplets,couplet,couplet
+217,English,couplet,heroic couplet,elegy,heroic couplet,elegy
+218,English,blank verse,blank verse,blank verse,blank verse,blank verse
+219,English,sonnet,sonnet,sonnet,sonnet,sonnet
+220,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+221,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+222,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+223,English,ars poetica,sonnet,sonnet,sonnet,sonnet
+224,English,sonnet,sonnet,sonnet,sonnet,sonnet
+225,English,ballad,ballad stanza,ode,ballad,ballad
+226,English,blank verse,blank verse,blank verse,blank verse,blank verse
+227,English,couplet,heroic couplet,ode,heroic couplet,ode
+228,English,blank verse,blank verse,blank verse,blank verse,blank verse
+229,English,couplet,couplet,elegy,couplet,elegy
+230,English,ode,irregular ode,ode,ode,ode
+231,English,couplet,heroic couplet,ode,heroic couplet,narrative poem with rhyming couplets
+232,English,sonnet,sonnet,sonnet,sonnet,sonnet
+233,English,sonnet,sonnet,sonnet,sonnet,sonnet
+234,English,ode,free verse,free verse,free verse,free verse
+235,English,free verse,free verse,free verse,free verse,free verse
+236,English,couplet,quatrain,quatrain,couplet,rhymed couplet
+237,English,couplet,heroic couplet,heroic couplet,heroic couplet,heroic couplet
+238,English,sonnet,shakespearean sonnet,sonnet,sonnet,sonnet
+239,English,elegy,elegy,quatrain,elegy,quatrain
+240,English,sonnet,sonnet,sonnet,sonnet,sonnet
+241,English,haiku,haiku,haiku,haiku fragment,haiku
+242,English,sonnet,sonnet,sonnet,sonnet,sonnet
+243,English,blank verse,blank verse,blank verse,blank verse,blank verse
+244,English,sonnet,free verse,free verse,free verse,free verse
+245,English,sonnet,sonnet,sonnet,sonnet,sonnet
+246,English,ballad,literary ballad,ballad,literary ballad,ballad
+247,English,sonnet,sonnet,sonnet,petrarchan sonnet,sonnet
+248,English,common measure,ballad stanza,quatrain,poulter's measure,quatrain
+249,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+250,English,sonnet,sonnet,sonnet,sonnet,sonnet
+251,English,common measure,ballad stanza,quatrain,common measure,quatrain
+252,English,elegy,elegy,quatrain,elegy,elegy
+253,English,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+254,English,sonnet,sonnet,sonnet,sonnet,sonnet
+255,English,elegy,irregular ode,elegy,irregular ode,elegy
+256,English,dramatic monologue,blank verse,blank verse,blank verse,dramatic monologue
+257,English,sonnet,shakespearean sonnet,sonnet,shakespearean sonnet,sonnet
+258,English,sonnet,sonnet,sonnet,shakespearean sonnet,sonnet
+259,English,sonnet,meredithian sonnet,meredithian sonnet,sonnet,meredithian sonnet
+260,English,ekphrasis,sonnet,sonnet,sonnet,petrarchan sonnet
+261,English,elegy,in memoriam stanza,elegy (in memoriam stanza),in memoriam stanza,in memoriam stanza
+262,English,pastoral,octave,ode,common measure,quatrain
+263,English,sonnet,sonnet,petrarchan sonnet,sonnet,petrarchan sonnet
+264,English,ballad,ballad,quatrain,ballad,ballad
+265,English,ballad,ballad stanza,quatrain,common measure,quatrain
+266,English,sonnet,sonnet,sonnet,sonnet,sonnet
+267,English,prose poem,prose poem,free verse,prose poem,free verse
+268,English,sonnet,shakespearean sonnet,sonnet,shakespearean sonnet,sonnet
+269,English,sonnet,sonnet,sonnet,sonnet,sonnet
+270,English,haiku,haiku,haiku,haiku,haiku
+271,English,prose poem,prose poem,free verse,prose poem,free verse
+272,English,ode,common measure,quatrain,common measure,quatrain
+273,English,sonnet,shakespearean sonnet,sonnet,shakespearean sonnet,sonnet
+274,English,sonnet,sonnet,sonnet,sonnet,sonnet
+275,English,sonnet,sonnet,sonnet,sonnet,free verse
+276,English,elegy,common measure,quatrain,common measure,ballad stanza
+277,English,sonnet,petrarchan sonnet,sonnet,sonnet,sonnet
+278,English,quatrain,ballad,lyrical poem,ballad stanza,quatrain
+279,English,dramatic monologue,free verse,quatrain,free verse,free verse
+280,English,couplet,quatrain,hymn,quatrain,common measure
+281,English,couplet,heroic couplet,heroic couplet,heroic couplet,sonnet
+282,English,sonnet,sonnet,petrarchan sonnet,sonnet,free verse
+283,English,free verse,free verse,free verse,free verse,free verse
+284,English,sonnet,shakespearean sonnet,sonnet,shakespearean sonnet,sonnet
+285,English,sonnet,sonnet,sonnet,sonnet,sonnet
+1,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+2,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+3,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+4,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+5,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+6,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+7,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+8,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+9,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+10,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+11,Spanish,sonnet,sonnet,soneto,sonnet,petrarchan sonnet
+12,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+13,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+14,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+15,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+16,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+17,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+18,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+19,Spanish,sonnet,sonnet,sonnet,soneto,soneto
+20,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+21,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+22,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+23,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+24,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+25,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+26,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+27,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+28,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+29,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+30,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+31,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+32,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+33,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+34,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+35,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+36,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+37,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+38,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+39,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+40,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+41,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+42,Spanish,sonnet,soneto,sonnet,sonnet,petrarchan sonnet
+43,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+44,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+45,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+46,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+47,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+48,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+49,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+50,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+51,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+52,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+53,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+54,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+55,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+56,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+57,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+58,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+59,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+60,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+61,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+62,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+63,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+64,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+65,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+66,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+67,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+68,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+69,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+70,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+71,Spanish,sonnet,sonnet,sonnet,sonnet,modern sonnet variant
+72,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+73,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+74,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+75,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+76,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+77,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+78,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+79,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+80,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+81,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+82,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+83,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+84,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+85,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+86,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+87,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+88,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+89,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+90,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+91,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+92,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+93,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+94,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+95,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+96,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+97,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+98,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+99,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+100,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+101,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+102,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+103,Spanish,sonnet,soneto,sonnet,sonetillo,quatrain
+104,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+105,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+106,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+107,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+108,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+109,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+110,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+111,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+112,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+113,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+114,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+115,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+116,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+117,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+118,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+119,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+120,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+121,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+122,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+123,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+124,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+125,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+126,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+127,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+128,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+129,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+130,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+131,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+132,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+133,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+134,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+135,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+136,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+137,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+138,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+139,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+140,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+141,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+142,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+143,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+144,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+145,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+146,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+147,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+148,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+149,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+150,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+151,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+152,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+153,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+154,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+155,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+156,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+157,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+158,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+159,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+160,Spanish,sonnet,sonnet,ode,soneto,sonnet
+161,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+162,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+163,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+164,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+165,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+166,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+167,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+168,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+169,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+170,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+171,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+172,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+173,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+174,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+175,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+176,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+177,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+178,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+179,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+180,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+181,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+182,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+183,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+184,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+185,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+186,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+187,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+188,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+189,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+190,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+191,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+192,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+193,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+194,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+195,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+196,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+197,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+198,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+199,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+200,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+201,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+202,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+203,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+204,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+205,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+206,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+207,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+208,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+209,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+210,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+211,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+212,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+213,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+214,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+215,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+216,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+217,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+218,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+219,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+220,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+221,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+222,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+223,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+224,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+225,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+226,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+227,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+228,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+229,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+230,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+231,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+232,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+233,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+234,Spanish,sonnet,soneto,ode,sonnet,romance
+235,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+236,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+237,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+238,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+239,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+240,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+241,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+242,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+243,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+244,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+245,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+246,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+247,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+248,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+249,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+250,Spanish,sonnet,sonnet,sonnet,sonnet,ode
+251,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+252,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+253,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+254,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+255,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+256,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+257,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+258,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+259,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+260,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+261,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+262,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+263,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+264,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+265,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+266,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+267,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+268,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+269,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+270,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+271,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+272,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+273,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+274,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+275,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+276,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+277,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+278,Spanish,sonnet,sonnet,soneto,sonnet,petrarchan sonnet
+279,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+280,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+281,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+282,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+283,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+284,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+285,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+286,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+287,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+288,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+289,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+290,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+291,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+292,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+293,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+294,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+295,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+296,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+297,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+298,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+299,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+300,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+301,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+302,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+303,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+304,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+305,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+306,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+307,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+308,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+309,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+310,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+311,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+312,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+313,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+314,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+315,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+316,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+317,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+318,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+319,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+320,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+321,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+322,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+323,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+324,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+325,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+326,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+327,Spanish,sonnet,soneto,soneto,sonnet,petrarchan sonnet
+328,Spanish,sonnet,soneto,sonnet-like,sonnet,sonnet
+329,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+330,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+331,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+332,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+333,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+334,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+335,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+336,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+337,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+338,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+339,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+340,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+341,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+342,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+343,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+344,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+345,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+346,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+347,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+348,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+349,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+350,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+351,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+352,Spanish,sonnet,sonnet,sonnet,sonnet,cuarteto
+353,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+354,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+355,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+356,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+357,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+358,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+359,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+360,Spanish,sonnet,sonnet,sonnet,soneto,modified sonnet
+361,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+362,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+363,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+364,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+365,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+366,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+367,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+368,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+369,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+370,Spanish,sonnet,sonnet,ode,sonnet,quatrain
+371,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+372,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+373,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+374,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+375,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+376,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+377,Spanish,sonnet,soneto,soneto,sonnet,romance
+378,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+379,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+380,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+381,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+382,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+383,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+384,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+385,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+386,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+387,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+388,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+389,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+390,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+391,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+392,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+393,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+394,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+395,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+396,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+397,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+398,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+399,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+400,Spanish,sonnet,soneto,sonnet,sonnet,petrarchan sonnet
+401,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+402,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+403,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+404,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+405,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+406,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+407,Spanish,sonnet,sonnet,sonnet,sonnet,ode
+408,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+409,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+410,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+411,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+412,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+413,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+414,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+415,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+416,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+417,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+418,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+419,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+420,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+421,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+422,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+423,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+424,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain-based structure
+425,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+426,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+427,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+428,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+429,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+430,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+431,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+432,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+433,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+434,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+435,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+436,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+437,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+438,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+439,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+440,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+441,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+442,Spanish,sonnet,sonnet,soneto,soneto,lyric poem
+443,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+444,Spanish,sonnet,sonnet,sonnet,soneto,ode
+445,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+446,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+447,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+448,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+449,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+450,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+451,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+452,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+453,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+454,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+455,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+456,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+457,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+458,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+459,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+460,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+461,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+462,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+463,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+464,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+465,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+466,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+467,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+468,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+469,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+470,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+471,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+472,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+473,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+474,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+475,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+476,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+477,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+478,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+479,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+480,Spanish,sonnet,sonnet,experimental sonnet,sonnet,sonnet
+481,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+482,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+483,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+484,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet (truncated)
+485,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+486,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+487,Spanish,sonnet,sonnet,sonnet,sonnet,polymetric quatrain
+488,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+489,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+490,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+491,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+492,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+493,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+494,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+495,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+496,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+497,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+498,Spanish,sonnet,sonnet,sonnet,soneto,quatrain with couplets
+499,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+500,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+501,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+502,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+503,Spanish,sonnet,sonnet,sonnet,sonnet,elegy
+504,Spanish,sonnet,sonnet,soneto,sonnet,petrarchan sonnet
+505,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+506,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+507,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+508,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+509,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+510,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+511,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+512,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+513,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+514,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+515,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+516,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+517,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+518,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+519,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+520,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+521,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+522,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+523,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+524,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+525,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+526,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+527,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+528,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+529,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+530,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+531,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+532,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+533,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+534,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+535,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+536,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+537,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+538,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+539,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+540,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+541,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+542,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+543,Spanish,sonnet,sonnet,soneto,sonnet,petrarchan sonnet
+544,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+545,Spanish,sonnet,sonnet,sonnet,sonnet,adapted petrarchan sonnet
+546,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+547,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+548,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+549,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+550,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+551,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+552,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+553,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+554,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+555,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+556,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+557,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+558,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+559,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+560,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+561,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+562,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+563,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+564,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+565,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+566,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+567,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+568,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+569,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+570,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+571,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+572,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+573,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+574,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+575,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+576,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+577,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+578,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+579,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+580,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+581,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+582,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+583,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+584,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+585,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+586,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+587,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+588,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+589,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+590,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+591,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+592,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+593,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+594,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+595,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+596,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+597,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+598,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+599,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+600,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+601,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+602,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+603,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+604,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+605,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+606,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+607,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+608,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+609,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+610,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+611,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+612,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+613,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+614,Spanish,sonnet,sonnet,soneto,soneto,ode
+615,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+616,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+617,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+618,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+619,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+620,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+621,Spanish,sonnet,soneto,ode,soneto,quatrain
+622,Spanish,sonnet,soneto,sonnet,soneto,quatrain
+623,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+624,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+625,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+626,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+627,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+628,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+629,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+630,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+631,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+632,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+633,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+634,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+635,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+636,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+637,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+638,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+639,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+640,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+641,Spanish,sonnet,sonnet,sonnet,soneto,irregular sonnet
+642,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+643,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+644,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+645,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+646,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+647,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+648,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+649,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+650,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+651,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+652,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+653,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+654,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+655,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+656,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+657,Spanish,sonnet,sonnet,sonnet,soneto,modified sonnet
+658,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+659,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+660,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+661,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+662,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+663,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+664,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet (fragment)
+665,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+666,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+667,Spanish,sonnet,sonnet,sonnet,soneto,quatrain
+668,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+669,Spanish,sonnet,soneto,sonnet,sonetillo,sonnet
+670,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+671,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+672,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+673,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+674,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+675,Spanish,sonnet,sonnet,soneto,soneto,sonnet
+676,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+677,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+678,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+679,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+680,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+681,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+682,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+683,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+684,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+685,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+686,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+687,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+688,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+689,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+690,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+691,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+692,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+693,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+694,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+695,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+696,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+697,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+698,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+699,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+700,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+701,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+702,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+703,Spanish,sonnet,soneto,sonnet,sonnet,quatrain
+704,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+705,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+706,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+707,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+708,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+709,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+710,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+711,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+712,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+713,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+714,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+715,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+716,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+717,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+718,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+719,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+720,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+721,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+722,Spanish,sonnet,soneto,sonnet,sonnet,quatrain
+723,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+724,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+725,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+726,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+727,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+728,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+729,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+730,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+731,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+732,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+733,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+734,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+735,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+736,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+737,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+738,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+739,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+740,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+741,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+742,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+743,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+744,Spanish,sonnet,soneto,sonnet,sonnet,redondilla
+745,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+746,Spanish,sonnet,soneto,sonnet,soneto,petrarchan sonnet
+747,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+748,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+749,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+750,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+751,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+752,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+753,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+754,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+755,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+756,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+757,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+758,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+759,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+760,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+761,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+762,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+763,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+764,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+765,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+766,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+767,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+768,Spanish,sonnet,sonnet,sonnet,soneto,quatrain
+769,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+770,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+771,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+772,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+773,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+774,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+775,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+776,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+777,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+778,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+779,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+780,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+781,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+782,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+783,Spanish,sonnet,soneto,sonnet,sonnet,sonnet variation
+784,Spanish,sonnet,soneto,sonnet,sonnet,soneto
+785,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+786,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+787,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+788,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+789,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+790,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+791,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+792,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+793,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+794,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+795,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+796,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+797,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+798,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+799,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+800,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+801,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+802,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+803,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+804,Spanish,sonnet,soneto,sonnet,romance heroico,free verse
+805,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+806,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+807,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+808,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+809,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+810,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+811,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+812,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+813,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+814,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+815,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+816,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+817,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+818,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+819,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+820,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+821,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+822,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+823,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+824,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+825,Spanish,sonnet,sonnet,soneto,sonnet,petrarchan sonnet
+826,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+827,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+828,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+829,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+830,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+831,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+832,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+833,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+834,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+835,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+836,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+837,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+838,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+839,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+840,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+841,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+842,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+843,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+844,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+845,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+846,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+847,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+848,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+849,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+850,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+851,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+852,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+853,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+854,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+855,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+856,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+857,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+858,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+859,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+860,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+861,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+862,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+863,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+864,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+865,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+866,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+867,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+868,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+869,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+870,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+871,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+872,Spanish,sonnet,sonnet,soneto,soneto,sonnet
+873,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+874,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+875,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+876,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+877,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+878,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+879,Spanish,sonnet,soneto,double sonnet,soneto,sonnet
+880,Spanish,sonnet,soneto,sonnet,sonnet,incomplete sonnet
+881,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+882,Spanish,sonnet,sonnet,soneto,soneto,sonnet
+883,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+884,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+885,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+886,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+887,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+888,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+889,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+890,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+891,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+892,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+893,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+894,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+895,Spanish,sonnet,sonnet,sonnet,soneto,free verse
+896,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+897,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+898,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+899,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+900,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+901,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+902,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+903,Spanish,sonnet,sonnet,sonnet,sonetillo,sonnet
+904,Spanish,sonnet,sonnet,sonnet,soneto,quatrain
+905,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+906,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+907,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+908,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+909,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+910,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+911,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+912,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+913,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+914,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+915,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+916,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+917,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+918,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+919,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+920,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+921,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+922,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+923,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+924,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+925,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+926,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+927,Spanish,sonnet,sonnet,sonnet,soneto,ode
+928,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+929,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+930,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+931,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+932,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+933,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+934,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+935,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+936,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+937,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+938,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+939,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+940,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+941,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+942,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+943,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+944,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+945,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+946,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+947,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+948,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+949,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+950,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+951,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet (variation)
+952,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+953,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+954,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+955,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+956,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+957,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+958,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+959,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+960,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+961,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+962,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+963,Spanish,sonnet,sonnet,sonnet,sonnet,modified sonnet
+964,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+965,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+966,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+967,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+968,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+969,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+970,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+971,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+972,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+973,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+974,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+975,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+976,Spanish,sonnet,sonnet,soneto,sonnet,petrarchan sonnet
+977,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+978,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+979,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+980,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+981,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+982,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+983,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+984,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+985,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+986,Spanish,sonnet,soneto,sonnet,sonnet,quatrain
+987,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+988,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+989,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+990,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+991,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+992,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+993,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+994,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+995,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+996,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+997,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+998,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+999,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1000,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1001,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1002,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1003,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1004,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1005,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1006,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1007,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1008,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1009,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1010,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1011,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1012,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1013,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1014,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1015,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1016,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1017,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1018,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1019,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1020,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1021,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1022,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1023,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1024,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1025,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1026,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1027,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1028,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1029,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1030,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1031,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1032,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1033,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1034,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1035,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1036,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1037,Spanish,sonnet,soneto,sonnet,soneto,ode
+1038,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1039,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1040,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1041,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1042,Spanish,sonnet,soneto,sonnet,sonnet,petrarchan sonnet
+1043,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1044,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1045,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1046,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1047,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1048,Spanish,sonnet,soneto,sonnet,sonnet,quatrain
+1049,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1050,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1051,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1052,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1053,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1054,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+1055,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1056,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1057,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1058,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1059,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1060,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1061,Spanish,sonnet,sonnet,sonnet,soneto,sonnet variant
+1062,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1063,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1064,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1065,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1066,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1067,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1068,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1069,Spanish,sonnet,sonnet,sonnet,sonnet,ode
+1070,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1071,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1072,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1073,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1074,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1075,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1076,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1077,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1078,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1079,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1080,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1081,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1082,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1083,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1084,Spanish,sonnet,sonnet,sonnet,sonnet,ode
+1085,Spanish,sonnet,soneto,sonnet,sonnet,quatrain and tercet combination
+1086,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1087,Spanish,sonnet,sonnet,sonnet,sonnet,redondilla (variation)
+1088,Spanish,sonnet,soneto,soneto,sonnet,sonnet
+1089,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1090,Spanish,sonnet,sonnet,sonnet,sonnet,elegy
+1091,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1092,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1093,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1094,Spanish,sonnet,sonnet,soneto,soneto,sonnet
+1095,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1096,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1097,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1098,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1099,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1100,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1101,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1102,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1103,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1104,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1105,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1106,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1107,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1108,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1109,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1110,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1111,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1112,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1113,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1114,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1115,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1116,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1117,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1118,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+1119,Spanish,sonnet,sonnet,soneto,soneto,sonnet
+1120,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1121,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1122,Spanish,sonnet,sonnet,soneto,sonnet,quatrain and tercet combination
+1123,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1124,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1125,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1126,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1127,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1128,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1129,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1130,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1131,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+1132,Spanish,sonnet,sonnet,soneto,sonnet,soneto
+1133,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1134,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1135,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1136,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1137,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1138,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1139,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1140,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1141,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1142,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1143,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1144,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1145,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1146,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1147,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1148,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1149,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1150,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1151,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1152,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1153,Spanish,sonnet,sonnet,soneto,sonnet,soneto
+1154,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1155,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1156,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1157,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1158,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1159,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1160,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1161,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1162,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1163,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1164,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1165,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1166,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1167,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1168,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1169,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1170,Spanish,sonnet,sonnet,sonnet,soneto,ode
+1171,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1172,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1173,Spanish,sonnet,soneto,sonnet,sonnet,ode
+1174,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1175,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1176,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1177,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1178,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1179,Spanish,sonnet,sonnet,sonnet,sonnet,ode
+1180,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1181,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1182,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1183,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1184,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1185,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1186,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1187,Spanish,sonnet,sonnet,soneto,soneto,sonnet
+1188,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1189,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1190,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1191,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1192,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1193,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1194,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1195,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1196,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1197,Spanish,sonnet,sonnet,soneto,sonnet,ode
+1198,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1199,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1200,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1201,Spanish,sonnet,sonnet,sonnet,sonnet,modernist poem
+1202,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1203,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1204,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1205,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1206,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1207,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1208,Spanish,sonnet,soneto,sonnet,sonnet,quatrain with couplet
+1209,Spanish,sonnet,sonnet,sonnet,soneto,quatrain
+1210,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1211,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1212,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+1213,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1214,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1215,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1216,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1217,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1218,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1219,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1220,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1221,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1222,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1223,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1224,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1225,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1226,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1227,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1228,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1229,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1230,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1231,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1232,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1233,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1234,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1235,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1236,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1237,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1238,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1239,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1240,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1241,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1242,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1243,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1244,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1245,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1246,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1247,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1248,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1249,Spanish,sonnet,sonnet,sonnet,sonnet,lyric poem
+1250,Spanish,sonnet,sonnet,soneto,sonnet,petrarchan sonnet
+1251,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1252,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1253,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1254,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1255,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1256,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1257,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1258,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1259,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1260,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1261,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1262,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1263,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1264,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1265,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1266,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1267,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1268,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1269,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1270,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1271,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1272,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1273,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1274,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+1275,Spanish,sonnet,soneto,sonnet,sonnet,petrarchan sonnet
+1276,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1277,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1278,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1279,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1280,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet (variation)
+1281,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1282,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1283,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1284,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1285,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1286,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1287,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1288,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1289,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1290,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1291,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1292,Spanish,sonnet,soneto,soneto,sonnet,sonnet
+1293,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1294,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1295,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1296,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1297,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1298,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1299,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1300,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1301,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1302,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1303,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1304,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1305,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1306,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1307,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1308,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1309,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1310,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1311,Spanish,sonnet,sonnet,soneto,soneto,sonnet
+1312,Spanish,sonnet,soneto,soneto,sonnet,sonnet
+1313,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1314,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1315,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1316,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1317,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1318,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1319,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1320,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1321,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1322,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1323,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1324,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1325,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1326,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1327,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1328,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1329,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1330,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1331,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1332,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1333,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1334,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1335,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1336,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1337,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1338,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1339,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1340,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1341,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1342,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1343,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1344,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1345,Spanish,sonnet,soneto,sonnet,soneto,quatrain with additional tercet
+1346,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1347,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1348,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1349,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1350,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1351,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1352,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1353,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1354,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1355,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1356,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1357,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1358,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1359,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1360,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1361,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1362,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1363,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1364,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1365,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1366,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1367,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1368,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1369,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1370,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1371,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1372,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1373,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1374,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1375,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1376,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1377,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1378,Spanish,sonnet,sonnet,soneto con estrambote,soneto,soneto con estrambote
+1379,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1380,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1381,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1382,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1383,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1384,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1385,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1386,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1387,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1388,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1389,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1390,Spanish,sonnet,sonnet,soneto,soneto,sonnet
+1391,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1392,Spanish,sonnet,sonnet,soneto,soneto,modernist poem
+1393,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1394,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1395,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1396,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1397,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1398,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+1399,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1400,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1401,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1402,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1403,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1404,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1405,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1406,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1407,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+1408,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1409,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1410,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1411,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1412,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1413,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1414,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1415,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1416,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1417,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1418,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1419,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1420,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1421,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1422,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1423,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1424,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1425,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1426,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1427,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1428,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1429,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1430,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1431,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+1432,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1433,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1434,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1435,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1436,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1437,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1438,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1439,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1440,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1441,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1442,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1443,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1444,Spanish,sonnet,sonnet,sonnet,cuarteto,petrarchan sonnet
+1445,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1446,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+1447,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1448,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1449,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1450,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1451,Spanish,sonnet,soneto,sonnet,sonnet,petrarchan sonnet
+1452,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1453,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1454,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1455,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1456,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1457,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1458,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1459,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1460,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1461,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1462,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1463,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1464,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1465,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1466,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1467,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1468,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1469,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1470,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1471,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1472,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1473,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1474,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1475,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1476,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1477,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1478,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1479,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1480,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+1481,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1482,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1483,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1484,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1485,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1486,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1487,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1488,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1489,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1490,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1491,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1492,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1493,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1494,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1495,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1496,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1497,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1498,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1499,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1500,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1501,Spanish,sonnet,sonnet,sonnet,sonnet,free-form poem
+1502,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1503,Spanish,sonnet,sonnet,sonnet,soneto,ode
+1504,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1505,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1506,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1507,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1508,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1509,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1510,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1511,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1512,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain with couplet
+1513,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1514,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1515,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1516,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1517,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1518,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1519,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1520,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1521,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1522,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1523,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1524,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1525,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1526,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1527,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1528,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+1529,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1530,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1531,Spanish,sonnet,soneto,sonnet,soneto,quatrain
+1532,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1533,Spanish,sonnet,sonnet,sonnet,sonnet,modified sonnet
+1534,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1535,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1536,Spanish,sonnet,sonnet,sonnet,sonnet,lyric poem
+1537,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1538,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1539,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1540,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1541,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1542,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1543,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1544,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1545,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1546,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1547,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1548,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1549,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1550,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1551,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1552,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1553,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1554,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1555,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1556,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1557,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1558,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1559,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1560,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1561,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1562,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1563,Spanish,sonnet,sonnet,sonnet,sonnet,modified sonnet
+1564,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1565,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1566,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1567,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1568,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1569,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1570,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1571,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1572,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1573,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1574,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1575,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1576,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1577,Spanish,sonnet,soneto,soneto,sonnet,sonnet
+1578,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1579,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1580,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1581,Spanish,sonnet,sonnet,petrarchan sonnet sequence,soneto,extended sonnet
+1582,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1583,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1584,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1585,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1586,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1587,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1588,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1589,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1590,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1591,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1592,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1593,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1594,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1595,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1596,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1597,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1598,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1599,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1600,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1601,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1602,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1603,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1604,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1605,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1606,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1607,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1608,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1609,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1610,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1611,Spanish,sonnet,sonnet,sonnet,sonnet,polymetric poem
+1612,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1613,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1614,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1615,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1616,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1617,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1618,Spanish,sonnet,sonnet,sonnet,sonnet,ode
+1619,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1620,Spanish,sonnet,soneto,sonnet,sonnet,petrarchan sonnet
+1621,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1622,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1623,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1624,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1625,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1626,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1627,Spanish,sonnet,soneto,silva,soneto,sonnet
+1628,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1629,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1630,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1631,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1632,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1633,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1634,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1635,Spanish,sonnet,sonnet,sonnet,soneto,petrarchan sonnet
+1636,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1637,Spanish,sonnet,soneto con estrambote,silva,soneto,sonnet
+1638,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+1639,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1640,Spanish,sonnet,sonnet,sonnet,sonnet,modified sonnet
+1641,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1642,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1643,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1644,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1645,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1646,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1647,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1648,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1649,Spanish,sonnet,sonnet,sonnet,sonnet,copla de arte mayor
+1650,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1651,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1652,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1653,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1654,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1655,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1656,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1657,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1658,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1659,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1660,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1661,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1662,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1663,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1664,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1665,Spanish,sonnet,soneto,ode,sonnet,ode
+1666,Spanish,sonnet,soneto,soneto,sonnet,soneto
+1667,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1668,Spanish,sonnet,soneto,ode,sonnet,ode
+1669,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1670,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1671,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1672,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1673,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1674,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1675,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1676,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1677,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1678,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1679,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1680,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1681,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1682,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1683,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1684,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1685,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1686,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1687,Spanish,sonnet,sonnet,sonnet,soneto,quatrain
+1688,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1689,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1690,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1691,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1692,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1693,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1694,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1695,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1696,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1697,Spanish,sonnet,sonnet,sonnet,soneto,modified sonnet
+1698,Spanish,sonnet,soneto,sonnet,soneto,sonnet
+1699,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1700,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1701,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1702,Spanish,sonnet,sonnet,ode,soneto,ode
+1703,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1704,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1705,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1706,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1707,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1708,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1709,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1710,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1711,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1712,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1713,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1714,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1715,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1716,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1717,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1718,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1719,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1720,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1721,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1722,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1723,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1724,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1725,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1726,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1727,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1728,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1729,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1730,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1731,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1732,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1733,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1734,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1735,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1736,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1737,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1738,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1739,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1740,Spanish,sonnet,soneto,sonnet,soneto,petrarchan sonnet
+1741,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1742,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1743,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1744,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1745,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1746,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1747,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1748,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1749,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1750,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1751,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1752,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1753,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1754,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1755,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1756,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1757,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1758,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1759,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1760,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1761,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1762,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1763,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1764,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1765,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1766,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1767,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1768,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1769,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1770,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1771,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1772,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1773,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1774,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet variation
+1775,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1776,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1777,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1778,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1779,Spanish,sonnet,sonnet,sonnet,sonnet,ode
+1780,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1781,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1782,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1783,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1784,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1785,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1786,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1787,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1788,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1789,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1790,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1791,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1792,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1793,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1794,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1795,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1796,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1797,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1798,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1799,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1800,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1801,Spanish,sonnet,sonnet,sonnet,sonnet,quatrain
+1802,Spanish,sonnet,sonnet,soneto,sonnet,soneto
+1803,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1804,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1805,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1806,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1807,Spanish,sonnet,sonnet,sonnet,soneto,elegy
+1808,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1809,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1810,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1811,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1812,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1813,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1814,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1815,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1816,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1817,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1818,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1819,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1820,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1821,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1822,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1823,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1824,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1825,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1826,Spanish,sonnet,sonnet,sonnet,sonnet,soneto
+1827,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1828,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1829,Spanish,sonnet,sonnet,sonnet,soneto,sonnet
+1830,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1831,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1832,Spanish,sonnet,sonnet,sonnet,sonnet,lyrical poem
+1833,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1834,Spanish,sonnet,sonnet,sonnet,sonnet,petrarchan sonnet
+1835,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1836,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1837,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1838,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1839,Spanish,sonnet,sonnet,soneto,sonnet,sonnet
+1840,Spanish,sonnet,soneto,sonnet,sonnet,ode
+1841,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1842,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1843,Spanish,sonnet,soneto,sonnet,sonnet,sonnet
+1844,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet
+1845,Spanish,sonnet,sonnet,sonnet,sonnet,sonnet

@@ -1,0 +1,328 @@
+Experiment,Form,Precision,Recall,F1-Score,Support
+FULL_MODEL,ars poetica,0.0,0.0,0.0,2.0
+FULL_MODEL,aubade,0.0,0.0,0.0,1.0
+FULL_MODEL,ballad,0.0,0.0,0.0,13.0
+FULL_MODEL,blank verse,0.46153846153846156,0.8571428571428571,0.6,14.0
+FULL_MODEL,common measure,0.3888888888888889,0.5,0.4375,14.0
+FULL_MODEL,concrete or pattern poetry,0.0,0.0,0.0,1.0
+FULL_MODEL,couplet,0.6136363636363636,0.4576271186440678,0.5242718446601942,59.0
+FULL_MODEL,dramatic monologue,0.0,0.0,0.0,9.0
+FULL_MODEL,ekphrasis,0.0,0.0,0.0,2.0
+FULL_MODEL,elegy,0.0,0.0,0.0,13.0
+FULL_MODEL,free verse,0.5294117647058824,0.8181818181818182,0.6428571428571429,11.0
+FULL_MODEL,haiku,0.25,0.6666666666666666,0.36363636363636365,3.0
+FULL_MODEL,limerick,1.0,1.0,1.0,1.0
+FULL_MODEL,ode,0.0,0.0,0.0,8.0
+FULL_MODEL,pastoral,0.0,0.0,0.0,7.0
+FULL_MODEL,prose poem,0.4117647058823529,0.875,0.56,8.0
+FULL_MODEL,quatrain,0.0,0.0,0.0,3.0
+FULL_MODEL,sestina,0.0,0.0,0.0,1.0
+FULL_MODEL,sonnet,0.956140350877193,0.9478260869565217,0.9519650655021834,115.0
+ABLATE_line_count,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_line_count,aubade,0.0,0.0,0.0,1.0
+ABLATE_line_count,ballad,0.0,0.0,0.0,13.0
+ABLATE_line_count,blank verse,0.46153846153846156,0.8571428571428571,0.6,14.0
+ABLATE_line_count,common measure,0.3888888888888889,0.5,0.4375,14.0
+ABLATE_line_count,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_line_count,couplet,0.5869565217391305,0.4576271186440678,0.5142857142857142,59.0
+ABLATE_line_count,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_line_count,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_line_count,elegy,0.0,0.0,0.0,13.0
+ABLATE_line_count,free verse,0.5,0.8181818181818182,0.6206896551724138,11.0
+ABLATE_line_count,haiku,0.25,0.6666666666666666,0.36363636363636365,3.0
+ABLATE_line_count,limerick,1.0,1.0,1.0,1.0
+ABLATE_line_count,ode,0.0,0.0,0.0,8.0
+ABLATE_line_count,pastoral,0.0,0.0,0.0,7.0
+ABLATE_line_count,prose poem,0.4117647058823529,0.875,0.56,8.0
+ABLATE_line_count,quatrain,0.0,0.0,0.0,3.0
+ABLATE_line_count,sestina,0.0,0.0,0.0,1.0
+ABLATE_line_count,sonnet,0.956140350877193,0.9478260869565217,0.9519650655021834,115.0
+ABLATE_total_syllables,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_total_syllables,aubade,0.0,0.0,0.0,1.0
+ABLATE_total_syllables,ballad,0.0,0.0,0.0,13.0
+ABLATE_total_syllables,blank verse,0.46153846153846156,0.8571428571428571,0.6,14.0
+ABLATE_total_syllables,common measure,0.3684210526315789,0.5,0.42424242424242425,14.0
+ABLATE_total_syllables,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_total_syllables,couplet,0.6,0.4576271186440678,0.5192307692307693,59.0
+ABLATE_total_syllables,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_total_syllables,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_total_syllables,elegy,0.0,0.0,0.0,13.0
+ABLATE_total_syllables,free verse,0.5333333333333333,0.7272727272727273,0.6153846153846154,11.0
+ABLATE_total_syllables,haiku,0.25,0.6666666666666666,0.36363636363636365,3.0
+ABLATE_total_syllables,limerick,1.0,1.0,1.0,1.0
+ABLATE_total_syllables,ode,0.0,0.0,0.0,8.0
+ABLATE_total_syllables,pastoral,0.0,0.0,0.0,7.0
+ABLATE_total_syllables,prose poem,0.5,0.875,0.6363636363636364,8.0
+ABLATE_total_syllables,quatrain,0.0,0.0,0.0,3.0
+ABLATE_total_syllables,sestina,0.0,0.0,0.0,1.0
+ABLATE_total_syllables,sonnet,0.956140350877193,0.9478260869565217,0.9519650655021834,115.0
+ABLATE_average_syllable_count,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_average_syllable_count,aubade,0.0,0.0,0.0,1.0
+ABLATE_average_syllable_count,ballad,0.0,0.0,0.0,13.0
+ABLATE_average_syllable_count,blank verse,0.4642857142857143,0.9285714285714286,0.6190476190476191,14.0
+ABLATE_average_syllable_count,common measure,0.4090909090909091,0.6428571428571429,0.5,14.0
+ABLATE_average_syllable_count,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_average_syllable_count,couplet,0.6744186046511628,0.4915254237288136,0.5686274509803921,59.0
+ABLATE_average_syllable_count,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_average_syllable_count,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_average_syllable_count,elegy,0.0,0.0,0.0,13.0
+ABLATE_average_syllable_count,free verse,0.4666666666666667,0.6363636363636364,0.5384615384615384,11.0
+ABLATE_average_syllable_count,ghazal,0.0,0.0,0.0,0.0
+ABLATE_average_syllable_count,haiku,0.3333333333333333,0.6666666666666666,0.4444444444444444,3.0
+ABLATE_average_syllable_count,limerick,1.0,1.0,1.0,1.0
+ABLATE_average_syllable_count,ode,0.0,0.0,0.0,8.0
+ABLATE_average_syllable_count,pastoral,0.0,0.0,0.0,7.0
+ABLATE_average_syllable_count,prose poem,0.6666666666666666,0.75,0.7058823529411765,8.0
+ABLATE_average_syllable_count,quatrain,0.0,0.0,0.0,3.0
+ABLATE_average_syllable_count,sestina,0.0,0.0,0.0,1.0
+ABLATE_average_syllable_count,sonnet,0.956140350877193,0.9478260869565217,0.9519650655021834,115.0
+ABLATE_num_stanzas,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_num_stanzas,aubade,0.0,0.0,0.0,1.0
+ABLATE_num_stanzas,ballad,0.0,0.0,0.0,13.0
+ABLATE_num_stanzas,blank verse,0.46153846153846156,0.8571428571428571,0.6,14.0
+ABLATE_num_stanzas,common measure,0.35,0.5,0.4117647058823529,14.0
+ABLATE_num_stanzas,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_num_stanzas,couplet,0.6190476190476191,0.4406779661016949,0.5148514851485149,59.0
+ABLATE_num_stanzas,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_num_stanzas,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_num_stanzas,elegy,0.0,0.0,0.0,13.0
+ABLATE_num_stanzas,free verse,0.5625,0.8181818181818182,0.6666666666666666,11.0
+ABLATE_num_stanzas,haiku,0.2857142857142857,0.6666666666666666,0.4,3.0
+ABLATE_num_stanzas,limerick,1.0,1.0,1.0,1.0
+ABLATE_num_stanzas,ode,0.0,0.0,0.0,8.0
+ABLATE_num_stanzas,pastoral,0.0,0.0,0.0,7.0
+ABLATE_num_stanzas,prose poem,0.4117647058823529,0.875,0.56,8.0
+ABLATE_num_stanzas,quatrain,0.0,0.0,0.0,3.0
+ABLATE_num_stanzas,sestina,0.0,0.0,0.0,1.0
+ABLATE_num_stanzas,sonnet,0.956140350877193,0.9478260869565217,0.9519650655021834,115.0
+ABLATE_mean_stanza_len,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_mean_stanza_len,aubade,0.0,0.0,0.0,1.0
+ABLATE_mean_stanza_len,ballad,0.0,0.0,0.0,13.0
+ABLATE_mean_stanza_len,blank verse,0.46153846153846156,0.8571428571428571,0.6,14.0
+ABLATE_mean_stanza_len,common measure,0.4117647058823529,0.5,0.45161290322580644,14.0
+ABLATE_mean_stanza_len,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_mean_stanza_len,couplet,0.6410256410256411,0.423728813559322,0.5102040816326531,59.0
+ABLATE_mean_stanza_len,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_mean_stanza_len,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_mean_stanza_len,elegy,0.0,0.0,0.0,13.0
+ABLATE_mean_stanza_len,free verse,0.47058823529411764,0.7272727272727273,0.5714285714285714,11.0
+ABLATE_mean_stanza_len,haiku,0.25,0.6666666666666666,0.36363636363636365,3.0
+ABLATE_mean_stanza_len,limerick,1.0,1.0,1.0,1.0
+ABLATE_mean_stanza_len,ode,0.0,0.0,0.0,8.0
+ABLATE_mean_stanza_len,pastoral,0.0,0.0,0.0,7.0
+ABLATE_mean_stanza_len,prose poem,0.4666666666666667,0.875,0.6086956521739131,8.0
+ABLATE_mean_stanza_len,quatrain,0.0,0.0,0.0,3.0
+ABLATE_mean_stanza_len,sestina,0.0,0.0,0.0,1.0
+ABLATE_mean_stanza_len,sonnet,0.956140350877193,0.9478260869565217,0.9519650655021834,115.0
+ABLATE_std_stanza_len,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_std_stanza_len,aubade,0.0,0.0,0.0,1.0
+ABLATE_std_stanza_len,ballad,0.0,0.0,0.0,13.0
+ABLATE_std_stanza_len,blank verse,0.46153846153846156,0.8571428571428571,0.6,14.0
+ABLATE_std_stanza_len,common measure,0.3888888888888889,0.5,0.4375,14.0
+ABLATE_std_stanza_len,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_std_stanza_len,couplet,0.65,0.4406779661016949,0.5252525252525253,59.0
+ABLATE_std_stanza_len,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_std_stanza_len,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_std_stanza_len,elegy,0.0,0.0,0.0,13.0
+ABLATE_std_stanza_len,free verse,0.5625,0.8181818181818182,0.6666666666666666,11.0
+ABLATE_std_stanza_len,haiku,0.25,0.6666666666666666,0.36363636363636365,3.0
+ABLATE_std_stanza_len,limerick,1.0,1.0,1.0,1.0
+ABLATE_std_stanza_len,ode,0.0,0.0,0.0,8.0
+ABLATE_std_stanza_len,pastoral,0.0,0.0,0.0,7.0
+ABLATE_std_stanza_len,prose poem,0.3684210526315789,0.875,0.5185185185185185,8.0
+ABLATE_std_stanza_len,quatrain,0.0,0.0,0.0,3.0
+ABLATE_std_stanza_len,sestina,0.0,0.0,0.0,1.0
+ABLATE_std_stanza_len,sonnet,0.956140350877193,0.9478260869565217,0.9519650655021834,115.0
+ABLATE_unique_rhymes,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_unique_rhymes,aubade,0.0,0.0,0.0,1.0
+ABLATE_unique_rhymes,ballad,0.0,0.0,0.0,13.0
+ABLATE_unique_rhymes,blank verse,0.4444444444444444,0.8571428571428571,0.5853658536585366,14.0
+ABLATE_unique_rhymes,common measure,0.3684210526315789,0.5,0.42424242424242425,14.0
+ABLATE_unique_rhymes,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_unique_rhymes,couplet,0.5777777777777777,0.4406779661016949,0.5,59.0
+ABLATE_unique_rhymes,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_unique_rhymes,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_unique_rhymes,elegy,0.0,0.0,0.0,13.0
+ABLATE_unique_rhymes,free verse,0.5294117647058824,0.8181818181818182,0.6428571428571429,11.0
+ABLATE_unique_rhymes,haiku,0.25,0.6666666666666666,0.36363636363636365,3.0
+ABLATE_unique_rhymes,limerick,1.0,1.0,1.0,1.0
+ABLATE_unique_rhymes,ode,0.0,0.0,0.0,8.0
+ABLATE_unique_rhymes,pastoral,0.0,0.0,0.0,7.0
+ABLATE_unique_rhymes,prose poem,0.3888888888888889,0.875,0.5384615384615384,8.0
+ABLATE_unique_rhymes,quatrain,0.0,0.0,0.0,3.0
+ABLATE_unique_rhymes,sestina,0.0,0.0,0.0,1.0
+ABLATE_unique_rhymes,sonnet,0.956140350877193,0.9478260869565217,0.9519650655021834,115.0
+ABLATE_rhyme_ratio,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_rhyme_ratio,aubade,0.0,0.0,0.0,1.0
+ABLATE_rhyme_ratio,ballad,0.0,0.0,0.0,13.0
+ABLATE_rhyme_ratio,blank verse,0.42857142857142855,0.8571428571428571,0.5714285714285714,14.0
+ABLATE_rhyme_ratio,common measure,0.35294117647058826,0.42857142857142855,0.3870967741935484,14.0
+ABLATE_rhyme_ratio,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_rhyme_ratio,couplet,0.627906976744186,0.4576271186440678,0.5294117647058824,59.0
+ABLATE_rhyme_ratio,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_rhyme_ratio,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_rhyme_ratio,elegy,0.0,0.0,0.0,13.0
+ABLATE_rhyme_ratio,free verse,0.5384615384615384,0.6363636363636364,0.5833333333333334,11.0
+ABLATE_rhyme_ratio,haiku,0.2857142857142857,0.6666666666666666,0.4,3.0
+ABLATE_rhyme_ratio,limerick,1.0,1.0,1.0,1.0
+ABLATE_rhyme_ratio,ode,0.0,0.0,0.0,8.0
+ABLATE_rhyme_ratio,pastoral,0.0,0.0,0.0,7.0
+ABLATE_rhyme_ratio,prose poem,0.3684210526315789,0.875,0.5185185185185185,8.0
+ABLATE_rhyme_ratio,quatrain,0.0,0.0,0.0,3.0
+ABLATE_rhyme_ratio,sestina,0.0,0.0,0.0,1.0
+ABLATE_rhyme_ratio,sonnet,0.9557522123893806,0.9391304347826087,0.9473684210526315,115.0
+ABLATE_is_unrhymed,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_is_unrhymed,aubade,0.0,0.0,0.0,1.0
+ABLATE_is_unrhymed,ballad,0.0,0.0,0.0,13.0
+ABLATE_is_unrhymed,blank verse,0.42857142857142855,0.8571428571428571,0.5714285714285714,14.0
+ABLATE_is_unrhymed,common measure,0.4,0.42857142857142855,0.41379310344827586,14.0
+ABLATE_is_unrhymed,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_is_unrhymed,couplet,0.6,0.5084745762711864,0.5504587155963303,59.0
+ABLATE_is_unrhymed,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_is_unrhymed,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_is_unrhymed,elegy,0.0,0.0,0.0,13.0
+ABLATE_is_unrhymed,free verse,0.4444444444444444,0.7272727272727273,0.5517241379310345,11.0
+ABLATE_is_unrhymed,ghazal,0.0,0.0,0.0,0.0
+ABLATE_is_unrhymed,haiku,0.2222222222222222,0.6666666666666666,0.3333333333333333,3.0
+ABLATE_is_unrhymed,limerick,1.0,1.0,1.0,1.0
+ABLATE_is_unrhymed,ode,0.0,0.0,0.0,8.0
+ABLATE_is_unrhymed,pastoral,0.0,0.0,0.0,7.0
+ABLATE_is_unrhymed,prose poem,0.5,0.875,0.6363636363636364,8.0
+ABLATE_is_unrhymed,quatrain,0.0,0.0,0.0,3.0
+ABLATE_is_unrhymed,sestina,0.0,0.0,0.0,1.0
+ABLATE_is_unrhymed,sonnet,0.9565217391304348,0.9565217391304348,0.9565217391304348,115.0
+ABLATE_stanza_scheme,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_stanza_scheme,aubade,0.0,0.0,0.0,1.0
+ABLATE_stanza_scheme,ballad,0.0,0.0,0.0,13.0
+ABLATE_stanza_scheme,blank verse,0.631578947368421,0.8571428571428571,0.7272727272727273,14.0
+ABLATE_stanza_scheme,common measure,0.32,0.5714285714285714,0.41025641025641024,14.0
+ABLATE_stanza_scheme,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_stanza_scheme,couplet,0.6274509803921569,0.5423728813559322,0.5818181818181818,59.0
+ABLATE_stanza_scheme,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_stanza_scheme,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_stanza_scheme,elegy,0.0,0.0,0.0,13.0
+ABLATE_stanza_scheme,free verse,0.5333333333333333,0.7272727272727273,0.6153846153846154,11.0
+ABLATE_stanza_scheme,haiku,0.25,0.6666666666666666,0.36363636363636365,3.0
+ABLATE_stanza_scheme,limerick,0.5,1.0,0.6666666666666666,1.0
+ABLATE_stanza_scheme,ode,0.0,0.0,0.0,8.0
+ABLATE_stanza_scheme,pastoral,0.0,0.0,0.0,7.0
+ABLATE_stanza_scheme,prose poem,0.6363636363636364,0.875,0.7368421052631579,8.0
+ABLATE_stanza_scheme,quatrain,0.0,0.0,0.0,3.0
+ABLATE_stanza_scheme,sestina,0.0,0.0,0.0,1.0
+ABLATE_stanza_scheme,sonnet,0.8106060606060606,0.9304347826086956,0.8663967611336032,115.0
+ABLATE_rhyme_scheme_per_stanza,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_rhyme_scheme_per_stanza,aubade,0.0,0.0,0.0,1.0
+ABLATE_rhyme_scheme_per_stanza,ballad,0.0,0.0,0.0,13.0
+ABLATE_rhyme_scheme_per_stanza,blank verse,0.5454545454545454,0.8571428571428571,0.6666666666666666,14.0
+ABLATE_rhyme_scheme_per_stanza,common measure,0.4,0.5714285714285714,0.47058823529411764,14.0
+ABLATE_rhyme_scheme_per_stanza,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_rhyme_scheme_per_stanza,couplet,0.5689655172413793,0.559322033898305,0.5641025641025641,59.0
+ABLATE_rhyme_scheme_per_stanza,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_rhyme_scheme_per_stanza,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_rhyme_scheme_per_stanza,elegy,0.0,0.0,0.0,13.0
+ABLATE_rhyme_scheme_per_stanza,free verse,0.5625,0.8181818181818182,0.6666666666666666,11.0
+ABLATE_rhyme_scheme_per_stanza,haiku,0.5,0.6666666666666666,0.5714285714285714,3.0
+ABLATE_rhyme_scheme_per_stanza,limerick,0.5,1.0,0.6666666666666666,1.0
+ABLATE_rhyme_scheme_per_stanza,ode,0.0,0.0,0.0,8.0
+ABLATE_rhyme_scheme_per_stanza,pastoral,0.0,0.0,0.0,7.0
+ABLATE_rhyme_scheme_per_stanza,prose poem,0.5384615384615384,0.875,0.6666666666666666,8.0
+ABLATE_rhyme_scheme_per_stanza,quatrain,0.0,0.0,0.0,3.0
+ABLATE_rhyme_scheme_per_stanza,sestina,0.0,0.0,0.0,1.0
+ABLATE_rhyme_scheme_per_stanza,sonnet,0.9391304347826087,0.9391304347826087,0.9391304347826087,115.0
+ABLATE_rhyme_scheme,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_rhyme_scheme,aubade,0.0,0.0,0.0,1.0
+ABLATE_rhyme_scheme,ballad,0.0,0.0,0.0,13.0
+ABLATE_rhyme_scheme,blank verse,0.46153846153846156,0.8571428571428571,0.6,14.0
+ABLATE_rhyme_scheme,common measure,0.3888888888888889,0.5,0.4375,14.0
+ABLATE_rhyme_scheme,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_rhyme_scheme,couplet,0.5813953488372093,0.423728813559322,0.49019607843137253,59.0
+ABLATE_rhyme_scheme,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_rhyme_scheme,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_rhyme_scheme,elegy,0.0,0.0,0.0,13.0
+ABLATE_rhyme_scheme,free verse,0.6,0.8181818181818182,0.6923076923076923,11.0
+ABLATE_rhyme_scheme,haiku,0.2222222222222222,0.6666666666666666,0.3333333333333333,3.0
+ABLATE_rhyme_scheme,limerick,1.0,1.0,1.0,1.0
+ABLATE_rhyme_scheme,ode,0.0,0.0,0.0,8.0
+ABLATE_rhyme_scheme,pastoral,0.0,0.0,0.0,7.0
+ABLATE_rhyme_scheme,prose poem,0.4375,0.875,0.5833333333333334,8.0
+ABLATE_rhyme_scheme,quatrain,0.0,0.0,0.0,3.0
+ABLATE_rhyme_scheme,sestina,0.0,0.0,0.0,1.0
+ABLATE_rhyme_scheme,sonnet,0.9478260869565217,0.9478260869565217,0.9478260869565217,115.0
+ABLATE_metrical_foot,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_metrical_foot,aubade,0.0,0.0,0.0,1.0
+ABLATE_metrical_foot,ballad,0.0,0.0,0.0,13.0
+ABLATE_metrical_foot,blank verse,0.42857142857142855,0.8571428571428571,0.5714285714285714,14.0
+ABLATE_metrical_foot,common measure,0.3157894736842105,0.42857142857142855,0.36363636363636365,14.0
+ABLATE_metrical_foot,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_metrical_foot,couplet,0.6428571428571429,0.4576271186440678,0.5346534653465347,59.0
+ABLATE_metrical_foot,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_metrical_foot,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_metrical_foot,elegy,0.0,0.0,0.0,13.0
+ABLATE_metrical_foot,free verse,0.4117647058823529,0.6363636363636364,0.5,11.0
+ABLATE_metrical_foot,haiku,0.5,0.6666666666666666,0.5714285714285714,3.0
+ABLATE_metrical_foot,limerick,0.5,1.0,0.6666666666666666,1.0
+ABLATE_metrical_foot,ode,0.0,0.0,0.0,8.0
+ABLATE_metrical_foot,pastoral,0.0,0.0,0.0,7.0
+ABLATE_metrical_foot,prose poem,0.6363636363636364,0.875,0.7368421052631579,8.0
+ABLATE_metrical_foot,quatrain,0.0,0.0,0.0,3.0
+ABLATE_metrical_foot,sestina,0.0,0.0,0.0,1.0
+ABLATE_metrical_foot,sonnet,0.9557522123893806,0.9391304347826087,0.9473684210526315,115.0
+ABLATE_metrical_foot_count,ars poetica,0.0,0.0,0.0,2.0
+ABLATE_metrical_foot_count,aubade,0.0,0.0,0.0,1.0
+ABLATE_metrical_foot_count,ballad,0.125,0.07692307692307693,0.09523809523809523,13.0
+ABLATE_metrical_foot_count,blank verse,0.45161290322580644,1.0,0.6222222222222222,14.0
+ABLATE_metrical_foot_count,common measure,0.375,0.42857142857142855,0.4,14.0
+ABLATE_metrical_foot_count,concrete or pattern poetry,0.0,0.0,0.0,1.0
+ABLATE_metrical_foot_count,couplet,0.5869565217391305,0.4576271186440678,0.5142857142857142,59.0
+ABLATE_metrical_foot_count,dramatic monologue,0.0,0.0,0.0,9.0
+ABLATE_metrical_foot_count,ekphrasis,0.0,0.0,0.0,2.0
+ABLATE_metrical_foot_count,elegy,0.0,0.0,0.0,13.0
+ABLATE_metrical_foot_count,free verse,0.6153846153846154,0.7272727272727273,0.6666666666666666,11.0
+ABLATE_metrical_foot_count,haiku,0.2222222222222222,0.6666666666666666,0.3333333333333333,3.0
+ABLATE_metrical_foot_count,limerick,1.0,1.0,1.0,1.0
+ABLATE_metrical_foot_count,ode,0.0,0.0,0.0,8.0
+ABLATE_metrical_foot_count,pastoral,0.0,0.0,0.0,7.0
+ABLATE_metrical_foot_count,prose poem,0.3684210526315789,0.875,0.5185185185185185,8.0
+ABLATE_metrical_foot_count,quatrain,0.5,0.3333333333333333,0.4,3.0
+ABLATE_metrical_foot_count,sestina,0.0,0.0,0.0,1.0
+ABLATE_metrical_foot_count,sonnet,0.9469026548672567,0.9304347826086956,0.9385964912280702,115.0
+NUMERIC_ONLY,ars poetica,0.0,0.0,0.0,2.0
+NUMERIC_ONLY,aubade,0.0,0.0,0.0,1.0
+NUMERIC_ONLY,ballad,0.2,0.23076923076923078,0.21428571428571427,13.0
+NUMERIC_ONLY,blank verse,0.5789473684210527,0.7857142857142857,0.6666666666666666,14.0
+NUMERIC_ONLY,common measure,0.3157894736842105,0.42857142857142855,0.36363636363636365,14.0
+NUMERIC_ONLY,concrete or pattern poetry,0.0,0.0,0.0,1.0
+NUMERIC_ONLY,couplet,0.6923076923076923,0.3050847457627119,0.4235294117647059,59.0
+NUMERIC_ONLY,dramatic monologue,0.0,0.0,0.0,9.0
+NUMERIC_ONLY,ekphrasis,0.0,0.0,0.0,2.0
+NUMERIC_ONLY,elegy,0.0,0.0,0.0,13.0
+NUMERIC_ONLY,free verse,0.5,0.36363636363636365,0.42105263157894735,11.0
+NUMERIC_ONLY,ghazal,0.0,0.0,0.0,0.0
+NUMERIC_ONLY,haiku,0.375,1.0,0.5454545454545454,3.0
+NUMERIC_ONLY,limerick,0.0,0.0,0.0,1.0
+NUMERIC_ONLY,ode,0.0,0.0,0.0,8.0
+NUMERIC_ONLY,pastoral,0.0,0.0,0.0,7.0
+NUMERIC_ONLY,prose poem,0.7272727272727273,1.0,0.8421052631578947,8.0
+NUMERIC_ONLY,quatrain,0.0,0.0,0.0,3.0
+NUMERIC_ONLY,sestina,0.0,0.0,0.0,1.0
+NUMERIC_ONLY,sonnet,0.8283582089552238,0.9652173913043478,0.891566265060241,115.0
+CATEGORICAL_ONLY,ars poetica,0.0,0.0,0.0,2.0
+CATEGORICAL_ONLY,aubade,0.0,0.0,0.0,1.0
+CATEGORICAL_ONLY,ballad,0.0,0.0,0.0,13.0
+CATEGORICAL_ONLY,blank verse,0.3157894736842105,0.8571428571428571,0.46153846153846156,14.0
+CATEGORICAL_ONLY,common measure,0.2692307692307692,0.5,0.35,14.0
+CATEGORICAL_ONLY,concrete or pattern poetry,0.0,0.0,0.0,1.0
+CATEGORICAL_ONLY,couplet,0.6363636363636364,0.23728813559322035,0.345679012345679,59.0
+CATEGORICAL_ONLY,dramatic monologue,0.0,0.0,0.0,9.0
+CATEGORICAL_ONLY,ekphrasis,0.0,0.0,0.0,2.0
+CATEGORICAL_ONLY,elegy,0.0,0.0,0.0,13.0
+CATEGORICAL_ONLY,free verse,0.35714285714285715,0.45454545454545453,0.4,11.0
+CATEGORICAL_ONLY,ghazal,0.0,0.0,0.0,0.0
+CATEGORICAL_ONLY,haiku,0.2222222222222222,0.6666666666666666,0.3333333333333333,3.0
+CATEGORICAL_ONLY,limerick,0.5,1.0,0.6666666666666666,1.0
+CATEGORICAL_ONLY,ode,0.0,0.0,0.0,8.0
+CATEGORICAL_ONLY,pastoral,0.0,0.0,0.0,7.0
+CATEGORICAL_ONLY,prose poem,0.42857142857142855,0.75,0.5454545454545454,8.0
+CATEGORICAL_ONLY,quatrain,0.0,0.0,0.0,3.0
+CATEGORICAL_ONLY,sestina,0.0,0.0,0.0,1.0
+CATEGORICAL_ONLY,sonnet,0.954954954954955,0.9217391304347826,0.9380530973451328,115.0

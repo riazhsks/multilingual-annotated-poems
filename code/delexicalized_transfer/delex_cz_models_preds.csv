@@ -1,0 +1,121 @@
+Corpus,Poem ID,Ground Truth,Cz-d-s,Cz-d-s_prob,Cz-d-d,Cz-d-d_prob
+English,1,couplet,asklepiadská strofa 4,0.8608,asklepiadská strofa 4,0.8135
+English,2,common measure,rondel,0.6116,rondel,0.4054
+English,3,ode,hrdinský kuplet,0.4114,hrdinský kuplet,0.3711
+English,4,couplet,hrdinský kuplet,0.7866,hrdinský kuplet,0.7535
+English,5,couplet,madrigal,0.3437,madrigal,0.2962
+English,6,sonnet,gazel,0.5184,gazel,0.405
+English,7,couplet,madrigal,0.5047,madrigal,0.4344
+English,8,dramatic monologue,strofa venuše a adonise,0.4676,stance,0.4256
+English,9,sonnet,gazel,0.9173,gazel,0.9042
+English,10,ballad,strofa venuše a adonise,0.3174,strofa venuše a adonise,0.3272
+English,11,elegy,gazel,0.9191,gazel,0.884
+English,12,blank verse,strofa venuše a adonise,0.5948,stance,0.4617
+English,13,prose poem,elegické distichon,0.8159,gazel,0.4477
+English,14,sonnet,hrdinský kuplet,0.4314,hrdinský kuplet,0.3891
+English,15,blank verse,strofa venuše a adonise,0.572,stance,0.5183
+English,16,sonnet,gazel,0.3349,gazel,0.5609
+English,17,pastoral,madrigal,0.4944,madrigal,0.4044
+English,18,sonnet,gazel,0.9101,gazel,0.9045
+English,19,couplet,madrigal,0.411,madrigal,0.3918
+English,20,sonnet,hrdinský kuplet,0.4293,hrdinský kuplet,0.3893
+English,21,sonnet,hrdinský kuplet,0.4126,hrdinský kuplet,0.3739
+English,22,sonnet,hrdinský kuplet,0.447,hrdinský kuplet,0.4174
+English,23,sonnet,hrdinský kuplet,0.4314,hrdinský kuplet,0.3891
+English,24,couplet,strofa venuše a adonise,0.8014,strofa venuše a adonise,0.8005
+English,25,sonnet,gazel,0.6216,gazel,0.7112
+English,26,free verse,limerik,0.4503,limerik,0.3063
+English,27,sonnet,hrdinský kuplet,0.3865,hrdinský kuplet,0.3873
+English,28,sonnet,hrdinský kuplet,0.4314,hrdinský kuplet,0.3891
+English,29,elegy,gazel,0.3619,gazel,0.3243
+English,30,common measure,rondel,0.8137,rondel,0.7705
+German,1,,gazel,0.8802,gazel,0.701
+German,2,,elegické distichon,0.9584,gazel,0.2856
+German,3,,elegické distichon,0.9999,gazel,0.3659
+German,4,,gazel,0.9059,gazel,0.7169
+German,5,,gazel,0.6893,gazel,0.6124
+German,6,,elegické distichon,0.5096,spenserova strofa,0.5293
+German,7,,rondel,0.7865,rondel,0.7315
+German,8,,rondó,0.2748,hrdinský kuplet,0.3038
+German,9,,gazel,0.8904,gazel,0.5901
+German,10,,gazel,0.6741,hrdinský kuplet,0.3888
+German,11,,gazel,0.6041,gazel,0.4952
+German,12,,elegické distichon,0.9955,elegické distichon,0.3333
+German,13,,madrigal,0.3231,strofa venuše a adonise,0.3414
+German,14,,gazel,0.3703,gazel,0.3911
+German,15,,elegické distichon,0.9616,asklepiadská strofa 4,0.7021
+German,16,,gazel,0.7161,gazel,0.64
+German,17,,gazel,0.4573,madrigal,0.3708
+German,18,,strofa venuše a adonise,0.9415,strofa venuše a adonise,0.9345
+German,19,,elegické distichon,0.4902,alkajská strofa,0.4246
+German,20,,rondó,0.3008,elegické distichon,0.2261
+German,21,,madrigal,0.5038,madrigal,0.4314
+German,22,,gazel,0.336,sapfická strofa,0.4738
+German,23,,madrigal,0.4958,madrigal,0.4364
+German,24,,gazel,0.7064,rondel,0.467
+German,25,,sonet,0.657,sonet,0.9914
+German,26,,strofa venuše a adonise,0.4898,strofa venuše a adonise,0.4716
+German,27,,gazel,0.3655,gazel,0.3968
+German,28,,rondel,0.5887,rondel,0.4667
+German,29,,gazel,0.8704,gazel,0.6176
+German,30,,elegické distichon,0.9778,elegické distichon,0.2651
+Hungarian,1,,gazel,0.7262,gazel,0.7632
+Hungarian,2,,madrigal,0.5229,madrigal,0.4248
+Hungarian,3,,madrigal,0.3395,rondel,0.2976
+Hungarian,4,,madrigal,0.5648,madrigal,0.4378
+Hungarian,5,,madrigal,0.9897,madrigal,0.9767
+Hungarian,6,,gazel,0.8044,gazel,0.5214
+Hungarian,7,,hrdinský kuplet,0.5221,hrdinský kuplet,0.4744
+Hungarian,8,,gazel,0.5343,gazel,0.8307
+Hungarian,9,,sonet,0.9958,sonet,0.9884
+Hungarian,10,,hrdinský kuplet,0.5069,hrdinský kuplet,0.4533
+Hungarian,11,,rondel,0.6253,rondel,0.5252
+Hungarian,12,,gazel,0.5829,gazel,0.6025
+Hungarian,13,,madrigal,0.341,rondel,0.2963
+Hungarian,14,,elegické distichon,0.711,strofa venuše a adonise,0.5198
+Hungarian,15,,sapfická strofa,0.8546,sapfická strofa,0.8239
+Hungarian,16,,madrigal,0.5788,madrigal,0.4886
+Hungarian,17,,elegické distichon,0.6507,elegické distichon,0.3982
+Hungarian,18,,strofa venuše a adonise,0.7488,strofa venuše a adonise,0.7788
+Hungarian,19,,gazel,0.3028,madrigal,0.2907
+Hungarian,20,,gazel,0.9223,gazel,0.631
+Hungarian,21,,madrigal,0.4601,madrigal,0.3778
+Hungarian,22,,strofa venuše a adonise,0.8031,strofa venuše a adonise,0.8171
+Hungarian,23,,burnsova strofa,0.5414,burnsova strofa,0.4341
+Hungarian,24,,rondó,0.9127,rondó,0.8916
+Hungarian,25,,madrigal,0.4196,madrigal,0.3992
+Hungarian,26,,madrigal,0.3533,madrigal,0.3689
+Hungarian,27,,rondel,0.5226,rondel,0.5097
+Hungarian,28,,madrigal,0.9552,madrigal,0.9269
+Hungarian,29,,madrigal,0.4358,madrigal,0.3858
+Hungarian,30,,madrigal,0.5142,madrigal,0.4677
+Spanish,1,sonnet,sonet,0.9934,sonet,0.9587
+Spanish,2,sonnet,sonet,0.9891,sonet,0.9578
+Spanish,3,sonnet,sonet,0.9957,sonet,0.9777
+Spanish,4,sonnet,sonet,0.9957,sonet,0.9777
+Spanish,5,sonnet,sonet,0.9886,sonet,0.9577
+Spanish,6,sonnet,sonet,0.9932,sonet,0.9587
+Spanish,7,sonnet,sonet,0.9917,sonet,0.9544
+Spanish,8,sonnet,sonet,0.9965,sonet,0.9799
+Spanish,9,sonnet,sonet,0.9812,sonet,0.9511
+Spanish,10,sonnet,sonet,0.9957,sonet,0.9777
+Spanish,11,sonnet,sonet,0.989,sonet,0.9577
+Spanish,12,sonnet,sonet,0.9886,sonet,0.9577
+Spanish,13,sonnet,sonet,0.9929,sonet,0.9777
+Spanish,14,sonnet,sonet,0.9965,sonet,0.9799
+Spanish,15,sonnet,sonet,0.9929,sonet,0.9777
+Spanish,16,sonnet,sonet,0.9886,sonet,0.9577
+Spanish,17,sonnet,sonet,0.9929,sonet,0.9777
+Spanish,18,sonnet,sonet,0.9886,sonet,0.9577
+Spanish,19,sonnet,sonet,0.9929,sonet,0.9777
+Spanish,20,sonnet,sonet,0.9833,sonet,0.9634
+Spanish,21,sonnet,sonet,0.9929,sonet,0.9777
+Spanish,22,sonnet,sonet,0.9929,sonet,0.9777
+Spanish,23,sonnet,sonet,0.9886,sonet,0.9577
+Spanish,24,sonnet,sonet,0.9934,sonet,0.9587
+Spanish,25,sonnet,sonet,0.9891,sonet,0.9578
+Spanish,26,sonnet,sonet,0.9929,sonet,0.9777
+Spanish,27,sonnet,sonet,0.9965,sonet,0.9799
+Spanish,28,sonnet,sonet,0.9934,sonet,0.9587
+Spanish,29,sonnet,sonet,0.989,sonet,0.9577
+Spanish,30,sonnet,sonet,0.989,sonet,0.9577

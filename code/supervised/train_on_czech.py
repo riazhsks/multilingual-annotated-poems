@@ -5,17 +5,18 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score, classification_report, accuracy_score
-from common_supervised import load_jsonl_processed, prepare_feature_subsets, save_best_model_and_stats
+from common_supervised import load_jsonl_processed, prepare_feature_subsets, save_best_model_and_stats, add_structural_summary_features
 
 
 def load_data(data_file):
-    print("Loading data")
     df = load_jsonl_processed(data_file, exclusion_file=None)
     df = df.dropna(subset=["form"])
-    df = df.reset_index(drop=True)
+    main_df = df.reset_index(drop=True)
     labels = df["form"]
-    t_df, n_df, c_df, labels = prepare_feature_subsets(df)
+    t_df, n_df, c_df, labels = prepare_feature_subsets(main_df)
+    n_df = add_structural_summary_features(n_df, c_df)
     return t_df, n_df, c_df, labels
+
 
 def run_ablation_experiments(t_df, n_df, c_df, labels, train_idx, test_idx, downsample=False):
     """Trains and evaluates models across ablation experiments."""

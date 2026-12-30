@@ -7,37 +7,7 @@ from sklearn.svm import LinearSVC
 from sklearn.metrics import accuracy_score, f1_score, classification_report
 from scipy.sparse import hstack, csr_matrix
 
-from common_supervised import load_jsonl_processed, prepare_feature_subsets, save_best_model_and_stats
-
-
-def add_structural_summary_features(n_df, c_df):
-    """Derives dense structural ratios from stanza_scheme and rhyme_scheme so variable-length poems share signal."""
-    n_df = n_df.copy()
-
-    if "stanza_scheme" in c_df.columns:
-        stanza_lists = (
-            c_df["stanza_scheme"]
-            .fillna("")
-            .astype(str)
-            .apply(lambda s: [int(x) for x in s.split() if x.isdigit()])
-        )
-        n_df["num_stanzas"] = stanza_lists.apply(len)
-        n_df["mean_stanza_len"] = stanza_lists.apply(lambda x: float(np.mean(x)) if x else 0.0)
-        n_df["std_stanza_len"] = stanza_lists.apply(lambda x: float(np.std(x)) if x else 0.0)
-
-    if "rhyme_scheme" in c_df.columns:
-        rhyme_lists = (
-            c_df["rhyme_scheme"]
-            .fillna("")
-            .astype(str)
-            .apply(lambda s: s.split())
-        )
-        n_df["unique_rhymes"] = rhyme_lists.apply(lambda x: len(set(x)))
-        n_df["rhyme_ratio"] = rhyme_lists.apply(lambda x: len(set(x)) / len(x) if x else 1.0)
-        n_df["is_unrhymed"] = rhyme_lists.apply(lambda x: 1.0 if x and len(set(x)) == len(x) else 0.0)
-
-    return n_df
-
+from common_supervised import load_jsonl_processed, prepare_feature_subsets, save_best_model_and_stats, add_structural_summary_features
 
 def load_data(data_file):
     df = load_jsonl_processed(data_file, exclusion_file=None)

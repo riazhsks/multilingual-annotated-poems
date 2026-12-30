@@ -3,288 +3,420 @@ FULL_MODEL,alkajská strofa,1.0,1.0,1.0,2.0
 FULL_MODEL,arte mayor,0.0,0.0,0.0,1.0
 FULL_MODEL,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 FULL_MODEL,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-FULL_MODEL,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-FULL_MODEL,gazel,0.95,0.9047619047619048,0.926829268292683,21.0
-FULL_MODEL,hrdinský kuplet,0.8478260869565217,0.9285714285714286,0.8863636363636364,42.0
+FULL_MODEL,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+FULL_MODEL,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+FULL_MODEL,hrdinský kuplet,1.0,1.0,1.0,42.0
 FULL_MODEL,kasída,1.0,1.0,1.0,1.0
 FULL_MODEL,limerik,1.0,1.0,1.0,5.0
-FULL_MODEL,madrigal,0.9752066115702479,1.0,0.9874476987447699,118.0
+FULL_MODEL,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 FULL_MODEL,ritornel,1.0,1.0,1.0,133.0
-FULL_MODEL,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-FULL_MODEL,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
-FULL_MODEL,sapfická strofa,1.0,1.0,1.0,18.0
+FULL_MODEL,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+FULL_MODEL,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+FULL_MODEL,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
 FULL_MODEL,sestina,1.0,1.0,1.0,8.0
 FULL_MODEL,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 FULL_MODEL,sonet,1.0,1.0,1.0,1118.0
 FULL_MODEL,sonet anglický,0.0,0.0,0.0,7.0
-FULL_MODEL,spenserova strofa,0.5,0.5,0.5,2.0
-FULL_MODEL,stance,0.9767441860465116,0.9767441860465116,0.9767441860465116,43.0
+FULL_MODEL,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+FULL_MODEL,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
 FULL_MODEL,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-FULL_MODEL,tercína,1.0,1.0,1.0,11.0
+FULL_MODEL,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
 ABLATE_normalized_text,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_normalized_text,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_normalized_text,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_normalized_text,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_normalized_text,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-ABLATE_normalized_text,gazel,0.9047619047619048,0.9047619047619048,0.9047619047619048,21.0
-ABLATE_normalized_text,hrdinský kuplet,0.8478260869565217,0.9285714285714286,0.8863636363636364,42.0
+ABLATE_normalized_text,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_normalized_text,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_normalized_text,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_normalized_text,kasída,1.0,1.0,1.0,1.0
 ABLATE_normalized_text,limerik,1.0,1.0,1.0,5.0
-ABLATE_normalized_text,madrigal,0.975,0.9915254237288136,0.9831932773109243,118.0
+ABLATE_normalized_text,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 ABLATE_normalized_text,ritornel,1.0,1.0,1.0,133.0
-ABLATE_normalized_text,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-ABLATE_normalized_text,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
-ABLATE_normalized_text,sapfická strofa,1.0,1.0,1.0,18.0
+ABLATE_normalized_text,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_normalized_text,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+ABLATE_normalized_text,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
 ABLATE_normalized_text,sestina,1.0,1.0,1.0,8.0
 ABLATE_normalized_text,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 ABLATE_normalized_text,sonet,1.0,1.0,1.0,1118.0
 ABLATE_normalized_text,sonet anglický,0.0,0.0,0.0,7.0
-ABLATE_normalized_text,spenserova strofa,0.5,0.5,0.5,2.0
-ABLATE_normalized_text,stance,0.9767441860465116,0.9767441860465116,0.9767441860465116,43.0
+ABLATE_normalized_text,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_normalized_text,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
 ABLATE_normalized_text,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_normalized_text,tercína,1.0,1.0,1.0,11.0
+ABLATE_normalized_text,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
 ABLATE_normalized_title,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_normalized_title,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_normalized_title,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_normalized_title,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_normalized_title,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-ABLATE_normalized_title,gazel,0.95,0.9047619047619048,0.926829268292683,21.0
-ABLATE_normalized_title,hrdinský kuplet,0.8444444444444444,0.9047619047619048,0.8735632183908046,42.0
+ABLATE_normalized_title,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_normalized_title,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_normalized_title,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_normalized_title,kasída,1.0,1.0,1.0,1.0
 ABLATE_normalized_title,limerik,1.0,1.0,1.0,5.0
-ABLATE_normalized_title,madrigal,0.9752066115702479,1.0,0.9874476987447699,118.0
+ABLATE_normalized_title,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 ABLATE_normalized_title,ritornel,1.0,1.0,1.0,133.0
-ABLATE_normalized_title,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-ABLATE_normalized_title,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
-ABLATE_normalized_title,sapfická strofa,1.0,1.0,1.0,18.0
+ABLATE_normalized_title,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_normalized_title,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+ABLATE_normalized_title,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
 ABLATE_normalized_title,sestina,1.0,1.0,1.0,8.0
 ABLATE_normalized_title,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 ABLATE_normalized_title,sonet,1.0,1.0,1.0,1118.0
 ABLATE_normalized_title,sonet anglický,0.0,0.0,0.0,7.0
-ABLATE_normalized_title,spenserova strofa,0.5,0.5,0.5,2.0
-ABLATE_normalized_title,stance,0.9772727272727273,1.0,0.9885057471264368,43.0
+ABLATE_normalized_title,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_normalized_title,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
 ABLATE_normalized_title,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_normalized_title,tercína,1.0,1.0,1.0,11.0
+ABLATE_normalized_title,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
 ABLATE_normalized_collection,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_normalized_collection,arte mayor,0.0,0.0,0.0,1.0
-ABLATE_normalized_collection,asklepiadská strofa 4,0.5,1.0,0.6666666666666666,1.0
+ABLATE_normalized_collection,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_normalized_collection,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_normalized_collection,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-ABLATE_normalized_collection,gazel,0.9,0.8571428571428571,0.8780487804878049,21.0
-ABLATE_normalized_collection,hrdinský kuplet,0.8297872340425532,0.9285714285714286,0.8764044943820225,42.0
+ABLATE_normalized_collection,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_normalized_collection,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_normalized_collection,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_normalized_collection,kasída,1.0,1.0,1.0,1.0
 ABLATE_normalized_collection,limerik,1.0,1.0,1.0,5.0
-ABLATE_normalized_collection,madrigal,0.9831932773109243,0.9915254237288136,0.9873417721518988,118.0
+ABLATE_normalized_collection,madrigal,1.0,1.0,1.0,118.0
 ABLATE_normalized_collection,ritornel,1.0,1.0,1.0,133.0
-ABLATE_normalized_collection,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-ABLATE_normalized_collection,rondó,1.0,0.7647058823529411,0.8666666666666667,17.0
+ABLATE_normalized_collection,rondel,1.0,1.0,1.0,11.0
+ABLATE_normalized_collection,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
 ABLATE_normalized_collection,sapfická strofa,0.9473684210526315,1.0,0.972972972972973,18.0
 ABLATE_normalized_collection,sestina,1.0,1.0,1.0,8.0
 ABLATE_normalized_collection,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 ABLATE_normalized_collection,sonet,1.0,1.0,1.0,1118.0
 ABLATE_normalized_collection,sonet anglický,0.0,0.0,0.0,7.0
 ABLATE_normalized_collection,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_normalized_collection,stance,0.9347826086956522,1.0,0.9662921348314607,43.0
-ABLATE_normalized_collection,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_normalized_collection,tercína,1.0,1.0,1.0,11.0
+ABLATE_normalized_collection,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
+ABLATE_normalized_collection,strofa venuše a adonise,0.9863945578231292,1.0,0.9931506849315068,145.0
+ABLATE_normalized_collection,tercína,0.7857142857142857,1.0,0.88,11.0
 ABLATE_author,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_author,arte mayor,0.0,0.0,0.0,1.0
-ABLATE_author,asklepiadská strofa 4,0.5,1.0,0.6666666666666666,1.0
+ABLATE_author,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_author,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_author,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-ABLATE_author,gazel,0.9473684210526315,0.8571428571428571,0.9,21.0
-ABLATE_author,hrdinský kuplet,0.8478260869565217,0.9285714285714286,0.8863636363636364,42.0
+ABLATE_author,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_author,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_author,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_author,kasída,1.0,1.0,1.0,1.0
 ABLATE_author,limerik,1.0,1.0,1.0,5.0
-ABLATE_author,madrigal,0.9752066115702479,1.0,0.9874476987447699,118.0
+ABLATE_author,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 ABLATE_author,ritornel,1.0,1.0,1.0,133.0
-ABLATE_author,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-ABLATE_author,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
-ABLATE_author,sapfická strofa,1.0,1.0,1.0,18.0
+ABLATE_author,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_author,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+ABLATE_author,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
 ABLATE_author,sestina,1.0,1.0,1.0,8.0
 ABLATE_author,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 ABLATE_author,sonet,1.0,1.0,1.0,1118.0
 ABLATE_author,sonet anglický,0.0,0.0,0.0,7.0
 ABLATE_author,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_author,stance,0.9767441860465116,0.9767441860465116,0.9767441860465116,43.0
-ABLATE_author,strofa venuše a adonise,0.9731543624161074,1.0,0.9863945578231292,145.0
-ABLATE_author,tercína,1.0,1.0,1.0,11.0
+ABLATE_author,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
+ABLATE_author,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
+ABLATE_author,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
 ABLATE_line_count,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_line_count,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_line_count,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_line_count,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_line_count,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-ABLATE_line_count,gazel,0.95,0.9047619047619048,0.926829268292683,21.0
-ABLATE_line_count,hrdinský kuplet,0.8478260869565217,0.9285714285714286,0.8863636363636364,42.0
+ABLATE_line_count,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_line_count,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_line_count,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_line_count,kasída,1.0,1.0,1.0,1.0
 ABLATE_line_count,limerik,1.0,1.0,1.0,5.0
-ABLATE_line_count,madrigal,0.9752066115702479,1.0,0.9874476987447699,118.0
+ABLATE_line_count,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 ABLATE_line_count,ritornel,1.0,1.0,1.0,133.0
-ABLATE_line_count,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-ABLATE_line_count,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
-ABLATE_line_count,sapfická strofa,1.0,1.0,1.0,18.0
+ABLATE_line_count,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_line_count,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+ABLATE_line_count,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
 ABLATE_line_count,sestina,1.0,1.0,1.0,8.0
 ABLATE_line_count,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 ABLATE_line_count,sonet,1.0,1.0,1.0,1118.0
 ABLATE_line_count,sonet anglický,0.0,0.0,0.0,7.0
-ABLATE_line_count,spenserova strofa,0.5,0.5,0.5,2.0
-ABLATE_line_count,stance,0.9767441860465116,0.9767441860465116,0.9767441860465116,43.0
+ABLATE_line_count,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_line_count,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
 ABLATE_line_count,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_line_count,tercína,1.0,1.0,1.0,11.0
+ABLATE_line_count,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
 ABLATE_total_syllables,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_total_syllables,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_total_syllables,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_total_syllables,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_total_syllables,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-ABLATE_total_syllables,gazel,0.95,0.9047619047619048,0.926829268292683,21.0
-ABLATE_total_syllables,hrdinský kuplet,0.8478260869565217,0.9285714285714286,0.8863636363636364,42.0
+ABLATE_total_syllables,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_total_syllables,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_total_syllables,hrdinský kuplet,0.9767441860465116,1.0,0.9882352941176471,42.0
 ABLATE_total_syllables,kasída,1.0,1.0,1.0,1.0
 ABLATE_total_syllables,limerik,1.0,1.0,1.0,5.0
-ABLATE_total_syllables,madrigal,0.9752066115702479,1.0,0.9874476987447699,118.0
+ABLATE_total_syllables,madrigal,0.9915254237288136,0.9915254237288136,0.9915254237288136,118.0
 ABLATE_total_syllables,ritornel,1.0,1.0,1.0,133.0
-ABLATE_total_syllables,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-ABLATE_total_syllables,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
-ABLATE_total_syllables,sapfická strofa,1.0,1.0,1.0,18.0
+ABLATE_total_syllables,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_total_syllables,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+ABLATE_total_syllables,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
 ABLATE_total_syllables,sestina,1.0,1.0,1.0,8.0
 ABLATE_total_syllables,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 ABLATE_total_syllables,sonet,1.0,1.0,1.0,1118.0
 ABLATE_total_syllables,sonet anglický,0.0,0.0,0.0,7.0
-ABLATE_total_syllables,spenserova strofa,0.5,0.5,0.5,2.0
-ABLATE_total_syllables,stance,0.9767441860465116,0.9767441860465116,0.9767441860465116,43.0
+ABLATE_total_syllables,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_total_syllables,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
 ABLATE_total_syllables,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_total_syllables,tercína,1.0,1.0,1.0,11.0
+ABLATE_total_syllables,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
 ABLATE_average_syllable_count,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_average_syllable_count,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_average_syllable_count,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_average_syllable_count,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_average_syllable_count,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-ABLATE_average_syllable_count,gazel,1.0,0.9523809523809523,0.975609756097561,21.0
-ABLATE_average_syllable_count,hrdinský kuplet,0.8478260869565217,0.9285714285714286,0.8863636363636364,42.0
+ABLATE_average_syllable_count,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_average_syllable_count,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_average_syllable_count,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_average_syllable_count,kasída,1.0,1.0,1.0,1.0
 ABLATE_average_syllable_count,limerik,1.0,1.0,1.0,5.0
-ABLATE_average_syllable_count,madrigal,0.9752066115702479,1.0,0.9874476987447699,118.0
+ABLATE_average_syllable_count,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 ABLATE_average_syllable_count,ritornel,1.0,1.0,1.0,133.0
-ABLATE_average_syllable_count,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-ABLATE_average_syllable_count,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
-ABLATE_average_syllable_count,sapfická strofa,1.0,1.0,1.0,18.0
+ABLATE_average_syllable_count,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_average_syllable_count,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+ABLATE_average_syllable_count,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
 ABLATE_average_syllable_count,sestina,1.0,1.0,1.0,8.0
 ABLATE_average_syllable_count,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 ABLATE_average_syllable_count,sonet,1.0,1.0,1.0,1118.0
 ABLATE_average_syllable_count,sonet anglický,0.0,0.0,0.0,7.0
 ABLATE_average_syllable_count,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_average_syllable_count,stance,0.9545454545454546,0.9767441860465116,0.9655172413793104,43.0
+ABLATE_average_syllable_count,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
 ABLATE_average_syllable_count,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_average_syllable_count,tercína,1.0,1.0,1.0,11.0
-ABLATE_stanza_scheme,alkajská strofa,0.4,1.0,0.5714285714285714,2.0
+ABLATE_average_syllable_count,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
+ABLATE_num_stanzas,alkajská strofa,1.0,1.0,1.0,2.0
+ABLATE_num_stanzas,arte mayor,0.0,0.0,0.0,1.0
+ABLATE_num_stanzas,asklepiadská strofa 4,1.0,1.0,1.0,1.0
+ABLATE_num_stanzas,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_num_stanzas,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_num_stanzas,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_num_stanzas,hrdinský kuplet,1.0,1.0,1.0,42.0
+ABLATE_num_stanzas,kasída,1.0,1.0,1.0,1.0
+ABLATE_num_stanzas,limerik,1.0,1.0,1.0,5.0
+ABLATE_num_stanzas,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
+ABLATE_num_stanzas,ritornel,1.0,1.0,1.0,133.0
+ABLATE_num_stanzas,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_num_stanzas,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+ABLATE_num_stanzas,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
+ABLATE_num_stanzas,sestina,1.0,1.0,1.0,8.0
+ABLATE_num_stanzas,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
+ABLATE_num_stanzas,sonet,1.0,1.0,1.0,1118.0
+ABLATE_num_stanzas,sonet anglický,0.0,0.0,0.0,7.0
+ABLATE_num_stanzas,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_num_stanzas,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
+ABLATE_num_stanzas,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
+ABLATE_num_stanzas,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
+ABLATE_mean_stanza_len,alkajská strofa,1.0,1.0,1.0,2.0
+ABLATE_mean_stanza_len,arte mayor,0.0,0.0,0.0,1.0
+ABLATE_mean_stanza_len,asklepiadská strofa 4,1.0,1.0,1.0,1.0
+ABLATE_mean_stanza_len,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_mean_stanza_len,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
+ABLATE_mean_stanza_len,gazel,0.9523809523809523,0.9523809523809523,0.9523809523809523,21.0
+ABLATE_mean_stanza_len,hrdinský kuplet,1.0,1.0,1.0,42.0
+ABLATE_mean_stanza_len,kasída,1.0,1.0,1.0,1.0
+ABLATE_mean_stanza_len,limerik,1.0,1.0,1.0,5.0
+ABLATE_mean_stanza_len,madrigal,0.9752066115702479,1.0,0.9874476987447699,118.0
+ABLATE_mean_stanza_len,ritornel,1.0,1.0,1.0,133.0
+ABLATE_mean_stanza_len,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_mean_stanza_len,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+ABLATE_mean_stanza_len,sapfická strofa,0.8947368421052632,0.9444444444444444,0.918918918918919,18.0
+ABLATE_mean_stanza_len,sestina,1.0,1.0,1.0,8.0
+ABLATE_mean_stanza_len,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
+ABLATE_mean_stanza_len,sonet,1.0,1.0,1.0,1118.0
+ABLATE_mean_stanza_len,sonet anglický,0.0,0.0,0.0,7.0
+ABLATE_mean_stanza_len,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_mean_stanza_len,stance,0.9545454545454546,0.9767441860465116,0.9655172413793104,43.0
+ABLATE_mean_stanza_len,strofa venuše a adonise,0.9863945578231292,1.0,0.9931506849315068,145.0
+ABLATE_mean_stanza_len,tercína,0.7857142857142857,1.0,0.88,11.0
+ABLATE_std_stanza_len,alkajská strofa,1.0,1.0,1.0,2.0
+ABLATE_std_stanza_len,arte mayor,0.0,0.0,0.0,1.0
+ABLATE_std_stanza_len,asklepiadská strofa 4,1.0,1.0,1.0,1.0
+ABLATE_std_stanza_len,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_std_stanza_len,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
+ABLATE_std_stanza_len,gazel,0.9523809523809523,0.9523809523809523,0.9523809523809523,21.0
+ABLATE_std_stanza_len,hrdinský kuplet,1.0,0.9761904761904762,0.9879518072289156,42.0
+ABLATE_std_stanza_len,kasída,1.0,1.0,1.0,1.0
+ABLATE_std_stanza_len,limerik,1.0,1.0,1.0,5.0
+ABLATE_std_stanza_len,madrigal,0.9752066115702479,1.0,0.9874476987447699,118.0
+ABLATE_std_stanza_len,ritornel,1.0,1.0,1.0,133.0
+ABLATE_std_stanza_len,rondel,0.8333333333333334,0.9090909090909091,0.8695652173913043,11.0
+ABLATE_std_stanza_len,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
+ABLATE_std_stanza_len,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
+ABLATE_std_stanza_len,sestina,1.0,1.0,1.0,8.0
+ABLATE_std_stanza_len,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
+ABLATE_std_stanza_len,sonet,1.0,1.0,1.0,1118.0
+ABLATE_std_stanza_len,sonet anglický,0.0,0.0,0.0,7.0
+ABLATE_std_stanza_len,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_std_stanza_len,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
+ABLATE_std_stanza_len,strofa venuše a adonise,0.9863945578231292,1.0,0.9931506849315068,145.0
+ABLATE_std_stanza_len,tercína,0.7857142857142857,1.0,0.88,11.0
+ABLATE_unique_rhymes,alkajská strofa,1.0,1.0,1.0,2.0
+ABLATE_unique_rhymes,arte mayor,0.0,0.0,0.0,1.0
+ABLATE_unique_rhymes,asklepiadská strofa 4,1.0,1.0,1.0,1.0
+ABLATE_unique_rhymes,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_unique_rhymes,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_unique_rhymes,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_unique_rhymes,hrdinský kuplet,1.0,1.0,1.0,42.0
+ABLATE_unique_rhymes,kasída,1.0,1.0,1.0,1.0
+ABLATE_unique_rhymes,limerik,1.0,1.0,1.0,5.0
+ABLATE_unique_rhymes,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
+ABLATE_unique_rhymes,ritornel,1.0,1.0,1.0,133.0
+ABLATE_unique_rhymes,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_unique_rhymes,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
+ABLATE_unique_rhymes,sapfická strofa,0.9473684210526315,1.0,0.972972972972973,18.0
+ABLATE_unique_rhymes,sestina,1.0,1.0,1.0,8.0
+ABLATE_unique_rhymes,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
+ABLATE_unique_rhymes,sonet,1.0,1.0,1.0,1118.0
+ABLATE_unique_rhymes,sonet anglický,0.0,0.0,0.0,7.0
+ABLATE_unique_rhymes,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_unique_rhymes,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
+ABLATE_unique_rhymes,strofa venuše a adonise,0.9863945578231292,1.0,0.9931506849315068,145.0
+ABLATE_unique_rhymes,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
+ABLATE_rhyme_ratio,alkajská strofa,1.0,1.0,1.0,2.0
+ABLATE_rhyme_ratio,arte mayor,0.0,0.0,0.0,1.0
+ABLATE_rhyme_ratio,asklepiadská strofa 4,1.0,1.0,1.0,1.0
+ABLATE_rhyme_ratio,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_rhyme_ratio,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
+ABLATE_rhyme_ratio,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_rhyme_ratio,hrdinský kuplet,1.0,1.0,1.0,42.0
+ABLATE_rhyme_ratio,kasída,1.0,1.0,1.0,1.0
+ABLATE_rhyme_ratio,limerik,1.0,1.0,1.0,5.0
+ABLATE_rhyme_ratio,madrigal,1.0,1.0,1.0,118.0
+ABLATE_rhyme_ratio,ritornel,1.0,1.0,1.0,133.0
+ABLATE_rhyme_ratio,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
+ABLATE_rhyme_ratio,rondó,0.9333333333333333,0.8235294117647058,0.875,17.0
+ABLATE_rhyme_ratio,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
+ABLATE_rhyme_ratio,sestina,1.0,1.0,1.0,8.0
+ABLATE_rhyme_ratio,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
+ABLATE_rhyme_ratio,sonet,1.0,1.0,1.0,1118.0
+ABLATE_rhyme_ratio,sonet anglický,0.0,0.0,0.0,7.0
+ABLATE_rhyme_ratio,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_rhyme_ratio,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
+ABLATE_rhyme_ratio,strofa venuše a adonise,0.9731543624161074,1.0,0.9863945578231292,145.0
+ABLATE_rhyme_ratio,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
+ABLATE_is_unrhymed,alkajská strofa,1.0,1.0,1.0,2.0
+ABLATE_is_unrhymed,arte mayor,0.0,0.0,0.0,1.0
+ABLATE_is_unrhymed,asklepiadská strofa 4,1.0,1.0,1.0,1.0
+ABLATE_is_unrhymed,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_is_unrhymed,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_is_unrhymed,gazel,0.9523809523809523,0.9523809523809523,0.9523809523809523,21.0
+ABLATE_is_unrhymed,hrdinský kuplet,1.0,1.0,1.0,42.0
+ABLATE_is_unrhymed,kasída,1.0,1.0,1.0,1.0
+ABLATE_is_unrhymed,limerik,1.0,1.0,1.0,5.0
+ABLATE_is_unrhymed,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
+ABLATE_is_unrhymed,ritornel,1.0,1.0,1.0,133.0
+ABLATE_is_unrhymed,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_is_unrhymed,rondó,0.8333333333333334,0.8823529411764706,0.8571428571428571,17.0
+ABLATE_is_unrhymed,sapfická strofa,0.9473684210526315,1.0,0.972972972972973,18.0
+ABLATE_is_unrhymed,sestina,1.0,1.0,1.0,8.0
+ABLATE_is_unrhymed,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
+ABLATE_is_unrhymed,sonet,1.0,1.0,1.0,1118.0
+ABLATE_is_unrhymed,sonet anglický,0.0,0.0,0.0,7.0
+ABLATE_is_unrhymed,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_is_unrhymed,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
+ABLATE_is_unrhymed,strofa venuše a adonise,0.9863945578231292,1.0,0.9931506849315068,145.0
+ABLATE_is_unrhymed,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
+ABLATE_stanza_scheme,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_stanza_scheme,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_stanza_scheme,asklepiadská strofa 4,1.0,1.0,1.0,1.0
-ABLATE_stanza_scheme,chaucerova strofa,0.5,0.5,0.5,2.0
-ABLATE_stanza_scheme,elegické distichon,0.6176470588235294,1.0,0.7636363636363637,21.0
-ABLATE_stanza_scheme,gazel,0.7916666666666666,0.9047619047619048,0.8444444444444444,21.0
-ABLATE_stanza_scheme,hrdinský kuplet,0.5737704918032787,0.8333333333333334,0.6796116504854369,42.0
+ABLATE_stanza_scheme,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_stanza_scheme,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_stanza_scheme,gazel,0.8695652173913043,0.9523809523809523,0.9090909090909091,21.0
+ABLATE_stanza_scheme,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_stanza_scheme,kasída,1.0,1.0,1.0,1.0
 ABLATE_stanza_scheme,limerik,1.0,1.0,1.0,5.0
-ABLATE_stanza_scheme,madrigal,0.5595854922279793,0.9152542372881356,0.6945337620578779,118.0
+ABLATE_stanza_scheme,madrigal,0.9915254237288136,0.9915254237288136,0.9915254237288136,118.0
 ABLATE_stanza_scheme,ritornel,1.0,1.0,1.0,133.0
-ABLATE_stanza_scheme,rondel,0.5625,0.8181818181818182,0.6666666666666666,11.0
-ABLATE_stanza_scheme,rondó,0.8571428571428571,0.7058823529411765,0.7741935483870968,17.0
-ABLATE_stanza_scheme,sapfická strofa,0.75,1.0,0.8571428571428571,18.0
+ABLATE_stanza_scheme,rondel,0.7142857142857143,0.9090909090909091,0.8,11.0
+ABLATE_stanza_scheme,rondó,0.5833333333333334,0.8235294117647058,0.6829268292682927,17.0
+ABLATE_stanza_scheme,sapfická strofa,1.0,0.9444444444444444,0.9714285714285714,18.0
 ABLATE_stanza_scheme,sestina,1.0,1.0,1.0,8.0
 ABLATE_stanza_scheme,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
-ABLATE_stanza_scheme,sonet,0.99000999000999,0.8864042933810375,0.9353468617272298,1118.0
+ABLATE_stanza_scheme,sonet,0.9936993699369937,0.9874776386404294,0.990578734858681,1118.0
 ABLATE_stanza_scheme,sonet anglický,0.0,0.0,0.0,7.0
-ABLATE_stanza_scheme,spenserova strofa,0.3333333333333333,0.5,0.4,2.0
-ABLATE_stanza_scheme,stance,1.0,0.9767441860465116,0.9882352941176471,43.0
-ABLATE_stanza_scheme,strofa venuše a adonise,0.8993288590604027,0.9241379310344827,0.9115646258503401,145.0
+ABLATE_stanza_scheme,spenserova strofa,0.5,0.5,0.5,2.0
+ABLATE_stanza_scheme,stance,0.9333333333333333,0.9767441860465116,0.9545454545454546,43.0
+ABLATE_stanza_scheme,strofa venuše a adonise,0.9727891156462585,0.9862068965517241,0.9794520547945206,145.0
 ABLATE_stanza_scheme,tercína,0.9166666666666666,1.0,0.9565217391304348,11.0
 ABLATE_rhyme_scheme_per_stanza,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_rhyme_scheme_per_stanza,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_rhyme_scheme_per_stanza,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_rhyme_scheme_per_stanza,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
 ABLATE_rhyme_scheme_per_stanza,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-ABLATE_rhyme_scheme_per_stanza,gazel,0.95,0.9047619047619048,0.926829268292683,21.0
-ABLATE_rhyme_scheme_per_stanza,hrdinský kuplet,0.8478260869565217,0.9285714285714286,0.8863636363636364,42.0
+ABLATE_rhyme_scheme_per_stanza,gazel,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_rhyme_scheme_per_stanza,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_rhyme_scheme_per_stanza,kasída,1.0,1.0,1.0,1.0
 ABLATE_rhyme_scheme_per_stanza,limerik,1.0,1.0,1.0,5.0
-ABLATE_rhyme_scheme_per_stanza,madrigal,0.9833333333333333,1.0,0.9915966386554622,118.0
+ABLATE_rhyme_scheme_per_stanza,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 ABLATE_rhyme_scheme_per_stanza,ritornel,1.0,1.0,1.0,133.0
-ABLATE_rhyme_scheme_per_stanza,rondel,0.8333333333333334,0.9090909090909091,0.8695652173913043,11.0
-ABLATE_rhyme_scheme_per_stanza,rondó,0.9333333333333333,0.8235294117647058,0.875,17.0
+ABLATE_rhyme_scheme_per_stanza,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_rhyme_scheme_per_stanza,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
 ABLATE_rhyme_scheme_per_stanza,sapfická strofa,0.9473684210526315,1.0,0.972972972972973,18.0
 ABLATE_rhyme_scheme_per_stanza,sestina,1.0,1.0,1.0,8.0
-ABLATE_rhyme_scheme_per_stanza,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
+ABLATE_rhyme_scheme_per_stanza,siciliána,0.9629629629629629,0.9629629629629629,0.9629629629629629,27.0
 ABLATE_rhyme_scheme_per_stanza,sonet,1.0,1.0,1.0,1118.0
 ABLATE_rhyme_scheme_per_stanza,sonet anglický,0.0,0.0,0.0,7.0
-ABLATE_rhyme_scheme_per_stanza,spenserova strofa,0.5,0.5,0.5,2.0
-ABLATE_rhyme_scheme_per_stanza,stance,0.9767441860465116,0.9767441860465116,0.9767441860465116,43.0
-ABLATE_rhyme_scheme_per_stanza,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_rhyme_scheme_per_stanza,tercína,1.0,1.0,1.0,11.0
+ABLATE_rhyme_scheme_per_stanza,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_rhyme_scheme_per_stanza,stance,0.9333333333333333,0.9767441860465116,0.9545454545454546,43.0
+ABLATE_rhyme_scheme_per_stanza,strofa venuše a adonise,0.9931506849315068,1.0,0.9965635738831615,145.0
+ABLATE_rhyme_scheme_per_stanza,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
 ABLATE_rhyme_scheme,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_rhyme_scheme,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_rhyme_scheme,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_rhyme_scheme,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_rhyme_scheme,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-ABLATE_rhyme_scheme,gazel,0.95,0.9047619047619048,0.926829268292683,21.0
-ABLATE_rhyme_scheme,hrdinský kuplet,0.8297872340425532,0.9285714285714286,0.8764044943820225,42.0
+ABLATE_rhyme_scheme,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_rhyme_scheme,gazel,0.9523809523809523,0.9523809523809523,0.9523809523809523,21.0
+ABLATE_rhyme_scheme,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_rhyme_scheme,kasída,1.0,1.0,1.0,1.0
 ABLATE_rhyme_scheme,limerik,1.0,1.0,1.0,5.0
-ABLATE_rhyme_scheme,madrigal,0.9752066115702479,1.0,0.9874476987447699,118.0
+ABLATE_rhyme_scheme,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 ABLATE_rhyme_scheme,ritornel,1.0,1.0,1.0,133.0
-ABLATE_rhyme_scheme,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-ABLATE_rhyme_scheme,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
-ABLATE_rhyme_scheme,sapfická strofa,1.0,1.0,1.0,18.0
+ABLATE_rhyme_scheme,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_rhyme_scheme,rondó,0.8333333333333334,0.8823529411764706,0.8571428571428571,17.0
+ABLATE_rhyme_scheme,sapfická strofa,0.9473684210526315,1.0,0.972972972972973,18.0
 ABLATE_rhyme_scheme,sestina,1.0,1.0,1.0,8.0
-ABLATE_rhyme_scheme,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
+ABLATE_rhyme_scheme,siciliána,0.9629629629629629,0.9629629629629629,0.9629629629629629,27.0
 ABLATE_rhyme_scheme,sonet,1.0,1.0,1.0,1118.0
 ABLATE_rhyme_scheme,sonet anglický,0.0,0.0,0.0,7.0
-ABLATE_rhyme_scheme,spenserova strofa,0.5,0.5,0.5,2.0
-ABLATE_rhyme_scheme,stance,0.9767441860465116,0.9767441860465116,0.9767441860465116,43.0
-ABLATE_rhyme_scheme,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_rhyme_scheme,tercína,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_rhyme_scheme,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_rhyme_scheme,stance,0.9333333333333333,0.9767441860465116,0.9545454545454546,43.0
+ABLATE_rhyme_scheme,strofa venuše a adonise,0.9931506849315068,1.0,0.9965635738831615,145.0
+ABLATE_rhyme_scheme,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
 ABLATE_metrical_foot,alkajská strofa,1.0,1.0,1.0,2.0
 ABLATE_metrical_foot,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_metrical_foot,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 ABLATE_metrical_foot,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_metrical_foot,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
+ABLATE_metrical_foot,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
 ABLATE_metrical_foot,gazel,0.9523809523809523,0.9523809523809523,0.9523809523809523,21.0
-ABLATE_metrical_foot,hrdinský kuplet,0.8863636363636364,0.9285714285714286,0.9069767441860465,42.0
+ABLATE_metrical_foot,hrdinský kuplet,1.0,1.0,1.0,42.0
 ABLATE_metrical_foot,kasída,1.0,1.0,1.0,1.0
 ABLATE_metrical_foot,limerik,1.0,1.0,1.0,5.0
-ABLATE_metrical_foot,madrigal,0.9590163934426229,0.9915254237288136,0.975,118.0
+ABLATE_metrical_foot,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 ABLATE_metrical_foot,ritornel,1.0,1.0,1.0,133.0
-ABLATE_metrical_foot,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
+ABLATE_metrical_foot,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
 ABLATE_metrical_foot,rondó,0.8823529411764706,0.8823529411764706,0.8823529411764706,17.0
-ABLATE_metrical_foot,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
+ABLATE_metrical_foot,sapfická strofa,0.8947368421052632,0.9444444444444444,0.918918918918919,18.0
 ABLATE_metrical_foot,sestina,1.0,1.0,1.0,8.0
 ABLATE_metrical_foot,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 ABLATE_metrical_foot,sonet,1.0,1.0,1.0,1118.0
 ABLATE_metrical_foot,sonet anglický,0.0,0.0,0.0,7.0
 ABLATE_metrical_foot,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_metrical_foot,stance,0.9767441860465116,0.9767441860465116,0.9767441860465116,43.0
-ABLATE_metrical_foot,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_metrical_foot,tercína,1.0,1.0,1.0,11.0
+ABLATE_metrical_foot,stance,0.9347826086956522,1.0,0.9662921348314607,43.0
+ABLATE_metrical_foot,strofa venuše a adonise,0.9863945578231292,1.0,0.9931506849315068,145.0
+ABLATE_metrical_foot,tercína,0.7333333333333333,1.0,0.8461538461538461,11.0
 ABLATE_metrical_foot_count,alkajská strofa,0.0,0.0,0.0,2.0
 ABLATE_metrical_foot_count,arte mayor,0.0,0.0,0.0,1.0
 ABLATE_metrical_foot_count,asklepiadská strofa 4,0.0,0.0,0.0,1.0
 ABLATE_metrical_foot_count,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
-ABLATE_metrical_foot_count,elegické distichon,0.875,1.0,0.9333333333333333,21.0
-ABLATE_metrical_foot_count,gazel,0.95,0.9047619047619048,0.926829268292683,21.0
-ABLATE_metrical_foot_count,hrdinský kuplet,0.875,0.8333333333333334,0.8536585365853658,42.0
+ABLATE_metrical_foot_count,elegické distichon,0.9545454545454546,1.0,0.9767441860465116,21.0
+ABLATE_metrical_foot_count,gazel,1.0,0.8571428571428571,0.9230769230769231,21.0
+ABLATE_metrical_foot_count,hrdinský kuplet,0.9545454545454546,1.0,0.9767441860465116,42.0
 ABLATE_metrical_foot_count,kasída,1.0,1.0,1.0,1.0
 ABLATE_metrical_foot_count,limerik,1.0,1.0,1.0,5.0
-ABLATE_metrical_foot_count,madrigal,0.9590163934426229,0.9915254237288136,0.975,118.0
+ABLATE_metrical_foot_count,madrigal,1.0,0.9915254237288136,0.9957446808510638,118.0
 ABLATE_metrical_foot_count,ritornel,1.0,1.0,1.0,133.0
-ABLATE_metrical_foot_count,rondel,0.9090909090909091,0.9090909090909091,0.9090909090909091,11.0
-ABLATE_metrical_foot_count,rondó,0.9375,0.8823529411764706,0.9090909090909091,17.0
-ABLATE_metrical_foot_count,sapfická strofa,0.9,1.0,0.9473684210526315,18.0
+ABLATE_metrical_foot_count,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
+ABLATE_metrical_foot_count,rondó,0.8888888888888888,0.9411764705882353,0.9142857142857143,17.0
+ABLATE_metrical_foot_count,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
 ABLATE_metrical_foot_count,sestina,1.0,1.0,1.0,8.0
 ABLATE_metrical_foot_count,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
 ABLATE_metrical_foot_count,sonet,1.0,1.0,1.0,1118.0
 ABLATE_metrical_foot_count,sonet anglický,0.0,0.0,0.0,7.0
-ABLATE_metrical_foot_count,spenserova strofa,0.5,0.5,0.5,2.0
-ABLATE_metrical_foot_count,stance,0.9772727272727273,1.0,0.9885057471264368,43.0
+ABLATE_metrical_foot_count,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
+ABLATE_metrical_foot_count,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
 ABLATE_metrical_foot_count,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
-ABLATE_metrical_foot_count,tercína,1.0,1.0,1.0,11.0
+ABLATE_metrical_foot_count,tercína,0.6470588235294118,1.0,0.7857142857142857,11.0
 TEXT_ONLY,alkajská strofa,0.0,0.0,0.0,2.0
 TEXT_ONLY,arte mayor,0.0,0.0,0.0,1.0
 TEXT_ONLY,asklepiadská strofa 4,0.3333333333333333,1.0,0.5,1.0
@@ -310,25 +442,25 @@ TEXT_ONLY,strofa venuše a adonise,0.3157894736842105,0.6620689655172414,0.42761
 TEXT_ONLY,tercína,0.3333333333333333,0.36363636363636365,0.34782608695652173,11.0
 WITHOUT_TEXT,alkajská strofa,1.0,1.0,1.0,2.0
 WITHOUT_TEXT,arte mayor,0.0,0.0,0.0,1.0
-WITHOUT_TEXT,asklepiadská strofa 4,0.5,1.0,0.6666666666666666,1.0
+WITHOUT_TEXT,asklepiadská strofa 4,1.0,1.0,1.0,1.0
 WITHOUT_TEXT,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
 WITHOUT_TEXT,elegické distichon,0.9130434782608695,1.0,0.9545454545454546,21.0
-WITHOUT_TEXT,gazel,0.9473684210526315,0.8571428571428571,0.9,21.0
-WITHOUT_TEXT,hrdinský kuplet,0.8837209302325582,0.9047619047619048,0.8941176470588236,42.0
+WITHOUT_TEXT,gazel,0.9130434782608695,1.0,0.9545454545454546,21.0
+WITHOUT_TEXT,hrdinský kuplet,1.0,1.0,1.0,42.0
 WITHOUT_TEXT,kasída,1.0,1.0,1.0,1.0
 WITHOUT_TEXT,limerik,1.0,1.0,1.0,5.0
-WITHOUT_TEXT,madrigal,0.9833333333333333,1.0,0.9915966386554622,118.0
+WITHOUT_TEXT,madrigal,0.9915966386554622,1.0,0.9957805907172996,118.0
 WITHOUT_TEXT,ritornel,1.0,1.0,1.0,133.0
-WITHOUT_TEXT,rondel,1.0,0.9090909090909091,0.9523809523809523,11.0
-WITHOUT_TEXT,rondó,1.0,0.8235294117647058,0.9032258064516129,17.0
-WITHOUT_TEXT,sapfická strofa,0.9473684210526315,1.0,0.972972972972973,18.0
+WITHOUT_TEXT,rondel,1.0,1.0,1.0,11.0
+WITHOUT_TEXT,rondó,1.0,0.9411764705882353,0.9696969696969697,17.0
+WITHOUT_TEXT,sapfická strofa,1.0,0.9444444444444444,0.9714285714285714,18.0
 WITHOUT_TEXT,sestina,1.0,1.0,1.0,8.0
 WITHOUT_TEXT,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
-WITHOUT_TEXT,sonet,1.0,1.0,1.0,1118.0
+WITHOUT_TEXT,sonet,1.0,0.9991055456171736,0.9995525727069351,1118.0
 WITHOUT_TEXT,sonet anglický,1.0,0.5714285714285714,0.7272727272727273,7.0
 WITHOUT_TEXT,spenserova strofa,1.0,0.5,0.6666666666666666,2.0
 WITHOUT_TEXT,stance,0.9555555555555556,1.0,0.9772727272727273,43.0
-WITHOUT_TEXT,strofa venuše a adonise,0.9731543624161074,1.0,0.9863945578231292,145.0
+WITHOUT_TEXT,strofa venuše a adonise,0.9863945578231292,1.0,0.9931506849315068,145.0
 WITHOUT_TEXT,tercína,1.0,1.0,1.0,11.0
 WITHOUT_NUMERIC,alkajská strofa,1.0,1.0,1.0,2.0
 WITHOUT_NUMERIC,arte mayor,0.0,0.0,0.0,1.0
@@ -352,51 +484,51 @@ WITHOUT_NUMERIC,spenserova strofa,0.5,0.5,0.5,2.0
 WITHOUT_NUMERIC,stance,0.9545454545454546,0.9767441860465116,0.9655172413793104,43.0
 WITHOUT_NUMERIC,strofa venuše a adonise,0.9797297297297297,1.0,0.9897610921501706,145.0
 WITHOUT_NUMERIC,tercína,1.0,1.0,1.0,11.0
-WITHOUT_CATEGORICAL,alkajská strofa,0.0,0.0,0.0,2.0
+WITHOUT_CATEGORICAL,alkajská strofa,1.0,0.5,0.6666666666666666,2.0
 WITHOUT_CATEGORICAL,arte mayor,0.0,0.0,0.0,1.0
-WITHOUT_CATEGORICAL,asklepiadská strofa 4,0.3333333333333333,1.0,0.5,1.0
+WITHOUT_CATEGORICAL,asklepiadská strofa 4,0.5,1.0,0.6666666666666666,1.0
 WITHOUT_CATEGORICAL,chaucerova strofa,0.0,0.0,0.0,2.0
-WITHOUT_CATEGORICAL,elegické distichon,0.7,1.0,0.8235294117647058,21.0
-WITHOUT_CATEGORICAL,gazel,0.5555555555555556,0.9523809523809523,0.7017543859649122,21.0
-WITHOUT_CATEGORICAL,hrdinský kuplet,0.1951219512195122,0.38095238095238093,0.25806451612903225,42.0
+WITHOUT_CATEGORICAL,elegické distichon,0.7142857142857143,0.9523809523809523,0.8163265306122449,21.0
+WITHOUT_CATEGORICAL,gazel,0.76,0.9047619047619048,0.8260869565217391,21.0
+WITHOUT_CATEGORICAL,hrdinský kuplet,0.975609756097561,0.9523809523809523,0.963855421686747,42.0
 WITHOUT_CATEGORICAL,kasída,0.0,0.0,0.0,1.0
-WITHOUT_CATEGORICAL,limerik,0.375,0.6,0.46153846153846156,5.0
-WITHOUT_CATEGORICAL,madrigal,0.32710280373831774,0.5932203389830508,0.42168674698795183,118.0
-WITHOUT_CATEGORICAL,ritornel,0.9621212121212122,0.9548872180451128,0.9584905660377359,133.0
-WITHOUT_CATEGORICAL,rondel,0.2222222222222222,0.7272727272727273,0.3404255319148936,11.0
-WITHOUT_CATEGORICAL,rondó,0.6666666666666666,0.7058823529411765,0.6857142857142857,17.0
-WITHOUT_CATEGORICAL,sapfická strofa,0.42105263157894735,0.4444444444444444,0.43243243243243246,18.0
-WITHOUT_CATEGORICAL,sestina,0.7142857142857143,0.625,0.6666666666666666,8.0
-WITHOUT_CATEGORICAL,siciliána,0.9615384615384616,0.9259259259259259,0.9433962264150944,27.0
-WITHOUT_CATEGORICAL,sonet,0.974009900990099,0.7039355992844365,0.8172377985462098,1118.0
+WITHOUT_CATEGORICAL,limerik,1.0,0.8,0.8888888888888888,5.0
+WITHOUT_CATEGORICAL,madrigal,0.9743589743589743,0.9661016949152542,0.9702127659574468,118.0
+WITHOUT_CATEGORICAL,ritornel,0.9924812030075187,0.9924812030075187,0.9924812030075187,133.0
+WITHOUT_CATEGORICAL,rondel,0.625,0.9090909090909091,0.7407407407407407,11.0
+WITHOUT_CATEGORICAL,rondó,0.56,0.8235294117647058,0.6666666666666666,17.0
+WITHOUT_CATEGORICAL,sapfická strofa,0.9444444444444444,0.9444444444444444,0.9444444444444444,18.0
+WITHOUT_CATEGORICAL,sestina,1.0,1.0,1.0,8.0
+WITHOUT_CATEGORICAL,siciliána,0.9642857142857143,1.0,0.9818181818181818,27.0
+WITHOUT_CATEGORICAL,sonet,0.9945305378304466,0.9758497316636852,0.9851015801354401,1118.0
 WITHOUT_CATEGORICAL,sonet anglický,0.0,0.0,0.0,7.0
-WITHOUT_CATEGORICAL,spenserova strofa,0.4,1.0,0.5714285714285714,2.0
-WITHOUT_CATEGORICAL,stance,0.6739130434782609,0.7209302325581395,0.6966292134831461,43.0
-WITHOUT_CATEGORICAL,strofa venuše a adonise,0.3984375,0.7034482758620689,0.5087281795511222,145.0
-WITHOUT_CATEGORICAL,tercína,0.21739130434782608,0.45454545454545453,0.29411764705882354,11.0
-NUMERIC_ONLY,alkajská strofa,0.0,0.0,0.0,2.0
+WITHOUT_CATEGORICAL,spenserova strofa,0.6666666666666666,1.0,0.8,2.0
+WITHOUT_CATEGORICAL,stance,0.9736842105263158,0.8604651162790697,0.9135802469135802,43.0
+WITHOUT_CATEGORICAL,strofa venuše a adonise,0.9271523178807947,0.9655172413793104,0.9459459459459459,145.0
+WITHOUT_CATEGORICAL,tercína,0.625,0.9090909090909091,0.7407407407407407,11.0
+NUMERIC_ONLY,alkajská strofa,0.5,0.5,0.5,2.0
 NUMERIC_ONLY,arte mayor,0.0,0.0,0.0,1.0
 NUMERIC_ONLY,asklepiadská strofa 4,0.0,0.0,0.0,1.0
 NUMERIC_ONLY,burnsova strofa,0.0,0.0,0.0,0.0
-NUMERIC_ONLY,chaucerova strofa,0.0,0.0,0.0,2.0
-NUMERIC_ONLY,elegické distichon,0.38636363636363635,0.8095238095238095,0.5230769230769231,21.0
-NUMERIC_ONLY,gazel,0.04316546762589928,0.2857142857142857,0.075,21.0
-NUMERIC_ONLY,hrdinský kuplet,0.07692307692307693,0.023809523809523808,0.03636363636363636,42.0
-NUMERIC_ONLY,kasída,0.0,0.0,0.0,1.0
-NUMERIC_ONLY,limerik,0.17391304347826086,0.8,0.2857142857142857,5.0
-NUMERIC_ONLY,madrigal,0.027972027972027972,0.06779661016949153,0.039603960396039604,118.0
-NUMERIC_ONLY,ritornel,0.9699248120300752,0.9699248120300752,0.9699248120300752,133.0
-NUMERIC_ONLY,rondel,0.11320754716981132,0.5454545454545454,0.1875,11.0
-NUMERIC_ONLY,rondó,0.10606060606060606,0.4117647058823529,0.1686746987951807,17.0
-NUMERIC_ONLY,sapfická strofa,0.2857142857142857,0.4444444444444444,0.34782608695652173,18.0
-NUMERIC_ONLY,sestina,0.2857142857142857,1.0,0.4444444444444444,8.0
-NUMERIC_ONLY,siciliána,0.38461538461538464,0.9259259259259259,0.5434782608695652,27.0
-NUMERIC_ONLY,sonet,0.9448818897637795,0.2146690518783542,0.3498542274052478,1118.0
-NUMERIC_ONLY,sonet anglický,0.004878048780487805,0.2857142857142857,0.009592326139088728,7.0
-NUMERIC_ONLY,spenserova strofa,0.045454545454545456,0.5,0.08333333333333333,2.0
-NUMERIC_ONLY,stance,0.125,0.06976744186046512,0.08955223880597014,43.0
-NUMERIC_ONLY,strofa venuše a adonise,0.4166666666666667,0.034482758620689655,0.06369426751592357,145.0
-NUMERIC_ONLY,tercína,0.1111111111111111,0.45454545454545453,0.17857142857142858,11.0
+NUMERIC_ONLY,chaucerova strofa,1.0,0.5,0.6666666666666666,2.0
+NUMERIC_ONLY,elegické distichon,0.5526315789473685,1.0,0.711864406779661,21.0
+NUMERIC_ONLY,gazel,0.2727272727272727,0.7142857142857143,0.39473684210526316,21.0
+NUMERIC_ONLY,hrdinský kuplet,0.975609756097561,0.9523809523809523,0.963855421686747,42.0
+NUMERIC_ONLY,kasída,0.2,1.0,0.3333333333333333,1.0
+NUMERIC_ONLY,limerik,0.8333333333333334,1.0,0.9090909090909091,5.0
+NUMERIC_ONLY,madrigal,0.9905660377358491,0.8898305084745762,0.9375,118.0
+NUMERIC_ONLY,ritornel,0.9925373134328358,1.0,0.9962546816479401,133.0
+NUMERIC_ONLY,rondel,0.3548387096774194,1.0,0.5238095238095238,11.0
+NUMERIC_ONLY,rondó,0.6363636363636364,0.8235294117647058,0.717948717948718,17.0
+NUMERIC_ONLY,sapfická strofa,0.5384615384615384,0.3888888888888889,0.45161290322580644,18.0
+NUMERIC_ONLY,sestina,1.0,1.0,1.0,8.0
+NUMERIC_ONLY,siciliána,1.0,0.9629629629629629,0.9811320754716981,27.0
+NUMERIC_ONLY,sonet,1.0,0.9391771019677997,0.9686346863468634,1118.0
+NUMERIC_ONLY,sonet anglický,1.0,0.7142857142857143,0.8333333333333334,7.0
+NUMERIC_ONLY,spenserova strofa,0.5,1.0,0.6666666666666666,2.0
+NUMERIC_ONLY,stance,0.9,0.8372093023255814,0.8674698795180723,43.0
+NUMERIC_ONLY,strofa venuše a adonise,0.9782608695652174,0.9310344827586207,0.9540636042402827,145.0
+NUMERIC_ONLY,tercína,0.8461538461538461,1.0,0.9166666666666666,11.0
 NUMERIC_ONLY,triolet,0.0,0.0,0.0,0.0
 CATEGORICAL_ONLY,alkajská strofa,1.0,1.0,1.0,2.0
 CATEGORICAL_ONLY,arte mayor,0.0,0.0,0.0,1.0

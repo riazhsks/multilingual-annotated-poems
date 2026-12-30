@@ -3,4 +3,6 @@ corpora/
 plots/
 analyze_distribution.py
 duplicates_list.csv
-data_splits/hungarian_splits/
+data_splits/hungarian_splits/holdout.jsonl
+data_splits/hungarian_splits/test.jsonl
+data_splits/hungarian_splits/train.jsonl
